@@ -1,108 +1,59 @@
-# vinext-starter
+# ORBITAL · 镧系配位的物理与数学
 
-A clean full-stack starter running on
-[vinext](https://github.com/cloudflare/vinext), with optional Cloudflare D1 and
-Drizzle support.
+九个水分子怎样围绕一个镧系离子排列？一条吸收谱能分辨八配位和九配位吗？从可旋转的三维模型出发，调节参数，检查推导，再用实验可观测量检验解释。
 
-## Prerequisites
+![九配位三帽三棱柱与实验入口](docs/lab.jpg)
 
-- Node.js `>=22.13.0`
-- Linux with `flock`, `curl`, and GNU `timeout`
+## 五组交互实验
 
-## Sites Lifecycle
+页面顶部有五个实验入口。地址末尾加上对应锚点可以直接进入实验。切换主题保留页面内输入，刷新会恢复默认值。
 
-The Sites lifecycle CLI runs the locked dependency install before returning this checkout. Edit the source under `app/`, then checkpoint when a coherent milestone is ready to inspect or share. The remote Sites builder runs `npm run build` against the pushed commit. Do not repeat install or build as a normal pre-checkpoint step.
+| 入口 | 可操作的模型 | 可以怎样验证 |
+| --- | --- | --- |
+| 配位几何 `#lab` | 旋转、选择供体对，调整错角、高宽比和排斥指数，粘贴笛卡尔坐标 | 核对中心角、键长分布和多面体匹配条件 |
+| 结构测定 `#structure` | 比较两条单壳层 EXAFS 模拟谱，改变距离、配位数、振幅和无序 | 单晶 XRD 精修、标准样校正、AIMD 轨迹平均 |
+| 离子磁性 `#magnetism` | 切换 La³⁺ 至 Lu³⁺，从 Hund 排布计算基态项、能级和热布居 | SQUID 磁化曲线、光谱能隙、态平均 CASSCF 与自旋–轨道耦合 |
+| 发光寿命 `#lifetimes` | 波长换算、速率竞争、单指数回归、双组分残差、两列数据输入 | TRPL、仪器响应、积分球与同位素对照 |
+| 溶液平衡 `#equilibria` | 调节 pH、配比和稳定常数，求解物料守恒与条件常数 | 电位滴定、物种模型比较、动力学捕获实验 |
 
-This starter does not use `wrangler.jsonc`.
+五组实验分别提供 CSV 导出。原来的周期表分区、收缩曲线、发射指纹、材料应用和配体齿数教学仍在下方。展开收缩曲线下的推导可查看 15 个 Shannon 六配位有效半径的线性拟合与残差。数学专题还可以改变键伸缩曲率，检查氧同位素替换与虚频。最后有九道附解析的题目。
 
-`install:ci` is intentionally a single, non-retrying `npm ci`. It refuses a concurrent install for the same project, consumes a matching image-seeded npm cache with `--prefer-offline` while retaining registry fallback for a missing cache object, otherwise downloads and verifies the complete vinext tarball recorded in `package-lock.json`, limits npm to one socket, and terminates a stalled install. `build` applies a short timeout and then validates the Sites artifact. These helpers target Linux and use GNU `timeout`; they are not native macOS scripts.
+## 先试这三个问题
 
-Scripts that need writable project-scoped home, npm, XDG, and temporary paths use `scripts/sites-env.sh`. The `dev` and `start` scripts honor the caller's runtime environment and keep Wrangler logs inside the checkout. The generated `.sites-runtime/` directory is disposable and ignored by Git.
+1. **球面排斥和夹角优化是否等价？** 在八配位四方反棱柱中取错角 45°、指数 1。分别点击“定位最低能”和“定位最大间隔”。在步长 0.01 的扫描下，两种目标选出的高宽比约为 0.68 和 0.60。这里只沿一条形变路径搜索。
+2. **谱完全重合是否意味着配位数唯一？** 在结构测定中点击“让两条曲线重合”。两套参数的 N × S₀² 同为 7.2，振幅相等。请展开推导，查看标准样和衍射证据能提供什么额外信息。
+3. **单指数衰减如何复算？** 在发光寿命中选择“粘贴两列数据”，输入下方三行。强度每毫秒降为原来的四分之一，寿命为 1 / ln 4 ≈ 0.7213 ms。切换到双组分示例，检查残差是否连续同号。
 
-## Included Shape
-
-- edit site code under `app/`
-- `app/chatgpt-auth.ts` provides optional dispatch-owned ChatGPT sign-in helpers
-- `.openai/hosting.json` declares optional Sites D1 and R2 bindings
-- `vite.config.ts` simulates declared bindings for local development
-- `db/index.ts` reads the D1 binding from the Cloudflare Worker environment
-- `db/schema.ts` starts intentionally empty
-- `examples/d1/` contains an optional D1 example surface
-- `drizzle.config.ts` supports local migration generation when needed
-
-## Workspace Auth Headers
-
-OpenAI workspace sites can read the current user's email from
-`oai-authenticated-user-email`.
-
-SIWC-authenticated workspace sites may also receive
-`oai-authenticated-user-full-name` when the user's SIWC profile has a non-empty
-`name` claim. The full-name value is percent-encoded UTF-8 and is accompanied by
-`oai-authenticated-user-full-name-encoding: percent-encoded-utf-8`.
-
-Treat the full name as optional and fall back to email when it is absent:
-
-```tsx
-import { headers } from "next/headers";
-
-export default async function Home() {
-  const requestHeaders = await headers();
-  const email = requestHeaders.get("oai-authenticated-user-email");
-  const encodedFullName = requestHeaders.get("oai-authenticated-user-full-name");
-  const fullName =
-    encodedFullName &&
-    requestHeaders.get("oai-authenticated-user-full-name-encoding") ===
-      "percent-encoded-utf-8"
-      ? decodeURIComponent(encodedFullName)
-      : null;
-
-  const displayName = fullName ?? email;
-  // ...
-}
+```text
+0 16
+1 4
+2 1
 ```
 
-## Optional Dispatch-Owned ChatGPT Sign-In
+![单壳层 EXAFS 模型的参数和可观测量](docs/structure.jpg)
 
-Import the ready-to-use helpers from `app/chatgpt-auth.ts` when the site needs
-optional or required ChatGPT sign-in:
+## 数据与使用边界
 
-- Use `getChatGPTUser()` for optional signed-in UI.
-- Use `requireChatGPTUser(returnTo)` for server-rendered pages that should send
-  anonymous visitors through Sign in with ChatGPT.
-- Use `chatGPTSignInPath(returnTo)` and `chatGPTSignOutPath(returnTo)` for
-  browser links or actions.
-- Pass a same-origin relative `returnTo` path for the destination after sign-in
-  or sign-out. The helper validates and safely encodes it.
-- Mark protected pages with `export const dynamic = "force-dynamic"` because
-  they depend on per-request identity headers.
+- 三维模型可拖动或用方向键旋转，加减键缩放，Home 键复位。在几何实验下方粘贴坐标时，第一行为中心原子，之后是 2–24 个已确定的供体。每行按 `元素 x y z` 填写，单位为 Å，不带 XYZ 文件头。程序保留相对键长，未做晶胞扩展、成键判断或晶体精修。
+- 衰减数据每行两个数字，依次为时间（ms）和扣背景后的正强度，共 3–500 行。对数域等权回归便于检查单指数假设。低计数或仪器展宽显著时，需在原始计数域建模。
+- 文献数据、可调教学参数与手动输入分开说明。磁学、散射、振动和溶液模型均有适用条件。页面给出实验和量子化学研究步骤，未调用外部仪器或计算软件。粘贴的数据在当前浏览器中计算，离线版的参考文献链接需联网打开。
+- 各节附原始来源，包括 [Shannon 半径](https://doi.org/10.1107/S0567739476001551)、[镧系水合离子 AIMD 与 XAS](https://doi.org/10.1021/acs.inorgchem.0c03438)、[Eu³⁺ 与 Sm³⁺ 光谱和磁学](https://doi.org/10.1039/D5TC02436F)、[时间分辨发光测量](https://doi.org/10.1515/pac-2013-0912)和[一级水解常数](https://doi.org/10.1016/S0277-5387(99)00332-0)。
 
-Dispatch owns `/signin-with-chatgpt`, `/signout-with-chatgpt`, `/callback`, the
-OAuth cookies, and identity header injection. Do not implement app routes for
-those reserved paths. Routes that do not import and call the helper remain
-anonymous-compatible.
+## 本地运行和离线打包
 
-SIWC establishes identity only; it does not prove workspace membership. Use the
-Sites hosting platform's access policy controls for workspace-wide restrictions,
-or enforce explicit server-side membership or allowlist checks.
+需要 Node.js 22.13 或更高版本。
 
-Use SIWC for account pages, user-specific dashboards, saved records, and write
-actions tied to the current ChatGPT user. Leave public content anonymous.
+```sh
+npm ci
+npm run dev -- --host 127.0.0.1
+```
 
-## Diagnostic Commands
+也可以执行 `npm run offline`，直接用浏览器打开 `outputs/lanthanide-3d-lab.html`。此文件内嵌 React、KaTeX、公式字体和样式，无需额外服务器。
 
-- `npm run install:ci`: perform the one bounded lockfile install
-- `npm run dev`: start the Vite/Vinext development server
-- `npm run build`: build and validate the deployable Sites artifact
-- `npm run start`: start the built Vinext application
-- `npm test`: build, validate, and verify the rendered development-preview metadata
-- `npm run validate:artifact`: recheck an existing artifact's manifest and ESM `default.fetch` export
-- `npm run db:generate`: generate Drizzle migrations after schema changes
+| 命令 | 检查内容 |
+| --- | --- |
+| `npm run test:models` | 几何、坐标、吸收谱、离子半径、磁性、发光、平衡与振动的数值测试 |
+| `npm run typecheck` 与 `npm run lint` | TypeScript 与 ESLint |
+| `npm test` | 生产构建、Worker 产物、服务端 HTML、公式标记和数值测试，需要支持 GNU 参数的 timeout |
 
-Use build and validation commands for targeted diagnosis after a remote failure, not as part of the normal checkpoint path.
-
-The timeout defaults can be overridden for a controlled canary with `SITES_INSTALL_TIMEOUT`, `SITES_INSTALL_KILL_AFTER`, `SITES_BUILD_TIMEOUT`, and `SITES_BUILD_KILL_AFTER`. A timeout fails the command; the helpers never retry an unchanged install or build.
-
-## Learn More
-
-- [vinext Documentation](https://github.com/cloudflare/vinext)
-- [Drizzle D1 Guide](https://orm.drizzle.team/docs/get-started/d1-new)
+项目采用 React、TypeScript、Vinext 和 Cloudflare Worker。计算与图表在 [app/research](app/research) 内，测试在 [tests](tests)。原始托管模板与可选数据库配置见 [部署说明](docs/hosting.md)。

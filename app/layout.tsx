@@ -1,22 +1,15 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import "katex/dist/katex.min.css";
 import "./globals.css";
 import "./override.css";
 import "./theory.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+import "./lab.css";
 
 export const metadata: Metadata = {
   title: "ORBITAL｜3D 镧系与配位化学实验室",
-  description: "可旋转、可缩放的镧系、锕系与过渡金属三维配位结构教学网页。",
+  description:
+    "交互探索镧系三维配位、球面优化、X 射线结构测定、磁性、发光动力学与溶液平衡，附数学推导与研究方法。",
   other: {
     "codex-preview": "development",
   },
@@ -33,11 +26,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="zh-CN">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        {children}
-      </body>
+      <body className="antialiased">{children}</body>
     </html>
   );
 }
