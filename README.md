@@ -2,6 +2,10 @@
 
 九个水分子怎样围绕一个镧系离子排列？一条吸收谱能分辨八配位和九配位吗？从可旋转的三维模型出发，调节参数，检查推导，再用实验可观测量检验解释。
 
+**[下载离线网页版](https://github.com/FelixJiashengFu/lanthanide-3d-lab/releases/download/v0.2.0/lanthanide-3d-lab-v0.2.0-offline.html)**　·　[完整源码包](https://github.com/FelixJiashengFu/lanthanide-3d-lab/releases/download/v0.2.0/lanthanide-3d-lab-v0.2.0-source.zip)　·　[v0.2.0 发布说明与校验值](https://github.com/FelixJiashengFu/lanthanide-3d-lab/releases/tag/v0.2.0)
+
+下载 HTML 后，用浏览器打开即可离线学习。需要完整引擎时，下载并解压源码包，按下方步骤安装。源码包也附有同一份离线网页。
+
 ![九配位三帽三棱柱与实验入口](docs/lab.jpg)
 
 ## 先试 AI 引擎
