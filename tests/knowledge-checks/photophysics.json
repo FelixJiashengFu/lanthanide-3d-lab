@@ -1,0 +1,1080 @@
+[
+ {
+  "concept": "dieke",
+  "expr": "1e7/(17293-372)",
+  "value": 591.0,
+  "tol": 0.05,
+  "note": "Eu³⁺ ⁵D₀→⁷F₁ 波长"
+ },
+ {
+  "concept": "dieke",
+  "expr": "1e7/(17293-1026)",
+  "value": 614.7,
+  "tol": 0.05,
+  "note": "Eu³⁺ ⁵D₀→⁷F₂ 波长"
+ },
+ {
+  "concept": "dieke",
+  "expr": "1e7/(17293-2823)",
+  "value": 691.1,
+  "tol": 0.05,
+  "note": "Eu³⁺ ⁵D₀→⁷F₄ 波长"
+ },
+ {
+  "concept": "dieke",
+  "expr": "17293-372",
+  "value": 16921,
+  "tol": 0.5,
+  "note": "⁵D₀ 与 ⁷F₁ 之差"
+ },
+ {
+  "concept": "dieke",
+  "expr": "17293-1026",
+  "value": 16267,
+  "tol": 0.5,
+  "note": "⁵D₀ 与 ⁷F₂ 之差"
+ },
+ {
+  "concept": "dieke",
+  "expr": "17293-2823",
+  "value": 14470,
+  "tol": 0.5,
+  "note": "⁵D₀ 与 ⁷F₄ 之差"
+ },
+ {
+  "concept": "dieke",
+  "expr": "21389.81-(20927-200)",
+  "value": 663,
+  "tol": 1,
+  "note": "Pr³⁺ ³P₀ 从自由离子到 LaF₃ 的下移，NIST 与 Carnall 数据"
+ },
+ {
+  "concept": "dieke",
+  "expr": "(21389.81-(20927-200))/21389.81*100",
+  "value": 3.1,
+  "tol": 0.05,
+  "note": "³P₀ 下移百分比"
+ },
+ {
+  "concept": "dieke",
+  "expr": "1e7/21389.81",
+  "value": 467.5,
+  "tol": 0.05,
+  "note": "自由 Pr³⁺ ³P₀ 到基态波长"
+ },
+ {
+  "concept": "dieke",
+  "expr": "1e7/(20927-200)",
+  "value": 482.5,
+  "tol": 0.05,
+  "note": "LaF₃ 中 ³P₀ 到基态波长"
+ },
+ {
+  "concept": "dieke",
+  "expr": "17293-4907",
+  "value": 12400,
+  "tol": 50,
+  "note": "⁵D₀ 到 ⁷F₆ 的能隙"
+ },
+ {
+  "concept": "dieke",
+  "expr": "1e7/(11621-2114)",
+  "value": 1051.9,
+  "tol": 0.05,
+  "note": "Nd³⁺ ⁴F₃/₂→⁴I₁₁/₂ 波长"
+ },
+ {
+  "concept": "dieke",
+  "expr": "1e7/(11621-235)",
+  "value": 878,
+  "tol": 0.5,
+  "note": "Nd³⁺ ⁴F₃/₂→⁴I₉/₂ 波长"
+ },
+ {
+  "concept": "dieke",
+  "expr": "1e7/(11621-4098)",
+  "value": 1329,
+  "tol": 0.5,
+  "note": "Nd³⁺ ⁴F₃/₂→⁴I₁₃/₂ 波长"
+ },
+ {
+  "concept": "dieke",
+  "expr": "9570+18000/1.79-1890",
+  "value": 17700,
+  "tol": 50,
+  "note": "Ce³⁺ 在 YPO₄ 中的红移 D，Dorenbos 数据"
+ },
+ {
+  "concept": "selection-rules",
+  "expr": "(1/1.8)/(1/1.8+1/27.52)",
+  "value": 0.94,
+  "tol": 0.005,
+  "note": "Tb³⁺ ⁵D₄→⁷F₅ 的磁偶极份额"
+ },
+ {
+  "concept": "selection-rules",
+  "expr": "1000/1.8",
+  "value": 556,
+  "tol": 0.6,
+  "note": "磁偶极速率 s⁻¹"
+ },
+ {
+  "concept": "selection-rules",
+  "expr": "1000/27.52",
+  "value": 36.3,
+  "tol": 0.05,
+  "note": "电偶极速率 s⁻¹"
+ },
+ {
+  "concept": "selection-rules",
+  "expr": "1000*(1/425.6+1/275.9+1/466.4+1/208.3+1/144.1+1/27.52+1/114+1/15.28+1/505.1+1/1.8)",
+  "value": 688,
+  "tol": 1,
+  "note": "⁵D₄ 总辐射速率 s⁻¹"
+ },
+ {
+  "concept": "selection-rules",
+  "expr": "1/(1/425.6+1/275.9+1/466.4+1/208.3+1/144.1+1/27.52+1/114+1/15.28+1/505.1+1/1.8)",
+  "value": 1.45,
+  "tol": 0.005,
+  "note": "⁵D₄ 辐射寿命 ms"
+ },
+ {
+  "concept": "selection-rules",
+  "expr": "(1/1.8+1/27.52)/(1/425.6+1/275.9+1/466.4+1/208.3+1/144.1+1/27.52+1/114+1/15.28+1/505.1+1/1.8)",
+  "value": 0.86,
+  "tol": 0.005,
+  "note": "⁵D₄→⁷F₅ 分支比"
+ },
+ {
+  "concept": "judd-ofelt",
+  "expr": "14.65*1.5**3",
+  "value": 49.4,
+  "tol": 0.05,
+  "note": "A₁ s⁻¹"
+ },
+ {
+  "concept": "judd-ofelt",
+  "expr": "5*14.65*1.5**3",
+  "value": 247,
+  "tol": 0.5,
+  "note": "A₂ s⁻¹"
+ },
+ {
+  "concept": "judd-ofelt",
+  "expr": "2*14.65*1.5**3",
+  "value": 98.9,
+  "tol": 0.05,
+  "note": "A₄ s⁻¹"
+ },
+ {
+  "concept": "judd-ofelt",
+  "expr": "8*14.65*1.5**3",
+  "value": 396,
+  "tol": 0.5,
+  "note": "总辐射速率 s⁻¹"
+ },
+ {
+  "concept": "judd-ofelt",
+  "expr": "1000/(8*14.65*1.5**3)",
+  "value": 2.53,
+  "tol": 0.005,
+  "note": "τ_rad ms"
+ },
+ {
+  "concept": "judd-ofelt",
+  "expr": "5/(1+5+2)",
+  "value": 0.625,
+  "tol": 0.0005,
+  "note": "分支比 β₂"
+ },
+ {
+  "concept": "judd-ofelt",
+  "expr": "9*9.6e-42*1.5**2*Math.pow(16921/16267,3)/(Math.pow(4.803e-10,2)*Math.pow(1.5**2+2,2)*0.0032)*5*1e20",
+  "value": 8.2,
+  "tol": 0.05,
+  "note": "Ω₂，10⁻²⁰ cm²"
+ },
+ {
+  "concept": "judd-ofelt",
+  "expr": "9*9.6e-42*1.5**2*Math.pow(16921/14470,3)/(Math.pow(4.803e-10,2)*Math.pow(1.5**2+2,2)*0.0023)*2*1e20",
+  "value": 6.5,
+  "tol": 0.05,
+  "note": "Ω₄，10⁻²⁰ cm²"
+ },
+ {
+  "concept": "judd-ofelt",
+  "expr": "1.5**3",
+  "value": 3.4,
+  "tol": 0.05,
+  "note": "漏掉 n³ 的高估倍数"
+ },
+ {
+  "concept": "judd-ofelt",
+  "expr": "64*Math.pow(Math.PI,4)*Math.pow(16921,3)*9.6e-42/(3*6.626e-27)",
+  "value": 14.65,
+  "tol": 0.2,
+  "note": "由 D_MD 复算真空磁偶极速率"
+ },
+ {
+  "concept": "judd-ofelt",
+  "expr": "0.5*14.65*1.33**3*10/1000*100",
+  "value": 17,
+  "tol": 0.5,
+  "note": "测验：内禀产率 %"
+ },
+ {
+  "concept": "judd-ofelt",
+  "expr": "0.5*14.65*10/1000*100",
+  "value": 7,
+  "tol": 0.5,
+  "note": "测验：漏 n³ 的错误值"
+ },
+ {
+  "concept": "judd-ofelt",
+  "expr": "0.5*14.65*1.33**3/1000*100",
+  "value": 2,
+  "tol": 0.5,
+  "note": "测验：只算 ⁷F₁ 的错误值"
+ },
+ {
+  "concept": "judd-ofelt",
+  "expr": "1000/(14.65*1.33**3*10)",
+  "value": 2.9,
+  "tol": 0.005,
+  "note": "测验：τ_rad ms"
+ },
+ {
+  "concept": "fd-emission",
+  "expr": "9570+18000/1.79-1890",
+  "value": 17736,
+  "tol": 1,
+  "note": "YPO₄ 红移 D"
+ },
+ {
+  "concept": "fd-emission",
+  "expr": "49340-17700-1670",
+  "value": 29970,
+  "tol": 0.5,
+  "note": "YPO₄:Ce³⁺ 发射波数"
+ },
+ {
+  "concept": "fd-emission",
+  "expr": "1e7/(49340-17700-1670)",
+  "value": 334,
+  "tol": 0.5,
+  "note": "YPO₄:Ce³⁺ 发射波长"
+ },
+ {
+  "concept": "fd-emission",
+  "expr": "1e7/457",
+  "value": 21882,
+  "tol": 0.5,
+  "note": "457 nm 波数"
+ },
+ {
+  "concept": "fd-emission",
+  "expr": "49340-1e7/457",
+  "value": 27458,
+  "tol": 1,
+  "note": "YAG 红移"
+ },
+ {
+  "concept": "fd-emission",
+  "expr": "(49340-1e7/457)-(9570+18000/1.79-1890)",
+  "value": 9700,
+  "tol": 50,
+  "note": "YAG 与 YPO₄ 的 D 差"
+ },
+ {
+  "concept": "fd-emission",
+  "expr": "9570-8660",
+  "value": 900,
+  "tol": 20,
+  "note": "YPO₄ 与 LaPO₄ 的重心下移差"
+ },
+ {
+  "concept": "fd-emission",
+  "expr": "1239.84/(0.64*1239.84/400+0.53)",
+  "value": 493,
+  "tol": 0.5,
+  "note": "测验答案"
+ },
+ {
+  "concept": "fd-emission",
+  "expr": "1239.84/(0.64*1239.84/400)",
+  "value": 625,
+  "tol": 0.5,
+  "note": "测验：漏掉常数项"
+ },
+ {
+  "concept": "fd-emission",
+  "expr": "1239.84/(1239.84/400+0.53)",
+  "value": 342,
+  "tol": 0.5,
+  "note": "测验：漏乘 0.64"
+ },
+ {
+  "concept": "fd-emission",
+  "expr": "0.64*2.68+0.53",
+  "value": 2.25,
+  "tol": 0.005,
+  "note": "Sr₂SiS₄:Eu²⁺ 预测能量 eV"
+ },
+ {
+  "concept": "fd-emission",
+  "expr": "1239.84/(0.64*2.68+0.53)",
+  "value": 552,
+  "tol": 0.5,
+  "note": "Sr₂SiS₄:Eu²⁺ 预测波长 nm"
+ },
+ {
+  "concept": "fd-emission",
+  "expr": "1239.84/2.68",
+  "value": 460,
+  "tol": 5,
+  "note": "Sr₂SiS₄:Ce³⁺ 发射波长 nm"
+ },
+ {
+  "concept": "energy-gap",
+  "expr": "3.966e9*Math.exp(-6.45e-3*2545)",
+  "value": 295,
+  "tol": 1,
+  "note": "低温极限 s⁻¹"
+ },
+ {
+  "concept": "energy-gap",
+  "expr": "0.695*300",
+  "value": 208.5,
+  "tol": 0.05,
+  "note": "kT cm⁻¹"
+ },
+ {
+  "concept": "energy-gap",
+  "expr": "Math.pow(1-Math.exp(-350/(0.695*300)),-2545/350)",
+  "value": 4.49,
+  "tol": 0.01,
+  "note": "热因子"
+ },
+ {
+  "concept": "energy-gap",
+  "expr": "3.966e9*Math.exp(-6.45e-3*2545)*Math.pow(1-Math.exp(-350/(0.695*300)),-2545/350)",
+  "value": 1323,
+  "tol": 3,
+  "note": "LaF₃ 中 W s⁻¹"
+ },
+ {
+  "concept": "energy-gap",
+  "expr": "321/(321+3.966e9*Math.exp(-6.45e-3*2545)*Math.pow(1-Math.exp(-350/(0.695*300)),-2545/350))",
+  "value": 0.195,
+  "tol": 0.001,
+  "note": "¹G₄ 产率"
+ },
+ {
+  "concept": "energy-gap",
+  "expr": "1.4e12*Math.exp(-3.8e-3*2900)*Math.pow(1-Math.exp(-1100/(0.695*300)),-2900/1100)/1e7",
+  "value": 2,
+  "tol": 0.4,
+  "note": "SiO₂ 中 W，10⁷ s⁻¹"
+ },
+ {
+  "concept": "energy-gap",
+  "expr": "3.008e10*Math.exp(-1.37e-2*2929)*Math.pow(1-Math.exp(-260/(0.695*300)),-2929/260)*1e6",
+  "value": 5,
+  "tol": 0.3,
+  "note": "LaCl₃ 中 W，10⁻⁶ s⁻¹"
+ },
+ {
+  "concept": "energy-gap",
+  "expr": "2900/1100",
+  "value": 2.6,
+  "tol": 0.05,
+  "note": "SiO₂ 声子数"
+ },
+ {
+  "concept": "energy-gap",
+  "expr": "2545/350",
+  "value": 7.3,
+  "tol": 0.05,
+  "note": "LaF₃ 声子数"
+ },
+ {
+  "concept": "energy-gap",
+  "expr": "2929/260",
+  "value": 11.3,
+  "tol": 0.05,
+  "note": "LaCl₃ 声子数"
+ },
+ {
+  "concept": "energy-gap",
+  "expr": "3000/1100",
+  "value": 2.7,
+  "tol": 0.05,
+  "note": "硅酸盐中 3000 cm⁻¹ 对应声子数"
+ },
+ {
+  "concept": "energy-gap",
+  "expr": "Math.exp(5.6e-3*1000)",
+  "value": 270,
+  "tol": 1,
+  "note": "测验：速率之比的倒数"
+ },
+ {
+  "concept": "energy-gap",
+  "expr": "6.6e8*Math.exp(-5.6e-3*2545)",
+  "value": 426,
+  "tol": 1,
+  "note": "LaF₃ 另一组拟合参数的低温极限 s⁻¹"
+ },
+ {
+  "concept": "oh-quenching",
+  "expr": "1.11*(2.14-0.55-0.31)",
+  "value": 1.42,
+  "tol": 0.005,
+  "note": "Supkowski–Horrocks 式"
+ },
+ {
+  "concept": "oh-quenching",
+  "expr": "1.2*(2.14-0.55-0.25)",
+  "value": 1.61,
+  "tol": 0.005,
+  "note": "Beeby 式"
+ },
+ {
+  "concept": "oh-quenching",
+  "expr": "1.05*(2.14-0.55)",
+  "value": 1.67,
+  "tol": 0.005,
+  "note": "Horrocks–Sudnick 式"
+ },
+ {
+  "concept": "oh-quenching",
+  "expr": "1.05*(2.14-0.55)-1.11*(2.14-0.55-0.31)",
+  "value": 0.25,
+  "tol": 0.005,
+  "note": "三式最大差"
+ },
+ {
+  "concept": "oh-quenching",
+  "expr": "1/2.14",
+  "value": 0.47,
+  "tol": 0.005,
+  "note": "H₂O 中寿命 ms"
+ },
+ {
+  "concept": "oh-quenching",
+  "expr": "1/0.55",
+  "value": 1.82,
+  "tol": 0.005,
+  "note": "D₂O 中寿命 ms"
+ },
+ {
+  "concept": "oh-quenching",
+  "expr": "1.05*(1/0.12-1/3.9)",
+  "value": 8.5,
+  "tol": 0.05,
+  "note": "水合 Eu³⁺ 的 q"
+ },
+ {
+  "concept": "oh-quenching",
+  "expr": "12300/3450",
+  "value": 3.5,
+  "tol": 0.5,
+  "note": "O–H 量子数，三到四个"
+ },
+ {
+  "concept": "oh-quenching",
+  "expr": "12300/2500",
+  "value": 4.9,
+  "tol": 0.1,
+  "note": "O–D 量子数，五个左右"
+ },
+ {
+  "concept": "oh-quenching",
+  "expr": "20566-5814",
+  "value": 14800,
+  "tol": 100,
+  "note": "Tb³⁺ ⁵D₄ 到 ⁷F₀ 的能隙，LaF₃ 数据"
+ },
+ {
+  "concept": "oh-quenching",
+  "expr": "1/1.11",
+  "value": 0.9,
+  "tol": 0.005,
+  "note": "每个水的贡献 ms⁻¹"
+ },
+ {
+  "concept": "oh-quenching",
+  "expr": "1/0.6-1/2",
+  "value": 1.167,
+  "tol": 0.0005,
+  "note": "测验 Δk"
+ },
+ {
+  "concept": "oh-quenching",
+  "expr": "1.11*(1/0.6-1/2-0.31)",
+  "value": 0.95,
+  "tol": 0.005,
+  "note": "测验答案"
+ },
+ {
+  "concept": "oh-quenching",
+  "expr": "1.11*(1/0.6-1/2)",
+  "value": 1.3,
+  "tol": 0.006,
+  "note": "测验：漏减修正"
+ },
+ {
+  "concept": "oh-quenching",
+  "expr": "1.11*(1/0.6-0.31)",
+  "value": 1.51,
+  "tol": 0.005,
+  "note": "测验：漏 D₂O 项"
+ },
+ {
+  "concept": "oh-quenching",
+  "expr": "1.11*(2.0-0.6-0.31)",
+  "value": 1.21,
+  "tol": 0.005,
+  "note": "测验：寿命直接相减"
+ },
+ {
+  "concept": "antenna",
+  "expr": "0.29/0.41",
+  "value": 0.71,
+  "tol": 0.005,
+  "note": "敏化效率"
+ },
+ {
+  "concept": "antenna",
+  "expr": "0.41*4.1",
+  "value": 1.7,
+  "tol": 0.05,
+  "note": "实测寿命 ms"
+ },
+ {
+  "concept": "antenna",
+  "expr": "0.695*298",
+  "value": 207,
+  "tol": 0.5,
+  "note": "kT cm⁻¹"
+ },
+ {
+  "concept": "antenna",
+  "expr": "Math.exp(-1000/(0.695*298))*1e3",
+  "value": 8,
+  "tol": 0.1,
+  "note": "ΔE = 1000 cm⁻¹ 的因子，10⁻³"
+ },
+ {
+  "concept": "antenna",
+  "expr": "Math.exp(-3000/(0.695*298))*1e7",
+  "value": 5,
+  "tol": 0.2,
+  "note": "ΔE = 3000 cm⁻¹ 的因子，10⁻⁷"
+ },
+ {
+  "concept": "antenna",
+  "expr": "Math.exp(2000/(0.695*298))/1e4",
+  "value": 1.6,
+  "tol": 0.05,
+  "note": "两者之比，万倍"
+ },
+ {
+  "concept": "antenna",
+  "expr": "20200-19027",
+  "value": 1200,
+  "tol": 50,
+  "note": "最佳三重态与 ⁵D₁ 之差"
+ },
+ {
+  "concept": "antenna",
+  "expr": "20200-17293",
+  "value": 2900,
+  "tol": 50,
+  "note": "最佳三重态与 ⁵D₀ 之差"
+ },
+ {
+  "concept": "antenna",
+  "expr": "20566-124-17293",
+  "value": 3200,
+  "tol": 100,
+  "note": "⁵D₄ 与 ⁵D₀ 之差"
+ },
+ {
+  "concept": "antenna",
+  "expr": "21500-20500",
+  "value": 1000,
+  "tol": 1,
+  "note": "测验：Tb³⁺ 能差"
+ },
+ {
+  "concept": "antenna",
+  "expr": "21500-17300",
+  "value": 4200,
+  "tol": 1,
+  "note": "测验：Eu³⁺ 能差"
+ },
+ {
+  "concept": "antenna",
+  "expr": "0.71*Math.hypot(2/29,2/41)",
+  "value": 0.06,
+  "tol": 0.005,
+  "note": "η 的误差传递，两项各 ±2%"
+ },
+ {
+  "concept": "energy-transfer",
+  "expr": "1-1.4/2.0",
+  "value": 0.3,
+  "tol": 0.0005,
+  "note": "转移效率"
+ },
+ {
+  "concept": "energy-transfer",
+  "expr": "6.5*Math.pow(1/0.30-1,1/6)",
+  "value": 7.5,
+  "tol": 0.05,
+  "note": "供受体距离 nm"
+ },
+ {
+  "concept": "energy-transfer",
+  "expr": "100/(1+Math.pow(1.5,6))",
+  "value": 8.1,
+  "tol": 0.05,
+  "note": "1.5R₀ 处效率 %"
+ },
+ {
+  "concept": "energy-transfer",
+  "expr": "100/(1+Math.pow(0.5,6))",
+  "value": 98.5,
+  "tol": 0.05,
+  "note": "0.5R₀ 处效率 %"
+ },
+ {
+  "concept": "energy-transfer",
+  "expr": "Math.pow(9*Math.LN10/(128*Math.pow(Math.PI,5)*6.02214076e23)*1e3*1e-28*1e48,1/6)",
+  "value": 0.211,
+  "tol": 0.0005,
+  "note": "由物理常数复算 R₀ 前置系数"
+ },
+ {
+  "concept": "energy-transfer",
+  "expr": "(1-Math.pow(0.5,1/6))*100",
+  "value": 11,
+  "tol": 0.5,
+  "note": "Φ_D 减半时 R₀ 缩短 %"
+ },
+ {
+  "concept": "energy-transfer",
+  "expr": "Math.exp(2*(6-4)/1)",
+  "value": 55,
+  "tol": 0.5,
+  "note": "Dexter 速率之比"
+ },
+ {
+  "concept": "energy-transfer",
+  "expr": "Math.pow(6/4,6)",
+  "value": 11,
+  "tol": 0.5,
+  "note": "R⁻⁶ 速率之比"
+ },
+ {
+  "concept": "energy-transfer",
+  "expr": "100/(1+Math.pow(2,6))",
+  "value": 1.5,
+  "tol": 0.05,
+  "note": "测验答案 %"
+ },
+ {
+  "concept": "energy-transfer",
+  "expr": "50/64",
+  "value": 0.8,
+  "tol": 0.05,
+  "note": "测验：错误值 %"
+ },
+ {
+  "concept": "concentration-quenching",
+  "expr": "2*Math.cbrt(3*820.258/(4*Math.PI*0.25*12))",
+  "value": 8.1,
+  "tol": 0.06,
+  "note": "Ba₃Y₄O₉ 按 12 个 Y 位"
+ },
+ {
+  "concept": "concentration-quenching",
+  "expr": "2*Math.cbrt(3*820.258/(4*Math.PI*0.25*3))",
+  "value": 12.8,
+  "tol": 0.05,
+  "note": "误填 N = 3"
+ },
+ {
+  "concept": "concentration-quenching",
+  "expr": "26317-20566",
+  "value": 5751,
+  "tol": 0.5,
+  "note": "⁵D₃→⁵D₄ 能量"
+ },
+ {
+  "concept": "concentration-quenching",
+  "expr": "5814-124",
+  "value": 5690,
+  "tol": 0.5,
+  "note": "⁷F₆→⁷F₀ 能量"
+ },
+ {
+  "concept": "concentration-quenching",
+  "expr": "Math.cbrt(0.16/0.02)",
+  "value": 2,
+  "tol": 0.001,
+  "note": "测验答案"
+ },
+ {
+  "concept": "concentration-quenching",
+  "expr": "Math.sqrt(0.16/0.02)",
+  "value": 2.8,
+  "tol": 0.05,
+  "note": "测验：误取平方根"
+ },
+ {
+  "concept": "concentration-quenching",
+  "expr": "2*Math.cbrt(3*262.48/(4*Math.PI*0.70*2))",
+  "value": 7.1,
+  "tol": 0.05,
+  "note": "Ca₂YSbO₆:Eu³⁺ 临界距离 Å"
+ },
+ {
+  "concept": "concentration-quenching",
+  "expr": "3*262.48",
+  "value": 787.4,
+  "tol": 0.05,
+  "note": "分子"
+ },
+ {
+  "concept": "concentration-quenching",
+  "expr": "4*Math.PI*0.70*2",
+  "value": 17.59,
+  "tol": 0.005,
+  "note": "分母"
+ },
+ {
+  "concept": "concentration-quenching",
+  "expr": "3*262.48/(4*Math.PI*0.70*2)",
+  "value": 44.8,
+  "tol": 0.05,
+  "note": "括号内数值"
+ },
+ {
+  "concept": "concentration-quenching",
+  "expr": "Math.cbrt(3*262.48/(4*Math.PI*0.70*2))",
+  "value": 3.55,
+  "tol": 0.005,
+  "note": "立方根"
+ },
+ {
+  "concept": "concentration-quenching",
+  "expr": "Math.min(5.611,Math.hypot(5.611,5.806,8.057)/2)",
+  "value": 5.6,
+  "tol": 0.05,
+  "note": "由晶胞边长算最近的 Y–Y 距离 Å"
+ },
+ {
+  "concept": "concentration-quenching",
+  "expr": "3*4",
+  "value": 12,
+  "tol": 0.001,
+  "note": "Ba₃Y₄O₉ 每胞 Y 位数，Z = 3"
+ },
+ {
+  "concept": "upconversion",
+  "expr": "Math.log(340/100)/Math.log(4.0/2.0)",
+  "value": 1.77,
+  "tol": 0.005,
+  "note": "双对数斜率"
+ },
+ {
+  "concept": "upconversion",
+  "expr": "2e7/980",
+  "value": 20408,
+  "tol": 0.5,
+  "note": "两个 980 nm 光子的总波数"
+ },
+ {
+  "concept": "upconversion",
+  "expr": "1e7/545",
+  "value": 18349,
+  "tol": 0.5,
+  "note": "545 nm 光子波数"
+ },
+ {
+  "concept": "upconversion",
+  "expr": "1-(1e7/545)/(2e7/980)",
+  "value": 0.1,
+  "tol": 0.005,
+  "note": "留在晶格的能量份额"
+ },
+ {
+  "concept": "upconversion",
+  "expr": "0.105*980/545",
+  "value": 0.19,
+  "tol": 0.002,
+  "note": "每吸收 1 W 得到的绿光功率 W"
+ },
+ {
+  "concept": "upconversion",
+  "expr": "1.2e-20/1.7e-21",
+  "value": 7,
+  "tol": 0.1,
+  "note": "Yb³⁺ 与 Er³⁺ 吸收截面之比"
+ },
+ {
+  "concept": "upconversion",
+  "expr": "21352-200",
+  "value": 21200,
+  "tol": 60,
+  "note": "Tm³⁺ ¹G₄ 相对基态重心，LaF₃ 数据"
+ },
+ {
+  "concept": "upconversion",
+  "expr": "1e7/(21352-200)",
+  "value": 475,
+  "tol": 3,
+  "note": "¹G₄ 到基态的波长"
+ },
+ {
+  "concept": "upconversion",
+  "expr": "Math.ceil((21352-200)/10214)",
+  "value": 3,
+  "tol": 0.001,
+  "note": "到达 ¹G₄ 至少需要的 Yb³⁺ 激发数"
+ },
+ {
+  "concept": "quantum-cutting",
+  "expr": "(2.95-1.50)/(1.50+1)",
+  "value": 0.58,
+  "tol": 0.0005,
+  "note": "交叉弛豫概率"
+ },
+ {
+  "concept": "quantum-cutting",
+  "expr": "100*(1+(2.95-1.50)/(1.50+1))",
+  "value": 158,
+  "tol": 0.5,
+  "note": "量子产率 %"
+ },
+ {
+  "concept": "quantum-cutting",
+  "expr": "1e7/202",
+  "value": 49505,
+  "tol": 0.5,
+  "note": "202 nm 波数"
+ },
+ {
+  "concept": "quantum-cutting",
+  "expr": "2e7/612",
+  "value": 32680,
+  "tol": 0.5,
+  "note": "两个 612 nm 光子的总波数"
+ },
+ {
+  "concept": "quantum-cutting",
+  "expr": "100*(2e7/612)/(1e7/202)",
+  "value": 66,
+  "tol": 0.5,
+  "note": "能量效率上限 %"
+ },
+ {
+  "concept": "quantum-cutting",
+  "expr": "49170-32177",
+  "value": 17000,
+  "tol": 100,
+  "note": "Gd³⁺ ⁶G→⁶P 能量，LaF₃ 数据"
+ },
+ {
+  "concept": "quantum-cutting",
+  "expr": "17293-372",
+  "value": 17000,
+  "tol": 100,
+  "note": "Eu³⁺ ⁷F₁→⁵D₀ 能量，LaF₃ 数据"
+ },
+ {
+  "concept": "quantum-cutting",
+  "expr": "(20566-124)/10214",
+  "value": 2,
+  "tol": 0.01,
+  "note": "Tb³⁺ ⁵D₄ 与 Yb³⁺ 能量之比"
+ },
+ {
+  "concept": "quantum-cutting",
+  "expr": "100*(0.6*2+0.4)",
+  "value": 160,
+  "tol": 0.001,
+  "note": "测验答案 %"
+ },
+ {
+  "concept": "quantum-cutting",
+  "expr": "20927-10001",
+  "value": 10900,
+  "tol": 50,
+  "note": "Pr³⁺ ³P₀→¹G₄ 能量，LaF₃ 数据"
+ },
+ {
+  "concept": "quantum-cutting",
+  "expr": "10001-200",
+  "value": 9800,
+  "tol": 5,
+  "note": "Pr³⁺ ¹G₄→³H₄ 能量，LaF₃ 数据"
+ },
+ {
+  "concept": "thermometry",
+  "expr": "714/0.695",
+  "value": 1027,
+  "tol": 1,
+  "note": "ΔE/k_B，K"
+ },
+ {
+  "concept": "thermometry",
+  "expr": "9.4*Math.exp(-714/0.695/300)",
+  "value": 0.306,
+  "tol": 0.001,
+  "note": "300 K 时强度比"
+ },
+ {
+  "concept": "thermometry",
+  "expr": "714/0.695/300",
+  "value": 3.42,
+  "tol": 0.005,
+  "note": "指数"
+ },
+ {
+  "concept": "thermometry",
+  "expr": "100*714/0.695/300**2",
+  "value": 1.14,
+  "tol": 0.005,
+  "note": "300 K 相对灵敏度 % K⁻¹"
+ },
+ {
+  "concept": "thermometry",
+  "expr": "714/0.695/Math.log(9.4/0.40)",
+  "value": 325,
+  "tol": 0.6,
+  "note": "由 LIR = 0.40 求温度"
+ },
+ {
+  "concept": "thermometry",
+  "expr": "9.4/0.40",
+  "value": 23.5,
+  "tol": 0.001,
+  "note": "B/LIR"
+ },
+ {
+  "concept": "thermometry",
+  "expr": "1/(100*714/0.695/300**2)",
+  "value": 0.9,
+  "tol": 0.05,
+  "note": "1% 强度比误差对应的温度误差 K"
+ },
+ {
+  "concept": "thermometry",
+  "expr": "714/0.695/(2+Math.SQRT2)",
+  "value": 301,
+  "tol": 1,
+  "note": "最佳温区下限 K"
+ },
+ {
+  "concept": "thermometry",
+  "expr": "714/0.695/2",
+  "value": 514,
+  "tol": 1,
+  "note": "最佳温区上限 K"
+ },
+ {
+  "concept": "thermometry",
+  "expr": "100*Math.exp(-700/(0.695*300))",
+  "value": 3.5,
+  "tol": 0.05,
+  "note": "700 cm⁻¹ 的因子 %"
+ },
+ {
+  "concept": "thermometry",
+  "expr": "100*Math.exp(-1400/(0.695*300))",
+  "value": 0.12,
+  "tol": 0.005,
+  "note": "1400 cm⁻¹ 的因子 %"
+ },
+ {
+  "concept": "thermometry",
+  "expr": "1.14*(300/600)**2",
+  "value": 0.29,
+  "tol": 0.006,
+  "note": "测验答案 % K⁻¹"
+ },
+ {
+  "concept": "cpl",
+  "expr": "(2+1.38)/4",
+  "value": 0.845,
+  "tol": 0.0005,
+  "note": "g = 1.38 的左旋份额"
+ },
+ {
+  "concept": "cpl",
+  "expr": "(2+1.38)/(2-1.38)",
+  "value": 5.45,
+  "tol": 0.005,
+  "note": "左右强度比"
+ },
+ {
+  "concept": "cpl",
+  "expr": "100*(2+1.71)/4",
+  "value": 92.8,
+  "tol": 0.06,
+  "note": "g = 1.71 的份额 %"
+ },
+ {
+  "concept": "cpl",
+  "expr": "100*(2+0.01)/4",
+  "value": 50.25,
+  "tol": 0.001,
+  "note": "g = 0.01 的份额 %"
+ },
+ {
+  "concept": "cpl",
+  "expr": "(4-Math.sqrt(16-4*1.38**2))/(2*1.38)",
+  "value": 0.4,
+  "tol": 0.005,
+  "note": "偶极比小根"
+ },
+ {
+  "concept": "cpl",
+  "expr": "(4+Math.sqrt(16-4*1.38**2))/(2*1.38)",
+  "value": 2.5,
+  "tol": 0.05,
+  "note": "偶极比大根"
+ },
+ {
+  "concept": "cpl",
+  "expr": "4e-3/(1+1e-6)*1e3",
+  "value": 4,
+  "tol": 0.001,
+  "note": "x = 10⁻³ 时 g，10⁻³"
+ },
+ {
+  "concept": "cpl",
+  "expr": "4*1/(1+1)",
+  "value": 2,
+  "tol": 0.001,
+  "note": "x = 1 时 g"
+ },
+ {
+  "concept": "cpl",
+  "expr": "100*(2+0.80)/4",
+  "value": 70,
+  "tol": 0.001,
+  "note": "测验答案 %"
+ },
+ {
+  "concept": "cpl",
+  "expr": "100*(1+0.80)/2",
+  "value": 90,
+  "tol": 0.001,
+  "note": "测验：上限误当成 1"
+ }
+]

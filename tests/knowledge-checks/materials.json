@@ -1,0 +1,646 @@
+[
+  {
+    "concept": "sesquioxides",
+    "expr": "10.732**3/16",
+    "value": 77.25,
+    "tol": 0.01,
+    "note": "C 型 Tb₂O₃ 每个化学式单位的体积，Å³"
+  },
+  {
+    "concept": "sesquioxides",
+    "expr": "14.04*3.541*8.725*Math.sin(100.06*Math.PI/180)/6",
+    "value": 71.18,
+    "tol": 0.01,
+    "note": "B 型 Tb₂O₃ 每个化学式单位的体积，Å³"
+  },
+  {
+    "concept": "sesquioxides",
+    "expr": "100*(1-14.04*3.541*8.725*Math.sin(100.06*Math.PI/180)/6/(10.732**3/16))",
+    "value": 7.9,
+    "tol": 0.05,
+    "note": "C→B 体积减小的百分数"
+  },
+  {
+    "concept": "sesquioxides",
+    "expr": "2*158.925+3*15.999",
+    "value": 365.85,
+    "tol": 0.01,
+    "note": "Tb₂O₃ 摩尔质量"
+  },
+  {
+    "concept": "sesquioxides",
+    "expr": "16*365.85/(6.02214e23*10.732**3*1e-24)",
+    "value": 7.86,
+    "tol": 0.01,
+    "note": "C 型密度"
+  },
+  {
+    "concept": "sesquioxides",
+    "expr": "6*365.85/(6.02214e23*14.04*3.541*8.725*Math.sin(100.06*Math.PI/180)*1e-24)",
+    "value": 8.53,
+    "tol": 0.01,
+    "note": "B 型密度"
+  },
+  {
+    "concept": "sesquioxides",
+    "expr": "(2*7+1*6)/3",
+    "value": 6.67,
+    "tol": 0.005,
+    "note": "B 型平均配位数"
+  },
+  {
+    "concept": "sesquioxides",
+    "expr": "(2*11-3*6)/6",
+    "value": 0.667,
+    "tol": 0.001,
+    "note": "Pr₆O₁₁ 中 Pr⁴⁺ 的份额"
+  },
+  {
+    "concept": "ceria",
+    "expr": "0.0328/(2*172.115)*1e6",
+    "value": 95.3,
+    "tol": 0.05,
+    "note": "1 g CeO₂ 放出的 O₂，µmol"
+  },
+  {
+    "concept": "ceria",
+    "expr": "0.0328/(2*172.115)*22414",
+    "value": 2.14,
+    "tol": 0.005,
+    "note": "折合标准状况体积，mL"
+  },
+  {
+    "concept": "ceria",
+    "expr": "100*0.0328/2",
+    "value": 1.64,
+    "tol": 0.005,
+    "note": "空出的氧位百分数"
+  },
+  {
+    "concept": "ceria",
+    "expr": "100*2*0.0328",
+    "value": 6.6,
+    "tol": 0.05,
+    "note": "Ce³⁺ 百分数"
+  },
+  {
+    "concept": "ceria",
+    "expr": "0.5/(2*172.115)*1e6",
+    "value": 1453,
+    "tol": 1,
+    "note": "全部还原到 Ce₂O₃ 的上限，µmol g⁻¹"
+  },
+  {
+    "concept": "ceria",
+    "expr": "100*0.0328/0.5",
+    "value": 6.6,
+    "tol": 0.05,
+    "note": "实际放氧占上限的百分数"
+  },
+  {
+    "concept": "ceria",
+    "expr": "4-2*0.0328",
+    "value": 3.93,
+    "tol": 0.005,
+    "note": "Ce 的平均氧化态"
+  },
+  {
+    "concept": "ceria",
+    "expr": "Math.pow(64,1/6)",
+    "value": 2,
+    "tol": 0.001,
+    "note": "δ 与氧分压的 −1/6 次方关系"
+  },
+  {
+    "concept": "perovskite-garnet",
+    "expr": "(1.216+1.40)/(Math.SQRT2*(0.645+1.40))",
+    "value": 0.905,
+    "tol": 0.0006,
+    "note": "LaFeO₃，九配位 La³⁺"
+  },
+  {
+    "concept": "perovskite-garnet",
+    "expr": "(1.032+1.40)/(Math.SQRT2*(0.645+1.40))",
+    "value": 0.841,
+    "tol": 0.0005,
+    "note": "LuFeO₃，九配位 Lu³⁺"
+  },
+  {
+    "concept": "perovskite-garnet",
+    "expr": "(1.36+1.40)/(Math.SQRT2*(0.645+1.40))",
+    "value": 0.954,
+    "tol": 0.0005,
+    "note": "LaFeO₃，十二配位 La³⁺"
+  },
+  {
+    "concept": "perovskite-garnet",
+    "expr": "(1.216-1.032)/(Math.SQRT2*(0.645+1.40))",
+    "value": 0.064,
+    "tol": 0.0005,
+    "note": "La 到 Lu 的 t 变化"
+  },
+  {
+    "concept": "perovskite-garnet",
+    "expr": "Math.SQRT2*(0.645+1.40)",
+    "value": 2.892,
+    "tol": 0.0005,
+    "note": "分母，Å"
+  },
+  {
+    "concept": "perovskite-garnet",
+    "expr": "100*(1.040/1.019-1)",
+    "value": 2.1,
+    "tol": 0.05,
+    "note": "Tb³⁺ 相对 Y³⁺ 的失配百分数"
+  },
+  {
+    "concept": "perovskite-garnet",
+    "expr": "100*(1-0.985/1.019)",
+    "value": 3.3,
+    "tol": 0.05,
+    "note": "Yb³⁺ 相对 Y³⁺ 的失配百分数"
+  },
+  {
+    "concept": "perovskite-garnet",
+    "expr": "100*(1.109/1.019-1)",
+    "value": 8.8,
+    "tol": 0.05,
+    "note": "Nd³⁺ 相对 Y³⁺ 的失配百分数"
+  },
+  {
+    "concept": "perovskite-garnet",
+    "expr": "100*(1.143/1.019-1)",
+    "value": 12.2,
+    "tol": 0.05,
+    "note": "Ce³⁺ 相对 Y³⁺ 的失配百分数"
+  },
+  {
+    "concept": "perovskite-garnet",
+    "expr": "(1.36+1.40)/(0.645+1.40)",
+    "value": 1.35,
+    "tol": 0.001,
+    "note": "漏掉 √2 时的 t"
+  },
+  {
+    "concept": "phosphors",
+    "expr": "(0.3224-0.3320)/(0.1858-0.3416)",
+    "value": 0.0616,
+    "tol": 0.0001,
+    "note": "冷白样品的 n"
+  },
+  {
+    "concept": "phosphors",
+    "expr": "((n)=>449*n**3+3525*n**2+6823.3*n+5520.33)((0.3224-0.3320)/(0.1858-0.3416))",
+    "value": 5954,
+    "tol": 1,
+    "note": "冷白样品色温，K"
+  },
+  {
+    "concept": "phosphors",
+    "expr": "(0.4569-0.3320)/(0.1858-0.4158)",
+    "value": -0.543,
+    "tol": 0.0001,
+    "note": "暖白样品的 n"
+  },
+  {
+    "concept": "phosphors",
+    "expr": "((n)=>449*n**3+3525*n**2+6823.3*n+5520.33)((0.4569-0.3320)/(0.1858-0.4158))",
+    "value": 2783,
+    "tol": 1,
+    "note": "暖白样品色温，K"
+  },
+  {
+    "concept": "phosphors",
+    "expr": "449*((0.4569-0.3320)/(0.1858-0.4158))**3",
+    "value": -72,
+    "tol": 0.5,
+    "note": "三次项"
+  },
+  {
+    "concept": "phosphors",
+    "expr": "3525*((0.4569-0.3320)/(0.1858-0.4158))**2",
+    "value": 1040,
+    "tol": 1,
+    "note": "二次项"
+  },
+  {
+    "concept": "phosphors",
+    "expr": "6823.3*((0.4569-0.3320)/(0.1858-0.4158))",
+    "value": -3705,
+    "tol": 1,
+    "note": "一次项"
+  },
+  {
+    "concept": "phosphors",
+    "expr": "1e7/650-1e7/(650+25)+1e7/(650-25)-1e7/650",
+    "value": 1180,
+    "tol": 10,
+    "note": "650 nm 处 50 nm 半峰宽对应的波数，cm⁻¹"
+  },
+  {
+    "concept": "lasers",
+    "expr": "0.695035*300",
+    "value": 208.5,
+    "tol": 0.05,
+    "note": "300 K 的 kT，cm⁻¹"
+  },
+  {
+    "concept": "lasers",
+    "expr": "0.695035*77",
+    "value": 53.5,
+    "tol": 0.05,
+    "note": "77 K 的 kT，cm⁻¹"
+  },
+  {
+    "concept": "lasers",
+    "expr": "Math.exp(-619/208.5)/(1+Math.exp(-581/208.5)+Math.exp(-619/208.5)+Math.exp(-786/208.5))",
+    "value": 0.0452,
+    "tol": 0.0001,
+    "note": "Yb:YAG 下能级份额"
+  },
+  {
+    "concept": "lasers",
+    "expr": "(1/(1+Math.exp(-(10634-10327)/208.5)+Math.exp(-(10927-10327)/208.5)))",
+    "value": 0.778,
+    "tol": 0.0005,
+    "note": "Yb:YAG 上能级份额"
+  },
+  {
+    "concept": "lasers",
+    "expr": "100*(Math.exp(-619/208.5)/(1+Math.exp(-581/208.5)+Math.exp(-619/208.5)+Math.exp(-786/208.5)))/(Math.exp(-619/208.5)/(1+Math.exp(-581/208.5)+Math.exp(-619/208.5)+Math.exp(-786/208.5))+(1/(1+Math.exp(-(10634-10327)/208.5)+Math.exp(-(10927-10327)/208.5))))",
+    "value": 5.5,
+    "tol": 0.05,
+    "note": "透明所需激发百分数"
+  },
+  {
+    "concept": "lasers",
+    "expr": "1e5*Math.exp(-2110/208.5)",
+    "value": 4.0,
+    "tol": 0.05,
+    "note": "Nd:YAG 下能级 Boltzmann 因子，10⁻⁵"
+  },
+  {
+    "concept": "lasers",
+    "expr": "1e7/(10327-619)",
+    "value": 1030,
+    "tol": 0.5,
+    "note": "由能级差核对 Yb 激光波长，nm"
+  },
+  {
+    "concept": "lasers",
+    "expr": "1e7/(11507-2110)",
+    "value": 1064,
+    "tol": 0.5,
+    "note": "由能级差核对 Nd 激光波长，nm"
+  },
+  {
+    "concept": "lasers",
+    "expr": "100*(1-808/1064)",
+    "value": 24,
+    "tol": 0.1,
+    "note": "Nd:YAG 量子亏损"
+  },
+  {
+    "concept": "lasers",
+    "expr": "100*(1-941/1030)",
+    "value": 8.6,
+    "tol": 0.05,
+    "note": "Yb:YAG 量子亏损"
+  },
+  {
+    "concept": "lasers",
+    "expr": "100*(1-980/1550)",
+    "value": 36.8,
+    "tol": 0.05,
+    "note": "980 nm 抽运 Er 的量子亏损"
+  },
+  {
+    "concept": "lasers",
+    "expr": "100*(1-1480/1550)",
+    "value": 4.5,
+    "tol": 0.05,
+    "note": "1480 nm 抽运 Er 的量子亏损"
+  },
+  {
+    "concept": "lasers",
+    "expr": "100*(1550/980-1)",
+    "value": 58.2,
+    "tol": 0.05,
+    "note": "干扰项的错误算法"
+  },
+  {
+    "concept": "lasers",
+    "expr": "1e6*Math.exp(-619/53.5)",
+    "value": 9.4,
+    "tol": 0.05,
+    "note": "77 K 下能级布居，10⁻⁶"
+  },
+  {
+    "concept": "scintillators",
+    "expr": "32*662*0.25",
+    "value": 5296,
+    "tol": 0.5,
+    "note": "LYSO 光电子数"
+  },
+  {
+    "concept": "scintillators",
+    "expr": "235.5/Math.sqrt(32*662*0.25)",
+    "value": 3.24,
+    "tol": 0.005,
+    "note": "LYSO 统计项，%"
+  },
+  {
+    "concept": "scintillators",
+    "expr": "Math.sqrt(7.1**2-235.5**2/(32*662*0.25))",
+    "value": 6.3,
+    "tol": 0.05,
+    "note": "LYSO 剩余项，%"
+  },
+  {
+    "concept": "scintillators",
+    "expr": "63*662*0.25",
+    "value": 10427,
+    "tol": 1,
+    "note": "LaBr₃ 光电子数"
+  },
+  {
+    "concept": "scintillators",
+    "expr": "235.5/Math.sqrt(63*662*0.25)",
+    "value": 2.31,
+    "tol": 0.005,
+    "note": "LaBr₃ 统计项，%"
+  },
+  {
+    "concept": "scintillators",
+    "expr": "Math.sqrt(2.9**2-235.5**2/(63*662*0.25))",
+    "value": 1.8,
+    "tol": 0.05,
+    "note": "LaBr₃ 剩余项，%"
+  },
+  {
+    "concept": "scintillators",
+    "expr": "Math.sqrt(63/32)",
+    "value": 1.4,
+    "tol": 0.01,
+    "note": "统计项之比"
+  },
+  {
+    "concept": "scintillators",
+    "expr": "Math.sqrt(7.1**2-3.24**2+3.24**2/2)",
+    "value": 6.7,
+    "tol": 0.05,
+    "note": "效率加倍后的分辨率，%"
+  },
+  {
+    "concept": "scintillators",
+    "expr": "3.24/Math.sqrt(2)",
+    "value": 2.29,
+    "tol": 0.005,
+    "note": "效率加倍后的统计项，%"
+  },
+  {
+    "concept": "scintillators",
+    "expr": "7.1/Math.sqrt(2)",
+    "value": 5.0,
+    "tol": 0.05,
+    "note": "干扰项的错误算法"
+  },
+  {
+    "concept": "scintillators",
+    "expr": "1.8*7.1/(1.8*174.967+0.2*88.906+28.085+5*15.999)*6.02214e23*0.026*Math.LN2/(3.76e10*3.15576e7)",
+    "value": 265,
+    "tol": 1,
+    "note": "LYSO 中 ¹⁷⁶Lu 的活度，Bq cm⁻³"
+  },
+  {
+    "concept": "persistent-luminescence",
+    "expr": "8.617333e-5*300",
+    "value": 0.02585,
+    "tol": 1e-05,
+    "note": "300 K 的 kT，eV"
+  },
+  {
+    "concept": "persistent-luminescence",
+    "expr": "Math.exp(0.65/(8.617333e-5*300))/1e10",
+    "value": 8.3,
+    "tol": 0.1,
+    "note": "0.65 eV 陷阱的停留时间，s"
+  },
+  {
+    "concept": "persistent-luminescence",
+    "expr": "Math.exp(0.75/(8.617333e-5*300))/1e10",
+    "value": 400,
+    "tol": 5,
+    "note": "0.75 eV 陷阱的停留时间，s"
+  },
+  {
+    "concept": "persistent-luminescence",
+    "expr": "Math.exp(0.85/(8.617333e-5*300))/1e14",
+    "value": 1.9,
+    "tol": 0.05,
+    "note": "0.85 eV 陷阱的停留时间，10⁴ s"
+  },
+  {
+    "concept": "persistent-luminescence",
+    "expr": "Math.exp(0.85/(8.617333e-5*300))/1e10/3600",
+    "value": 5.3,
+    "tol": 0.05,
+    "note": "0.85 eV 陷阱的停留时间，h"
+  },
+  {
+    "concept": "persistent-luminescence",
+    "expr": "Math.exp(0.65/(8.617333e-5*300))/3600/1e7",
+    "value": 2.3,
+    "tol": 0.05,
+    "note": "0.65 eV 陷阱停留 1 h 所需的频率因子，10⁷ s⁻¹"
+  },
+  {
+    "concept": "persistent-luminescence",
+    "expr": "Math.exp(0.1/0.02585)",
+    "value": 48,
+    "tol": 0.2,
+    "note": "深度增加 0.1 eV 的倍数"
+  },
+  {
+    "concept": "nanocrystals",
+    "expr": "100*(1-Math.pow(1-1.2/10,3))",
+    "value": 31.9,
+    "tol": 0.05,
+    "note": "10 nm 颗粒表层比例，%"
+  },
+  {
+    "concept": "nanocrystals",
+    "expr": "100*(1-Math.pow(1-1.2/30,3))",
+    "value": 11.5,
+    "tol": 0.05,
+    "note": "30 nm 颗粒表层比例，%"
+  },
+  {
+    "concept": "nanocrystals",
+    "expr": "100*(1-Math.pow(1-1.2/100,3))",
+    "value": 3.6,
+    "tol": 0.05,
+    "note": "100 nm 颗粒表层比例，%"
+  },
+  {
+    "concept": "nanocrystals",
+    "expr": "(1-Math.pow(0.88,3))/(1-Math.pow(0.988,3))",
+    "value": 9,
+    "tol": 0.1,
+    "note": "表层比例的倍数"
+  },
+  {
+    "concept": "nanocrystals",
+    "expr": "0.3/0.005",
+    "value": 60,
+    "tol": 0.1,
+    "note": "量子产率之比"
+  },
+  {
+    "concept": "nanocrystals",
+    "expr": "Math.pow(15/(15+2*7.5),3)",
+    "value": 0.125,
+    "tol": 0.0001,
+    "note": "核占总体积的比例"
+  },
+  {
+    "concept": "superconductors",
+    "expr": "(2*6.92-3-4)/3",
+    "value": 2.28,
+    "tol": 0.005,
+    "note": "YBa₂Cu₃O₆.₉₂ 的 Cu 平均氧化态"
+  },
+  {
+    "concept": "superconductors",
+    "expr": "(2*7-4-4)/3",
+    "value": 2.0,
+    "tol": 0.001,
+    "note": "Pr⁴⁺ 假设下的 Cu 平均氧化态"
+  },
+  {
+    "concept": "superconductors",
+    "expr": "(2*7-3*3)/2",
+    "value": 2.5,
+    "tol": 0.001,
+    "note": "La₃Ni₂O₇ 的 Ni 平均氧化态"
+  },
+  {
+    "concept": "superconductors",
+    "expr": "250*Math.pow(2,-0.5)",
+    "value": 177,
+    "tol": 0.5,
+    "note": "氘化后的 T_c，K"
+  },
+  {
+    "concept": "superconductors",
+    "expr": "250*Math.pow(2,0.5)",
+    "value": 354,
+    "tol": 0.5,
+    "note": "干扰项：指数符号取反"
+  },
+  {
+    "concept": "superconductors",
+    "expr": "267-243",
+    "value": 24,
+    "tol": 0.01,
+    "note": "La–Sc–H 起始与零电阻温度之差，K"
+  },
+  {
+    "concept": "hydrogen-storage",
+    "expr": "100*6*1.008/(138.905+5*58.693+6*1.008)",
+    "value": 1.38,
+    "tol": 0.005,
+    "note": "LaNi₅H₆ 的氢质量分数，%"
+  },
+  {
+    "concept": "hydrogen-storage",
+    "expr": "138.905+5*58.693",
+    "value": 432.37,
+    "tol": 0.01,
+    "note": "LaNi₅ 摩尔质量"
+  },
+  {
+    "concept": "hydrogen-storage",
+    "expr": "5.410**2*Math.sqrt(3)/2*4.293",
+    "value": 108.8,
+    "tol": 0.05,
+    "note": "LaNi₅H₆ 晶胞体积，Å³"
+  },
+  {
+    "concept": "hydrogen-storage",
+    "expr": "6*1.008*1.66054/(5.410**2*Math.sqrt(3)/2*4.293)*1000",
+    "value": 92,
+    "tol": 0.5,
+    "note": "体积储氢密度，kg m⁻³"
+  },
+  {
+    "concept": "hydrogen-storage",
+    "expr": "100*(5.410**2*4.293/(5.013**2*3.987)-1)",
+    "value": 25,
+    "tol": 0.5,
+    "note": "吸氢后的体积膨胀，%"
+  },
+  {
+    "concept": "hydrogen-storage",
+    "expr": "32000/110",
+    "value": 291,
+    "tol": 0.2,
+    "note": "放氢平台为 1 bar 的温度，K"
+  },
+  {
+    "concept": "hydrogen-storage",
+    "expr": "Math.exp(-32000/(8.314*353.15)+110/8.314)",
+    "value": 10.3,
+    "tol": 0.05,
+    "note": "80 °C 的平台压，bar"
+  },
+  {
+    "concept": "hydrogen-storage",
+    "expr": "6*96485/(3.6*432.37)",
+    "value": 372,
+    "tol": 0.5,
+    "note": "理论电化学容量，mAh g⁻¹"
+  },
+  {
+    "concept": "hydrogen-storage",
+    "expr": "3*32/0.43237",
+    "value": 220,
+    "tol": 5,
+    "note": "1 kg LaNi₅ 吸满放热，kJ"
+  },
+  {
+    "concept": "hydrogen-storage",
+    "expr": "Math.exp(-4000/(8.314*298))",
+    "value": 0.2,
+    "tol": 0.005,
+    "note": "焓增加 4 kJ mol⁻¹ 后的压力比"
+  },
+  {
+    "concept": "hydrogen-storage",
+    "expr": "32/36",
+    "value": 0.89,
+    "tol": 0.002,
+    "note": "干扰项的错误算法"
+  },
+  {
+    "concept": "hydrogen-storage",
+    "expr": "74000/128-273.15",
+    "value": 305,
+    "tol": 1,
+    "note": "MgH₂ 在 1 bar 放氢的温度，°C"
+  },
+  {
+    "concept": "hydrogen-storage",
+    "expr": "Math.exp(-32000/(8.314*293.15)+110/8.314)",
+    "value": 1.1,
+    "tol": 0.05,
+    "note": "20 °C 的平台压，bar"
+  },
+  {
+    "concept": "hydrogen-storage",
+    "expr": "100*2*1.008/(24.305+2*1.008)",
+    "value": 7.7,
+    "tol": 0.05,
+    "note": "MgH₂ 的氢质量分数，%"
+  }
+]

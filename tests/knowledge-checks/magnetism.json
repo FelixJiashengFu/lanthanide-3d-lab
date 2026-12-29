@@ -1,0 +1,1017 @@
+[
+  {
+    "concept": "effective-moment",
+    "expr": "(6.02214076e23*Math.pow(9.2740100657e-21,2)/(3*1.380649e-16))",
+    "value": 0.12505,
+    "tol": 1e-05,
+    "note": "χT 前置常数，cm³ K mol⁻¹"
+  },
+  {
+    "concept": "effective-moment",
+    "expr": "1.2*Math.sqrt(7.5*8.5)",
+    "value": 9.58,
+    "tol": 0.005,
+    "note": "Er³⁺ 有效磁矩"
+  },
+  {
+    "concept": "effective-moment",
+    "expr": "(6.02214076e23*Math.pow(9.2740100657e-21,2)/(3*1.380649e-16))*1.44*7.5*8.5",
+    "value": 11.48,
+    "tol": 0.005,
+    "note": "Er³⁺ χT"
+  },
+  {
+    "concept": "effective-moment",
+    "expr": "2*Math.sqrt(1.5*2.5)",
+    "value": 3.87,
+    "tol": 0.005,
+    "note": "Er³⁺ 自旋式磁矩"
+  },
+  {
+    "concept": "effective-moment",
+    "expr": "(6.02214076e23*Math.pow(9.2740100657e-21,2)/(3*1.380649e-16))*4*1.5*2.5",
+    "value": 1.88,
+    "tol": 0.005,
+    "note": "Er³⁺ 自旋式 χT"
+  },
+  {
+    "concept": "effective-moment",
+    "expr": "(1.44*7.5*8.5)/(4*1.5*2.5)",
+    "value": 6,
+    "tol": 0.3,
+    "note": "两种算法的 χT 之比"
+  },
+  {
+    "concept": "effective-moment",
+    "expr": "(6.02214076e23*Math.pow(9.2740100657e-21,2)/(3*1.380649e-16))*Math.pow(6/7,2)*2.5*3.5",
+    "value": 0.8,
+    "tol": 0.005,
+    "note": "Ce³⁺ χT"
+  },
+  {
+    "concept": "effective-moment",
+    "expr": "(6.02214076e23*Math.pow(9.2740100657e-21,2)/(3*1.380649e-16))*Math.pow(4/5,2)*4*5",
+    "value": 1.6,
+    "tol": 0.005,
+    "note": "Pr³⁺ χT"
+  },
+  {
+    "concept": "effective-moment",
+    "expr": "(6.02214076e23*Math.pow(9.2740100657e-21,2)/(3*1.380649e-16))*Math.pow(8/11,2)*4.5*5.5",
+    "value": 1.64,
+    "tol": 0.005,
+    "note": "Nd³⁺ χT"
+  },
+  {
+    "concept": "effective-moment",
+    "expr": "(6.02214076e23*Math.pow(9.2740100657e-21,2)/(3*1.380649e-16))*4*3.5*4.5",
+    "value": 7.88,
+    "tol": 0.005,
+    "note": "Gd³⁺ χT"
+  },
+  {
+    "concept": "effective-moment",
+    "expr": "(6.02214076e23*Math.pow(9.2740100657e-21,2)/(3*1.380649e-16))*Math.pow(3/2,2)*6*7",
+    "value": 11.82,
+    "tol": 0.005,
+    "note": "Tb³⁺ χT"
+  },
+  {
+    "concept": "effective-moment",
+    "expr": "(6.02214076e23*Math.pow(9.2740100657e-21,2)/(3*1.380649e-16))*Math.pow(1+(7.5*8.5+2.5*3.5-5*6)/(2*7.5*8.5),2)*7.5*8.5",
+    "value": 14.17,
+    "tol": 0.005,
+    "note": "Dy³⁺ χT，g 由 S、L、J 重算"
+  },
+  {
+    "concept": "effective-moment",
+    "expr": "(1+(7.5*8.5+2.5*3.5-5*6)/(2*7.5*8.5))*Math.sqrt(7.5*8.5)",
+    "value": 10.65,
+    "tol": 0.005,
+    "note": "Dy³⁺ 有效磁矩"
+  },
+  {
+    "concept": "effective-moment",
+    "expr": "(6.02214076e23*Math.pow(9.2740100657e-21,2)/(3*1.380649e-16))*Math.pow(5/4,2)*8*9",
+    "value": 14.07,
+    "tol": 0.005,
+    "note": "Ho³⁺ χT"
+  },
+  {
+    "concept": "effective-moment",
+    "expr": "(6.02214076e23*Math.pow(9.2740100657e-21,2)/(3*1.380649e-16))*Math.pow(7/6,2)*6*7",
+    "value": 7.15,
+    "tol": 0.005,
+    "note": "Tm³⁺ χT"
+  },
+  {
+    "concept": "effective-moment",
+    "expr": "(6.02214076e23*Math.pow(9.2740100657e-21,2)/(3*1.380649e-16))*Math.pow(8/7,2)*3.5*4.5",
+    "value": 2.57,
+    "tol": 0.005,
+    "note": "Yb³⁺ χT"
+  },
+  {
+    "concept": "effective-moment",
+    "expr": "(6.02214076e23*Math.pow(9.2740100657e-21,2)/(3*1.380649e-16))*Math.pow(4/3*7.5,2)",
+    "value": 12.5,
+    "tol": 0.01,
+    "note": "只剩 ±15/2 双重态时的粉末 χT"
+  },
+  {
+    "concept": "effective-moment",
+    "expr": "Math.sqrt(1/(6.02214076e23*Math.pow(9.2740100657e-21,2)/(3*1.380649e-16)))",
+    "value": 2.828,
+    "tol": 0.001,
+    "note": "μeff 与 √C 的换算系数"
+  },
+  {
+    "concept": "effective-moment",
+    "expr": "(6.02214076e23*Math.pow(9.2740100657e-21,2)/(3*1.380649e-16))*4*2*3",
+    "value": 3.0,
+    "tol": 0.01,
+    "note": "Ho³⁺ 误用自旋式的干扰项"
+  },
+  {
+    "concept": "effective-moment",
+    "expr": "(6.02214076e23*Math.pow(9.2740100657e-21,2)/(3*1.380649e-16))*Math.pow(5/4,2)*64",
+    "value": 12.5,
+    "tol": 0.05,
+    "note": "Ho³⁺ 误用 J² 的干扰项"
+  },
+  {
+    "concept": "effective-moment",
+    "expr": "(6.02214076e23*Math.pow(9.2740100657e-21,2)/(3*1.380649e-16))*4*8*9",
+    "value": 36.0,
+    "tol": 0.1,
+    "note": "Ho³⁺ 误用 g = 2 的干扰项"
+  },
+  {
+    "concept": "van-vleck",
+    "expr": "1000*24*(6.02214076e23*Math.pow(9.2740100657e-21,2)/(3*1.380649e-16))/471",
+    "value": 6.37,
+    "tol": 0.005,
+    "note": "EuBO₃ 平台，10⁻³ cm³ mol⁻¹"
+  },
+  {
+    "concept": "van-vleck",
+    "expr": "5*24*(6.02214076e23*Math.pow(9.2740100657e-21,2)/(3*1.380649e-16))/471",
+    "value": 0.032,
+    "tol": 0.0005,
+    "note": "5 K 的 χT"
+  },
+  {
+    "concept": "van-vleck",
+    "expr": "Math.sqrt(5*24/471)",
+    "value": 0.5,
+    "tol": 0.006,
+    "note": "5 K 的表观磁矩，μB"
+  },
+  {
+    "concept": "van-vleck",
+    "expr": "1000*(6.02214076e23*Math.pow(9.2740100657e-21,2)/(3*1.380649e-16))/471*(x=>{const e=j=>Math.exp(-x*j*(j+1)/2);const a=[24,13.5*x-1.5,67.5*x-2.5,189*x-3.5,405*x-4.5,742.5*x-5.5,1228.5*x-6.5];let s=0,z=0;for(let j=0;j<7;j++){s+=a[j]*e(j);z+=(2*j+1)*e(j);}return s/z;})(471/300)",
+    "value": 4.62,
+    "tol": 0.005,
+    "note": "300 K 完整 Van Vleck 公式的 χ，10⁻³ cm³ mol⁻¹"
+  },
+  {
+    "concept": "van-vleck",
+    "expr": "300*(6.02214076e23*Math.pow(9.2740100657e-21,2)/(3*1.380649e-16))/471*(x=>{const e=j=>Math.exp(-x*j*(j+1)/2);const a=[24,13.5*x-1.5,67.5*x-2.5,189*x-3.5,405*x-4.5,742.5*x-5.5,1228.5*x-6.5];let s=0,z=0;for(let j=0;j<7;j++){s+=a[j]*e(j);z+=(2*j+1)*e(j);}return s/z;})(471/300)",
+    "value": 1.39,
+    "tol": 0.005,
+    "note": "300 K 的 χT"
+  },
+  {
+    "concept": "van-vleck",
+    "expr": "Math.sqrt(300/471*(x=>{const e=j=>Math.exp(-x*j*(j+1)/2);const a=[24,13.5*x-1.5,67.5*x-2.5,189*x-3.5,405*x-4.5,742.5*x-5.5,1228.5*x-6.5];let s=0,z=0;for(let j=0;j<7;j++){s+=a[j]*e(j);z+=(2*j+1)*e(j);}return s/z;})(471/300))",
+    "value": 3.33,
+    "tol": 0.005,
+    "note": "300 K 的有效磁矩，μB"
+  },
+  {
+    "concept": "van-vleck",
+    "expr": "100*(1-Math.sqrt(300/471*(x=>{const e=j=>Math.exp(-x*j*(j+1)/2);const a=[24,13.5*x-1.5,67.5*x-2.5,189*x-3.5,405*x-4.5,742.5*x-5.5,1228.5*x-6.5];let s=0,z=0;for(let j=0;j<7;j++){s+=a[j]*e(j);z+=(2*j+1)*e(j);}return s/z;})(471/300))/3.43)",
+    "value": 3,
+    "tol": 0.3,
+    "note": "与实测 3.43 的相对偏差，%"
+  },
+  {
+    "concept": "van-vleck",
+    "expr": "(x=>{let s=0,z=0;for(let j=0;j<7;j++){const w=(2*j+1)*Math.exp(-x*j*(j+1)/2);s+=w*2.25*j*(j+1);z+=w;}return Math.sqrt(s/z);})(471/300)",
+    "value": 1.4,
+    "tol": 0.05,
+    "note": "只加 Curie 项的 300 K 磁矩，μB"
+  },
+  {
+    "concept": "van-vleck",
+    "expr": "(2*6*2.5/(Math.pow(2/7,2)*2.5*Math.pow(3.5,2)))*300/1450",
+    "value": 2.5,
+    "tol": 0.05,
+    "note": "Sm³⁺ 混合项与基态 Curie 项之比"
+  },
+  {
+    "concept": "van-vleck",
+    "expr": "2/7*Math.sqrt(2.5*3.5)",
+    "value": 0.85,
+    "tol": 0.006,
+    "note": "Sm³⁺ 自由离子磁矩，μB"
+  },
+  {
+    "concept": "van-vleck",
+    "expr": "0.37/((6.02214076e23*Math.pow(9.2740100657e-21,2)/(3*1.380649e-16))*Math.pow(2/7,2)*2.5*3.5)",
+    "value": 4,
+    "tol": 0.2,
+    "note": "Sm³⁺ 聚合物 χT 与基态理论值之比"
+  },
+  {
+    "concept": "van-vleck",
+    "expr": "Math.sqrt(40/10)",
+    "value": 2,
+    "tol": 0.001,
+    "note": "χ 恒定时磁矩随温度的倍率"
+  },
+  {
+    "concept": "van-vleck",
+    "expr": "100*(550/471-1)",
+    "value": 17,
+    "tol": 0.5,
+    "note": "两种 λ 的平台差，%"
+  },
+  {
+    "concept": "van-vleck",
+    "expr": "100*(Math.pow(550/471,2)-1)",
+    "value": 36,
+    "tol": 0.5,
+    "note": "平方反比干扰项，%"
+  },
+  {
+    "concept": "anisotropy",
+    "expr": "3*7.5*7.5-7.5*8.5",
+    "value": 105,
+    "tol": 0.001,
+    "note": "m = 15/2 的方括号"
+  },
+  {
+    "concept": "anisotropy",
+    "expr": "3*0.5*0.5-7.5*8.5",
+    "value": -63,
+    "tol": 0.001,
+    "note": "m = 1/2 的方括号"
+  },
+  {
+    "concept": "anisotropy",
+    "expr": "300*(-0.006349)*(3*7.5*7.5-7.5*8.5)",
+    "value": -200,
+    "tol": 0.5,
+    "note": "Dy³⁺ ±15/2 能量，cm⁻¹"
+  },
+  {
+    "concept": "anisotropy",
+    "expr": "300*(-0.006349)*(3*0.5*0.5-7.5*8.5)",
+    "value": 120,
+    "tol": 0.5,
+    "note": "Dy³⁺ ±1/2 能量，cm⁻¹"
+  },
+  {
+    "concept": "anisotropy",
+    "expr": "300*0.002540*(3*7.5*7.5-7.5*8.5)",
+    "value": 80,
+    "tol": 0.5,
+    "note": "Er³⁺ ±15/2 能量，cm⁻¹"
+  },
+  {
+    "concept": "anisotropy",
+    "expr": "300*0.002540*(3*0.5*0.5-7.5*8.5)",
+    "value": -48,
+    "tol": 0.5,
+    "note": "Er³⁺ ±1/2 能量，cm⁻¹"
+  },
+  {
+    "concept": "anisotropy",
+    "expr": "2*(1+(7.5*8.5+2.5*3.5-5*6)/(2*7.5*8.5))*7.5",
+    "value": 20,
+    "tol": 0.001,
+    "note": "Dy³⁺ 纯 ±15/2 的 g_z"
+  },
+  {
+    "concept": "anisotropy",
+    "expr": "300*0.010101*((3*36-42)-(0-42))",
+    "value": 327,
+    "tol": 0.5,
+    "note": "Tb³⁺ 能级差，cm⁻¹"
+  },
+  {
+    "concept": "anisotropy",
+    "expr": "300*0.010101*36",
+    "value": 109,
+    "tol": 0.5,
+    "note": "Tb³⁺ 漏掉系数 3 的干扰项"
+  },
+  {
+    "concept": "anisotropy",
+    "expr": "300*0.010101*(3*36-42)",
+    "value": 200,
+    "tol": 0.5,
+    "note": "Tb³⁺ ±6 相对重心，cm⁻¹"
+  },
+  {
+    "concept": "anisotropy",
+    "expr": "300*0.010101*42",
+    "value": 127,
+    "tol": 0.5,
+    "note": "Tb³⁺ m = 0 相对重心，cm⁻¹"
+  },
+  {
+    "concept": "exchange",
+    "expr": "1.1*3.672",
+    "value": 4.04,
+    "tol": 0.005,
+    "note": "最近邻的 x"
+  },
+  {
+    "concept": "exchange",
+    "expr": "1.1*3.672*Math.sqrt(3)",
+    "value": 7.0,
+    "tol": 0.005,
+    "note": "次近邻的 x"
+  },
+  {
+    "concept": "exchange",
+    "expr": "1.1*2*3.672",
+    "value": 8.08,
+    "tol": 0.005,
+    "note": "第三近邻的 x"
+  },
+  {
+    "concept": "exchange",
+    "expr": "3.672*Math.sqrt(3)",
+    "value": 6.36,
+    "tol": 0.005,
+    "note": "次近邻距离，Å"
+  },
+  {
+    "concept": "exchange",
+    "expr": "2*3.672",
+    "value": 7.34,
+    "tol": 0.005,
+    "note": "第三近邻距离，Å"
+  },
+  {
+    "concept": "exchange",
+    "expr": "1000*(x=>(Math.sin(x)-x*Math.cos(x))/Math.pow(x,4))(1.1*3.672)",
+    "value": 6.5,
+    "tol": 0.05,
+    "note": "最近邻 F，10⁻³"
+  },
+  {
+    "concept": "exchange",
+    "expr": "1000*(x=>(Math.sin(x)-x*Math.cos(x))/Math.pow(x,4))(1.1*3.672*Math.sqrt(3))",
+    "value": -1.9,
+    "tol": 0.05,
+    "note": "次近邻 F，10⁻³"
+  },
+  {
+    "concept": "exchange",
+    "expr": "10000*(x=>(Math.sin(x)-x*Math.cos(x))/Math.pow(x,4))(1.1*2*3.672)",
+    "value": 6.5,
+    "tol": 0.05,
+    "note": "第三近邻 F，10⁻⁴"
+  },
+  {
+    "concept": "exchange",
+    "expr": "(()=>{let a=4,b=5;for(let i=0;i<60;i++){const m=(a+b)/2;if(Math.sin(m)-m*Math.cos(m)>0)a=m;else b=m;}return a;})()",
+    "value": 4.49,
+    "tol": 0.005,
+    "note": "F 的第一个零点"
+  },
+  {
+    "concept": "exchange",
+    "expr": "(()=>{let a=4,b=5;for(let i=0;i<60;i++){const m=(a+b)/2;if(Math.sin(m)-m*Math.cos(m)>0)a=m;else b=m;}return a/1.1;})()",
+    "value": 4.08,
+    "tol": 0.006,
+    "note": "零点对应距离，Å"
+  },
+  {
+    "concept": "exchange",
+    "expr": "1*3.5*4.5",
+    "value": 15.75,
+    "tol": 0.005,
+    "note": "Gd 的 G"
+  },
+  {
+    "concept": "exchange",
+    "expr": "0.25*6*7",
+    "value": 10.5,
+    "tol": 0.005,
+    "note": "Tb 的 G"
+  },
+  {
+    "concept": "exchange",
+    "expr": "Math.pow(1/3,2)*7.5*8.5",
+    "value": 7.08,
+    "tol": 0.005,
+    "note": "Dy 的 G"
+  },
+  {
+    "concept": "exchange",
+    "expr": "Math.pow(1/4,2)*8*9",
+    "value": 4.5,
+    "tol": 0.005,
+    "note": "Ho 的 G"
+  },
+  {
+    "concept": "exchange",
+    "expr": "Math.pow(1/5,2)*7.5*8.5",
+    "value": 2.55,
+    "tol": 0.005,
+    "note": "Er 的 G"
+  },
+  {
+    "concept": "exchange",
+    "expr": "Math.pow(1/6,2)*6*7",
+    "value": 1.17,
+    "tol": 0.005,
+    "note": "Tm 的 G"
+  },
+  {
+    "concept": "exchange",
+    "expr": "293/15.75",
+    "value": 19,
+    "tol": 0.5,
+    "note": "Gd 的 T/G，K"
+  },
+  {
+    "concept": "exchange",
+    "expr": "58/(Math.pow(1/6,2)*6*7)",
+    "value": 50,
+    "tol": 0.5,
+    "note": "Tm 的 T/G，K"
+  },
+  {
+    "concept": "exchange",
+    "expr": "293*0.04*7.5*8.5/15.75",
+    "value": 47,
+    "tol": 0.5,
+    "note": "Er 的标度预测，K"
+  },
+  {
+    "concept": "exchange",
+    "expr": "293*Math.pow(1.2,2)*63.75/(4*15.75)",
+    "value": 427,
+    "tol": 1,
+    "note": "按 μeff² 标度的干扰项，K"
+  },
+  {
+    "concept": "exchange",
+    "expr": "293*0.2*63.75/15.75",
+    "value": 237,
+    "tol": 0.5,
+    "note": "漏平方的干扰项，K"
+  },
+  {
+    "concept": "single-molecule-magnet",
+    "expr": "Math.pow(10,-11.55)*1e12",
+    "value": 2.8,
+    "tol": 0.05,
+    "note": "指前时间，10⁻¹² s"
+  },
+  {
+    "concept": "single-molecule-magnet",
+    "expr": "Math.pow(10,-5.5)*1e6",
+    "value": 3.2,
+    "tol": 0.05,
+    "note": "Raman 系数，10⁻⁶"
+  },
+  {
+    "concept": "single-molecule-magnet",
+    "expr": "1843/0.695035",
+    "value": 2652,
+    "tol": 1,
+    "note": "能垒换算，K"
+  },
+  {
+    "concept": "single-molecule-magnet",
+    "expr": "1843/(0.695035*80)",
+    "value": 33.1,
+    "tol": 0.06,
+    "note": "80 K 的指数"
+  },
+  {
+    "concept": "single-molecule-magnet",
+    "expr": "Math.pow(10,-11.55)*Math.exp(1843/(0.695035*80))",
+    "value": 700,
+    "tol": 5,
+    "note": "80 K 只算 Orbach 的 τ，s"
+  },
+  {
+    "concept": "single-molecule-magnet",
+    "expr": "Math.pow(10,-5.5)*Math.pow(80,3.01)",
+    "value": 1.7,
+    "tol": 0.05,
+    "note": "80 K 的 Raman 速率，s⁻¹"
+  },
+  {
+    "concept": "single-molecule-magnet",
+    "expr": "1/(Math.pow(10,-5.5)*Math.pow(80,3.01))",
+    "value": 0.59,
+    "tol": 0.005,
+    "note": "80 K 的 Raman 时间，s"
+  },
+  {
+    "concept": "single-molecule-magnet",
+    "expr": "Math.log10(Math.pow(10,-11.55)*Math.exp(1843/(0.695035*80))*Math.pow(10,-5.5)*Math.pow(80,3.01))",
+    "value": 3.07,
+    "tol": 0.05,
+    "note": "两过程速率相差的数量级"
+  },
+  {
+    "concept": "single-molecule-magnet",
+    "expr": "Math.pow(10,11.55)*Math.exp(-1843/(0.695035*105))",
+    "value": 3.8,
+    "tol": 0.05,
+    "note": "105 K 的 Orbach 速率，s⁻¹"
+  },
+  {
+    "concept": "single-molecule-magnet",
+    "expr": "Math.pow(10,-5.5)*Math.pow(105,3.01)",
+    "value": 3.8,
+    "tol": 0.05,
+    "note": "105 K 的 Raman 速率，s⁻¹"
+  },
+  {
+    "concept": "single-molecule-magnet",
+    "expr": "2743*0.695035",
+    "value": 1907,
+    "tol": 1,
+    "note": "2026 年分子的能垒换算，cm⁻¹"
+  },
+  {
+    "concept": "single-molecule-magnet",
+    "expr": "1e-11*Math.exp(1800/60)",
+    "value": 107,
+    "tol": 1,
+    "note": "60 K 弛豫时间，s"
+  },
+  {
+    "concept": "single-molecule-magnet",
+    "expr": "30*1e-11*1e10",
+    "value": 3,
+    "tol": 0.01,
+    "note": "误用乘法的干扰项，10⁻¹⁰ s"
+  },
+  {
+    "concept": "permanent-magnet",
+    "expr": "100*53*7.9577/(1.6*1.6/(4*4e-7*Math.PI)/1000)",
+    "value": 83,
+    "tol": 0.5,
+    "note": "53 MGOe 占上限的百分比，文中写八成"
+  },
+  {
+    "concept": "permanent-magnet",
+    "expr": "1.6*1.6/(4*4e-7*Math.PI)/1000",
+    "value": 509,
+    "tol": 0.5,
+    "note": "Nd₂Fe₁₄B 上限，kJ m⁻³"
+  },
+  {
+    "concept": "permanent-magnet",
+    "expr": "1.081*1.081/(4*4e-7*Math.PI)/1000",
+    "value": 232,
+    "tol": 1.5,
+    "note": "SmCo₅ 上限，kJ m⁻³"
+  },
+  {
+    "concept": "permanent-magnet",
+    "expr": "29.08*7.9577",
+    "value": 231,
+    "tol": 0.5,
+    "note": "SmCo₅ 上限由 29.08 MGOe 换算"
+  },
+  {
+    "concept": "permanent-magnet",
+    "expr": "59*7.9577",
+    "value": 470,
+    "tol": 1,
+    "note": "59 MGOe 换算，kJ m⁻³"
+  },
+  {
+    "concept": "permanent-magnet",
+    "expr": "100/(4*Math.PI)",
+    "value": 7.96,
+    "tol": 0.005,
+    "note": "1 MGOe 对应的 kJ m⁻³"
+  },
+  {
+    "concept": "permanent-magnet",
+    "expr": "100*(1685/1180-1)",
+    "value": 43,
+    "tol": 0.5,
+    "note": "矫顽力增幅，%"
+  },
+  {
+    "concept": "permanent-magnet",
+    "expr": "100*(1-1.395/1.407)",
+    "value": 0.9,
+    "tol": 0.05,
+    "note": "剩磁损失，%"
+  },
+  {
+    "concept": "permanent-magnet",
+    "expr": "1.395*1.395/(4*4e-7*Math.PI)/1000",
+    "value": 387,
+    "tol": 0.5,
+    "note": "扩散后剩磁对应的上限，kJ m⁻³"
+  },
+  {
+    "concept": "permanent-magnet",
+    "expr": "100*347.98/(1.395*1.395/(4*4e-7*Math.PI)/1000)",
+    "value": 90,
+    "tol": 0.5,
+    "note": "实测占上限的百分比"
+  },
+  {
+    "concept": "permanent-magnet",
+    "expr": "1.25*1.25/(4*4e-7*Math.PI)/1000",
+    "value": 311,
+    "tol": 0.5,
+    "note": "测验答案，kJ m⁻³"
+  },
+  {
+    "concept": "permanent-magnet",
+    "expr": "1.25*1.25/(4e-7*Math.PI)/1000",
+    "value": 1243,
+    "tol": 1,
+    "note": "漏掉 4 的干扰项"
+  },
+  {
+    "concept": "permanent-magnet",
+    "expr": "1.25*1.25/(2*4e-7*Math.PI)/1000",
+    "value": 622,
+    "tol": 0.5,
+    "note": "只除以 2 的干扰项"
+  },
+  {
+    "concept": "permanent-magnet",
+    "expr": "1.25/(4*4e-7*Math.PI)/1000",
+    "value": 249,
+    "tol": 0.5,
+    "note": "漏平方的干扰项"
+  },
+  {
+    "concept": "permanent-magnet",
+    "expr": "29.08/64.34",
+    "value": 0.45,
+    "tol": 0.01,
+    "note": "SmCo₅ 与 Nd₂Fe₁₄B 上限之比"
+  },
+  {
+    "concept": "magnetocaloric",
+    "expr": "8.314462618*Math.log(8)",
+    "value": 17.3,
+    "tol": 0.05,
+    "note": "每摩尔 Gd³⁺ 磁熵，J K⁻¹"
+  },
+  {
+    "concept": "magnetocaloric",
+    "expr": "8.314462618*Math.log(8)",
+    "value": 17.29,
+    "tol": 0.005,
+    "note": "算例中的磁熵，J K⁻¹"
+  },
+  {
+    "concept": "magnetocaloric",
+    "expr": "3*157.25+5*69.723+12*15.999",
+    "value": 1012.4,
+    "tol": 0.1,
+    "note": "GGG 摩尔质量，g mol⁻¹"
+  },
+  {
+    "concept": "magnetocaloric",
+    "expr": "3*8.314462618*Math.log(8)/((3*157.25+5*69.723+12*15.999)/1000)",
+    "value": 51.2,
+    "tol": 0.05,
+    "note": "GGG 上限，J kg⁻¹ K⁻¹"
+  },
+  {
+    "concept": "magnetocaloric",
+    "expr": "100*38.4/(3*8.314462618*Math.log(8)/((3*157.25+5*69.723+12*15.999)/1000))",
+    "value": 75,
+    "tol": 0.5,
+    "note": "GGG 实测占上限的百分比"
+  },
+  {
+    "concept": "magnetocaloric",
+    "expr": "157.25+6.94+4*18.998",
+    "value": 240.2,
+    "tol": 0.05,
+    "note": "GdLiF₄ 摩尔质量，g mol⁻¹"
+  },
+  {
+    "concept": "magnetocaloric",
+    "expr": "8.314462618*Math.log(8)/((157.25+6.94+4*18.998)/1000)",
+    "value": 72.0,
+    "tol": 0.05,
+    "note": "GdLiF₄ 上限，J kg⁻¹ K⁻¹"
+  },
+  {
+    "concept": "magnetocaloric",
+    "expr": "100*((3*157.25+5*69.723+12*15.999)/3/(157.25+6.94+4*18.998)-1)",
+    "value": 41,
+    "tol": 0.6,
+    "note": "GdLiF₄ 比 GGG 高的百分比"
+  },
+  {
+    "concept": "magnetocaloric",
+    "expr": "8.314462618*Math.log(8)/0.15725",
+    "value": 110,
+    "tol": 0.5,
+    "note": "金属 Gd 上限，J kg⁻¹ K⁻¹"
+  },
+  {
+    "concept": "magnetocaloric",
+    "expr": "100*10.2/(8.314462618*Math.log(8)/0.15725)",
+    "value": 9.3,
+    "tol": 0.5,
+    "note": "金属 Gd 在 5 T 用到的百分比"
+  },
+  {
+    "concept": "magnetocaloric",
+    "expr": "8.314462618*Math.log(16)",
+    "value": 23.1,
+    "tol": 0.05,
+    "note": "Dy³⁺ 的 R ln 16"
+  },
+  {
+    "concept": "magnetocaloric",
+    "expr": "8.314462618*Math.log(2)",
+    "value": 5.8,
+    "tol": 0.05,
+    "note": "双重态的 R ln 2"
+  },
+  {
+    "concept": "magnetocaloric",
+    "expr": "2*0.3/6",
+    "value": 0.1,
+    "tol": 0.001,
+    "note": "理想绝热去磁终温，K"
+  },
+  {
+    "concept": "magnetocaloric",
+    "expr": "2*Math.sqrt(0.3/6)",
+    "value": 0.45,
+    "tol": 0.005,
+    "note": "平方根干扰项，K"
+  },
+  {
+    "concept": "kondo",
+    "expr": "8.314462618*Math.log(2)",
+    "value": 5.76,
+    "tol": 0.005,
+    "note": "双重态熵，J mol⁻¹ K⁻¹"
+  },
+  {
+    "concept": "kondo",
+    "expr": "8.314462618*Math.log(2)/1.0",
+    "value": 5.8,
+    "tol": 0.05,
+    "note": "CeCu₂Si₂ 的 T*，K"
+  },
+  {
+    "concept": "kondo",
+    "expr": "8.314462618*Math.log(2)/1.62",
+    "value": 3.6,
+    "tol": 0.05,
+    "note": "CeAl₃ 的 T*，K"
+  },
+  {
+    "concept": "kondo",
+    "expr": "8.314462618*Math.log(2)/0.001",
+    "value": 5800,
+    "tol": 50,
+    "note": "普通金属的 T*，K"
+  },
+  {
+    "concept": "kondo",
+    "expr": "Math.exp(-1/(2*0.10))",
+    "value": 0.0067,
+    "tol": 0.0001,
+    "note": "Jρ = 0.10 的 TK/D"
+  },
+  {
+    "concept": "kondo",
+    "expr": "0.10*0.10",
+    "value": 0.01,
+    "tol": 0.0001,
+    "note": "Jρ = 0.10 的 RKKY/D"
+  },
+  {
+    "concept": "kondo",
+    "expr": "Math.exp(-1/(2*0.15))",
+    "value": 0.036,
+    "tol": 0.0005,
+    "note": "Jρ = 0.15 的 TK/D"
+  },
+  {
+    "concept": "kondo",
+    "expr": "0.15*0.15",
+    "value": 0.023,
+    "tol": 0.0006,
+    "note": "Jρ = 0.15 的 RKKY/D"
+  },
+  {
+    "concept": "paramagnetic-nmr",
+    "expr": "1e6*(-13.5)*1e-32*(2)/(12*Math.PI*Math.pow(20*1e-10,3))",
+    "value": -0.9,
+    "tol": 0.006,
+    "note": "Tb 标签轴上 20 Å，ppm"
+  },
+  {
+    "concept": "paramagnetic-nmr",
+    "expr": "1e6*(-13.5)*1e-32*(-1)/(12*Math.PI*Math.pow(20*1e-10,3))",
+    "value": 0.45,
+    "tol": 0.005,
+    "note": "Tb 标签赤道 20 Å，ppm"
+  },
+  {
+    "concept": "paramagnetic-nmr",
+    "expr": "1e6*(-13.5)*1e-32*(2)/(12*Math.PI*Math.pow(40*1e-10,3))",
+    "value": -0.11,
+    "tol": 0.005,
+    "note": "Tb 标签轴上 40 Å，ppm"
+  },
+  {
+    "concept": "paramagnetic-nmr",
+    "expr": "1e6*11.1*1e-32*(2)/(12*Math.PI*Math.pow(20*1e-10,3))",
+    "value": 0.74,
+    "tol": 0.005,
+    "note": "Tm 标签轴上 20 Å，ppm"
+  },
+  {
+    "concept": "paramagnetic-nmr",
+    "expr": "Math.acos(1/Math.sqrt(3))*180/Math.PI",
+    "value": 54.7,
+    "tol": 0.05,
+    "note": "角度因子为零处，度"
+  },
+  {
+    "concept": "paramagnetic-nmr",
+    "expr": "0.695035*298",
+    "value": 207,
+    "tol": 0.5,
+    "note": "298 K 的热能，cm⁻¹"
+  },
+  {
+    "concept": "paramagnetic-nmr",
+    "expr": "Math.pow(3/2,2)*6*7*11*15*(-0.010101)",
+    "value": -158,
+    "tol": 0.6,
+    "note": "Tb³⁺ 的 CJ"
+  },
+  {
+    "concept": "paramagnetic-nmr",
+    "expr": "Math.pow(4/3,2)*7.5*8.5*14*18*(-0.006349)",
+    "value": -181,
+    "tol": 0.6,
+    "note": "Dy³⁺ 的 CJ"
+  },
+  {
+    "concept": "paramagnetic-nmr",
+    "expr": "Math.pow(5/4,2)*8*9*15*19*(-0.002222)",
+    "value": -71.2,
+    "tol": 0.1,
+    "note": "Ho³⁺ 的 CJ"
+  },
+  {
+    "concept": "paramagnetic-nmr",
+    "expr": "Math.pow(6/5,2)*7.5*8.5*14*18*0.002540",
+    "value": 58.8,
+    "tol": 0.1,
+    "note": "Er³⁺ 的 CJ"
+  },
+  {
+    "concept": "paramagnetic-nmr",
+    "expr": "Math.pow(7/6,2)*6*7*11*15*0.010101",
+    "value": 95.3,
+    "tol": 0.1,
+    "note": "Tm³⁺ 的 CJ"
+  },
+  {
+    "concept": "paramagnetic-nmr",
+    "expr": "Math.pow(8/7,2)*3.5*4.5*6*10*0.03175",
+    "value": 39.2,
+    "tol": 0.1,
+    "note": "Yb³⁺ 的 CJ"
+  },
+  {
+    "concept": "paramagnetic-nmr",
+    "expr": "Math.pow(20/25,3)",
+    "value": 0.51,
+    "tol": 0.005,
+    "note": "r⁻³ 比值"
+  },
+  {
+    "concept": "paramagnetic-nmr",
+    "expr": "20/25",
+    "value": 0.8,
+    "tol": 0.001,
+    "note": "r⁻¹ 干扰项"
+  },
+  {
+    "concept": "paramagnetic-nmr",
+    "expr": "Math.pow(20/25,2)",
+    "value": 0.64,
+    "tol": 0.001,
+    "note": "r⁻² 干扰项"
+  },
+  {
+    "concept": "paramagnetic-nmr",
+    "expr": "Math.pow(20/25,6)",
+    "value": 0.26,
+    "tol": 0.005,
+    "note": "r⁻⁶ 干扰项"
+  },
+  {
+    "concept": "paramagnetic-nmr",
+    "expr": "-0.40*95.3/(-158)",
+    "value": 0.24,
+    "tol": 0.005,
+    "note": "Tm 标签位移，ppm"
+  },
+  {
+    "concept": "paramagnetic-nmr",
+    "expr": "-0.40*158/95.3",
+    "value": -0.66,
+    "tol": 0.005,
+    "note": "比例倒置的干扰项，ppm"
+  },
+  {
+    "concept": "spin-qubit",
+    "expr": "0.5*21.7e6*Math.pow(1e-6,2)*1e5",
+    "value": 1.1,
+    "tol": 0.05,
+    "note": "钟跃迁处频漂，10⁻⁵ Hz"
+  },
+  {
+    "concept": "spin-qubit",
+    "expr": "10e6*1e-6",
+    "value": 10,
+    "tol": 0.001,
+    "note": "普通跃迁频漂，Hz"
+  },
+  {
+    "concept": "spin-qubit",
+    "expr": "1/(10e6*1e-6)",
+    "value": 0.1,
+    "tol": 0.001,
+    "note": "普通跃迁 T₂，s"
+  },
+  {
+    "concept": "spin-qubit",
+    "expr": "1/(0.5*21.7e6*Math.pow(1e-6,2))/1e4",
+    "value": 9,
+    "tol": 0.3,
+    "note": "钟跃迁 T₂，10⁴ s"
+  },
+  {
+    "concept": "spin-qubit",
+    "expr": "1/(0.5*21.7e6*Math.pow(1e-6,2))/3600",
+    "value": 26,
+    "tol": 0.5,
+    "note": "钟跃迁 T₂，h"
+  },
+  {
+    "concept": "spin-qubit",
+    "expr": "(10e6*1e-6)/(0.5*21.7e6*Math.pow(1e-6,2))/1e6",
+    "value": 0.92,
+    "tol": 0.05,
+    "note": "两者之比，百万倍"
+  },
+  {
+    "concept": "spin-qubit",
+    "expr": "100*Math.exp(-60/370)",
+    "value": 85,
+    "tol": 0.5,
+    "note": "1 h 后剩余相干，%"
+  },
+  {
+    "concept": "spin-qubit",
+    "expr": "100*60/370",
+    "value": 16,
+    "tol": 0.5,
+    "note": "干扰项，%"
+  },
+  {
+    "concept": "spin-qubit",
+    "expr": "100*Math.exp(-1/370)",
+    "value": 99.7,
+    "tol": 0.05,
+    "note": "干扰项，%"
+  },
+  {
+    "concept": "spin-qubit",
+    "expr": "370/60",
+    "value": 6.2,
+    "tol": 0.05,
+    "note": "2015 年 T₂ 换算，h"
+  }
+]

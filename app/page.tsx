@@ -1,12 +1,19 @@
 "use client";
 
-import { useState } from "react";
+import { lazy, Suspense, useState } from "react";
+import Elements from "./research/Elements";
+import Quiz from "./research/Quiz";
+import { Related } from "./research/Related";
 import { Introduction, ResearchLab } from "./research/ResearchLab";
 import type { Geometry } from "./research/geometry";
 import { groundTerm } from "./research/spinModel";
 import Contraction from "./research/Contraction";
 import TheoryStudio from "./research/TheoryStudio";
 import MathChapters from "./research/MathChapters";
+import { related } from "./research/knowledge/names";
+
+// The knowledge base is larger than the rest of the page, so it loads as a separate chunk.
+const Atlas = lazy(() => import("./research/knowledge/Atlas"));
 
 const BLOCKS = [
   {
@@ -340,54 +347,6 @@ const QUESTIONS = [
     explain: "相同平均数可以来自不同分布。还要检查是否充分采样了构型转换，并对照独立实验。",
   },
 ];
-function Quiz() {
-  const [step, setStep] = useState(0),
-    [answer, setAnswer] = useState<number | null>(null),
-    [score, setScore] = useState(0);
-  const q = QUESTIONS[step];
-  const choose = (i: number) => {
-    if (answer !== null) return;
-    setAnswer(i);
-    if (i === q.correct) setScore((s) => s + 1);
-  };
-  const next = () => {
-    setAnswer(null);
-    setStep((s) => (s + 1) % QUESTIONS.length);
-    if (step === QUESTIONS.length - 1) setScore(0);
-  };
-  return (
-    <div className="quiz">
-      <div className="quiz-top">
-        <span>
-          QUESTION {step + 1} / {QUESTIONS.length}
-        </span>
-        <b>SCORE {score}</b>
-      </div>
-      <h3>{q.q}</h3>
-      <div className="answers">
-        {q.a.map((a, i) => (
-          <button
-            key={a}
-            disabled={answer !== null}
-            onClick={() => choose(i)}
-            className={answer === null ? "" : i === q.correct ? "correct" : answer === i ? "wrong" : "dim"}
-          >
-            <i>{String.fromCharCode(65 + i)}</i>
-            {a}
-          </button>
-        ))}
-      </div>
-      {answer !== null && (
-        <div className="feedback" role="status">
-          <b>{answer === q.correct ? "✓ 回答正确" : "✕ 再想一下"}</b>
-          <p>{q.explain}</p>
-          <button onClick={next}>{step === QUESTIONS.length - 1 ? "重新挑战" : "下一题 →"}</button>
-        </div>
-      )}
-    </div>
-  );
-}
-
 function DenticityLab() {
   const [d, setD] = useState(2),
     [n, setN] = useState(3);
@@ -521,6 +480,7 @@ export default function Home() {
             ))}
           </div>
         </div>
+        <Related ids={related.blocks} />
       </section>
       <section className="trend section" id="trend">
         <div className="section-head">
@@ -535,11 +495,22 @@ export default function Home() {
           用 {LANTHANIDES[ion][0]}³⁺ 推导基态项、磁矩和能级 ↗
         </a>
         <Contraction index={ion} radii={LANTHANIDES.map((row) => row[3])} />
+        <Related ids={related.trend} />
+      </section>
+      <section className="section elements-section" id="elements">
+        <div className="section-head">
+          <div>
+            <span>04 · ELEMENT ARCHIVE</span>
+            <h2>十七个稀土元素差在哪里？</h2>
+          </div>
+          <p>选一个元素看它的数据和特长，再换一种性质，找出曲线上偏离趋势的那几个点。</p>
+        </div>
+        <Elements ion={ion} onIon={setIon} />
       </section>
       <section className="compare section" id="compare">
         <div className="section-head">
           <div>
-            <span>04 · WHY HIGH CN?</span>
+            <span>05 · WHY HIGH CN?</span>
             <h2>为什么镧系容易形成高配位？</h2>
           </div>
           <p>配体尺寸、齿数、溶剂、阴离子和具体金属半径都能改变 CN。</p>
@@ -593,11 +564,12 @@ export default function Home() {
             </div>
           ))}
         </div>
+        <Related ids={related.compare} />
       </section>
       <section className="spectra section" id="spectra">
         <div className="section-head">
           <div>
-            <span>05 · LUMINESCENCE LAB</span>
+            <span>06 · LUMINESCENCE LAB</span>
             <h2>镧系离子的“光学指纹”</h2>
           </div>
           <p>所列波长是常见代表值，不是固定常数；基质、晶体场、对称性和温度都会使峰位与强度改变。</p>
@@ -633,11 +605,12 @@ export default function Home() {
             </p>
           </article>
         </div>
+        <Related ids={related.spectra} />
       </section>
       <section className="applications section" id="applications">
         <div className="section-head">
           <div>
-            <span>06 · REAL MATERIALS</span>
+            <span>07 · REAL MATERIALS</span>
             <h2>这些性质最后去了哪里？</h2>
           </div>
         </div>
@@ -667,6 +640,30 @@ export default function Home() {
               "CeO₂ 的 Ce³⁺/Ce⁴⁺与氧空位参与储放氧；Ce³⁺掺杂晶体通过快速 5d→4f 发光探测辐射。",
               "ENERGY",
             ],
+            [
+              "Nd³⁺ / Dy³⁺",
+              "稀土永磁体",
+              "Nd₂Fe₁₄B 的磁化强度主要来自 Fe，Nd³⁺ 把磁矩锁定在 c 轴。镝或铽沿晶界渗入可提高矫顽力，剩磁只损失很少，适合电机。",
+              "MAGNETS",
+            ],
+            [
+              "Er³⁺",
+              "光纤放大器",
+              "⁴I₁₃/₂ → ⁴I₁₅/₂ 落在约 1.55 µm 的通信波段。掺铒光纤用 980 或 1480 nm 光抽运，可直接放大光信号，无需先转成电信号。",
+              "TELECOM",
+            ],
+            [
+              "¹⁷⁷Lu",
+              "核素治疗",
+              "¹⁷⁷Lu 半衰期 6.65 天，放出的 β⁻ 用于治疗，208 keV γ 可供显像。大环螯合剂把 Lu³⁺ 固定在靶向分子上。",
+              "THERAPY",
+            ],
+            [
+              "La³⁺",
+              "石油裂化",
+              "换入 Y 型沸石的 La³⁺ 稳住骨架铝和酸位，让催化剂经受再生器的高温水蒸气。代价是氢转移加快，汽油中的烯烃减少。",
+              "CATALYSIS",
+            ],
           ].map((c) => (
             <article key={c[0]}>
               <span>{c[3]}</span>
@@ -676,11 +673,12 @@ export default function Home() {
             </article>
           ))}
         </div>
+        <Related ids={related.applications} />
       </section>
       <section className="deeper section" id="deeper">
         <div className="section-head">
           <div>
-            <span>07 · ENERGY HIERARCHY</span>
+            <span>08 · ENERGY HIERARCHY</span>
             <h2>镧系离子的能级如何逐层分裂？</h2>
           </div>
           <p>
@@ -736,11 +734,12 @@ export default function Home() {
             </p>
           </article>
         </div>
+        <Related ids={related.deeper} />
       </section>
       <section className="inorganic section" id="inorganic">
         <div className="section-head">
           <div>
-            <span>08 · INORGANIC CHEMISTRY ENGINE</span>
+            <span>09 · INORGANIC CHEMISTRY ENGINE</span>
             <h2>从电子结构推到反应与稳定性</h2>
           </div>
           <p>选择一个主题，把定性的无机化学语言与背后的方程连接起来。</p>
@@ -779,8 +778,21 @@ export default function Home() {
           </article>
         </div>
         <DenticityLab />
+        <Related ids={related.inorganic} />
       </section>
       <MathChapters />
+      <section className="section atlas-section" id="atlas">
+        <div className="section-head">
+          <div>
+            <span>11 · KNOWLEDGE ATLAS</span>
+            <h2>镧系化学的知识地图</h2>
+          </div>
+          <p>每个概念从一个问题开始，配有推导、数字算例、常见误解和检验方法。点开任意一个，地图会标出它的前置知识。</p>
+        </div>
+        <Suspense fallback={<p className="atlas-loading">正在载入知识地图…</p>}>
+          <Atlas />
+        </Suspense>
+      </section>
       <section className="audit section">
         <div className="audit-head">
           <span>MODEL LIMITS · 模型边界</span>
@@ -808,12 +820,12 @@ export default function Home() {
       <section className="quiz-section section" id="quiz">
         <div className="section-head">
           <div>
-            <span>10 · CHECK YOURSELF</span>
+            <span>12 · CHECK YOURSELF</span>
             <h2>用计算和证据检验理解</h2>
           </div>
-          <p>九道题涵盖配位几何、光谱、磁性与平衡。每次作答后会显示解析。</p>
+          <p>先做九道综合题，再按领域选题。每次作答后会显示解析。</p>
         </div>
-        <Quiz />
+        <Quiz questions={QUESTIONS} />
       </section>
       <section className="sources section" id="sources">
         <div className="section-head">

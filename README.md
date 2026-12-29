@@ -2,11 +2,24 @@
 
 九个水分子怎样围绕一个镧系离子排列？一条吸收谱能分辨八配位和九配位吗？从可旋转的三维模型出发，调节参数，检查推导，再用实验可观测量检验解释。
 
-**[下载离线网页版](https://github.com/FelixJiashengFu/lanthanide-3d-lab/releases/download/v0.2.0/lanthanide-3d-lab-v0.2.0-offline.html)**　·　[完整源码包](https://github.com/FelixJiashengFu/lanthanide-3d-lab/releases/download/v0.2.0/lanthanide-3d-lab-v0.2.0-source.zip)　·　[v0.2.0 发布说明与校验值](https://github.com/FelixJiashengFu/lanthanide-3d-lab/releases/tag/v0.2.0)
+**[下载离线网页版](https://github.com/FelixJiashengFu/lanthanide-3d-lab/releases/download/v0.3.0/lanthanide-3d-lab-v0.3.0-offline.html)**　·　[完整源码包](https://github.com/FelixJiashengFu/lanthanide-3d-lab/releases/download/v0.3.0/lanthanide-3d-lab-v0.3.0-source.zip)　·　[v0.3.0 发布说明与校验值](https://github.com/FelixJiashengFu/lanthanide-3d-lab/releases/tag/v0.3.0)
 
 下载 HTML 后，用浏览器打开即可离线学习。需要完整引擎时，下载并解压源码包，按下方步骤安装。源码包也附有同一份离线网页。
 
 ![九配位三帽三棱柱与实验入口](docs/lab.jpg)
+
+## 从知识地图学起
+
+进入 `#atlas`，地图上有 11 个领域的 103 个概念。点开一个，金色标出要先学的，青色标出可以接着学的。每个概念从一个问题开始，配有机理、数字算例、常见误解、检验方法、自测题和来源。
+
+![知识地图标出一个概念的前置与后续](docs/atlas.jpg)
+
+- **搜索** 概念、术语或化合物，例如“天线效应”“SmI₂”“Judd”。
+- **学习路线** 共 8 条，例如从矿石到永磁体、设计一个发光配合物、读懂一篇单分子磁体论文。
+- **元素档案** `#elements` 收录钪、钇和 15 个镧系元素。可按半径、第三电离能、电极电势、熔点等性质比较整个系列，也可下载 CSV。
+- **直达链接** 写成 `#k-` 加概念 id，例如 `#k-antenna`，可以发给同学或写进讲义。
+
+算例中的数字由测试从输入量重新计算。正文由 AI 查阅文献后撰写，再由另一组 AI 核查一轮，部分文献只核对到摘要或题录。引用前请看原文，发现错误欢迎提 issue。增补方法见[知识库说明](docs/knowledge.md)。
 
 ## 先试 AI 引擎
 
@@ -40,7 +53,7 @@ npm run ai
 | 溶液平衡 `#equilibria` | 调节 pH、配比和稳定常数，求解物料守恒与条件常数 | 电位滴定、物种模型比较、动力学捕获实验 |
 | AI 引擎 `#ai` | 扫描八、九水合簇的 Ln–O 距离或 LnN 的晶格常数，切换全原子视图 | 对照预计算点、留出误差和完整引擎单点，导出 XYZ、CSV 或本机结果 JSON |
 
-六组实验分别提供 CSV 导出。结构测定和发光寿命实验还可用浏览器神经网络反推模拟壳层参数、检查衰减形状。原来的周期表分区、收缩曲线、发射指纹、材料应用和配体齿数教学仍在下方。展开收缩曲线下的推导可查看 15 个 Shannon 六配位有效半径的线性拟合与残差。数学专题还可以改变键伸缩曲率，检查氧同位素替换与虚频。最后有九道附解析的题目。
+六组实验分别提供 CSV 导出。结构测定和发光寿命实验还可用浏览器神经网络反推模拟壳层参数、检查衰减形状。原来的周期表分区、收缩曲线、发射指纹、材料应用和配体齿数教学仍在下方。展开收缩曲线下的推导可查看 15 个 Shannon 六配位有效半径的线性拟合与残差。数学专题还可以改变键伸缩曲率，检查氧同位素替换与虚频。最后有九道综合题，还可以按领域选做 114 道概念题，每题附解析。
 
 ## 三个对照实验
 
@@ -76,7 +89,7 @@ npm run dev -- --host 127.0.0.1
 
 | 命令 | 检查内容 |
 | --- | --- |
-| `npm run test:models` | 原有数值测试、AI 曲线分析、结构导出、60 条代理曲线与 1,200 个留出点 |
+| `npm run test:models` | 原有数值测试、知识库结构与 1,122 条算例核对、AI 曲线分析、结构导出、60 条代理曲线与 1,200 个留出点 |
 | `npm run typecheck` 与 `npm run lint` | TypeScript 与 ESLint |
 | `npm test` | 生产构建、Worker 产物、服务端 HTML、公式标记和数值测试，需要支持 GNU 参数的 timeout |
 | `python engine/test_lab.py --live` | 在已配置的引擎环境中验证本机接口、完整模型的能量、力及压力 |

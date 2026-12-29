@@ -1,0 +1,842 @@
+[
+ {
+  "concept": "crystallography",
+  "expr": "1/(2*0.6)",
+  "value": 0.83,
+  "tol": 0.005,
+  "note": "sinθ/λ = 0.6 对应的分辨率，Å"
+ },
+ {
+  "concept": "crystallography",
+  "expr": "6+1+0.58+0.59",
+  "value": 8.2,
+  "tol": 0.05,
+  "note": "Lu³⁺ 水合物 100 K 的总水数"
+ },
+ {
+  "concept": "crystallography",
+  "expr": "(157.25*Math.exp(Math.log(93.35)+Math.log(17.479/15.0)/Math.log(20.0/15.0)*Math.log(43.63/93.35))+3*35.45*Math.exp(Math.log(17.84)+Math.log(17.479/15.0)/Math.log(20.0/15.0)*Math.log(7.739/17.84))+12*1.008*Math.exp(Math.log(0.3764)+Math.log(17.479/15.0)/Math.log(20.0/15.0)*Math.log(0.3695/0.3764))+6*15.999*Math.exp(Math.log(1.836)+Math.log(17.479/15.0)/Math.log(20.0/15.0)*Math.log(0.8651/1.836)))/371.69*(2*371.69/(6.02214e23*490.33e-24))/10",
+  "value": 7.5,
+  "tol": 0.1,
+  "note": "GdCl₃·6H₂O 的 Mo Kα 线吸收系数，由 NIST 数据插值，mm⁻¹"
+ },
+ {
+  "concept": "crystallography",
+  "expr": "(157.25*Math.exp(Math.log(406.8)+Math.log(8.0478/8.0)/Math.log(8.3756/8.0)*Math.log(363.1/406.8))+3*35.45*Math.exp(Math.log(107.5)+Math.log(8.0478/8.0)/Math.log(10.0/8.0)*Math.log(57.25/107.5))+12*1.008*Math.exp(Math.log(0.3914)+Math.log(8.0478/8.0)/Math.log(10.0/8.0)*Math.log(0.3854/0.3914))+6*15.999*Math.exp(Math.log(11.63)+Math.log(8.0478/8.0)/Math.log(10.0/8.0)*Math.log(5.952/11.63)))/371.69*(2*371.69/(6.02214e23*490.33e-24))/10",
+  "value": 51,
+  "tol": 0.5,
+  "note": "GdCl₃·6H₂O 的 Cu Kα 线吸收系数，mm⁻¹"
+ },
+ {
+  "concept": "crystallography",
+  "expr": "(157.25*Math.exp(Math.log(43.63)+Math.log(22.163/20.0)/Math.log(30.0/20.0)*Math.log(14.84/43.63))+3*35.45*Math.exp(Math.log(7.739)+Math.log(22.163/20.0)/Math.log(30.0/20.0)*Math.log(2.425/7.739))+12*1.008*Math.exp(Math.log(0.3695)+Math.log(22.163/20.0)/Math.log(30.0/20.0)*Math.log(0.357/0.3695))+6*15.999*Math.exp(Math.log(0.8651)+Math.log(22.163/20.0)/Math.log(30.0/20.0)*Math.log(0.3779/0.8651)))/371.69*(2*371.69/(6.02214e23*490.33e-24))/10",
+  "value": 3.99,
+  "tol": 0.03,
+  "note": "GdCl₃·6H₂O 的 Ag Kα 线吸收系数，与论文值比较，mm⁻¹"
+ },
+ {
+  "concept": "crystallography",
+  "expr": "71-3",
+  "value": 68,
+  "tol": 0.1,
+  "note": "Lu³⁺ 电子数"
+ },
+ {
+  "concept": "crystallography",
+  "expr": "0.33*0.25*0.20",
+  "value": 0.017,
+  "tol": 0.0006,
+  "note": "GdCl₃·6H₂O 晶体体积，mm³"
+ },
+ {
+  "concept": "crystallography",
+  "expr": "-Math.log(0.8)/(8*Math.PI**2*0.3**2)",
+  "value": 0.031,
+  "tol": 0.0005,
+  "note": "补偿 0.80 占有率所需的 ΔU，Å²"
+ },
+ {
+  "concept": "crystallography",
+  "expr": "(0.77+0.76+0.73+0.82+0.79+0.77)/6",
+  "value": 0.77,
+  "tol": 0.005,
+  "note": "LuCl₃·6H₂O 六个 O–H 的平均值，Å"
+ },
+ {
+  "concept": "crystallography",
+  "expr": "1/(2*0.3)",
+  "value": 1.67,
+  "tol": 0.005,
+  "note": "s = 0.30 对应的 d，Å"
+ },
+ {
+  "concept": "crystallography",
+  "expr": "Math.exp(-8*Math.PI**2*(-Math.log(0.8)/(8*Math.PI**2*0.09))*0.36)",
+  "value": 0.41,
+  "tol": 0.005,
+  "note": "s = 0.60 处满占模型的衰减"
+ },
+ {
+  "concept": "crystallography",
+  "expr": "Math.asin(0.6*0.71073)*180/Math.PI",
+  "value": 25.2,
+  "tol": 0.05,
+  "note": "Mo Kα 达到 0.6 Å⁻¹ 的 θ，度"
+ },
+ {
+  "concept": "crystallography",
+  "expr": "Math.pow(0.9,4)/0.9",
+  "value": 0.73,
+  "tol": 0.005,
+  "note": "quiz：模型与真实振幅之比"
+ },
+ {
+  "concept": "crystallography",
+  "expr": "Math.pow(0.9,4)",
+  "value": 0.656,
+  "tol": 0.001,
+  "note": "quiz：0.90 的四次方"
+ },
+ {
+  "concept": "exafs",
+  "expr": "(2*9.1093837e-31*1.602176634e-19/Math.pow(1.054571817e-34,2)*1e-20)",
+  "value": 0.2625,
+  "tol": 0.0001,
+  "note": "2m/ħ²，Å⁻² eV⁻¹"
+ },
+ {
+  "concept": "exafs",
+  "expr": "5890.6-5482.7",
+  "value": 408,
+  "tol": 0.5,
+  "note": "La 的 L₂ 与 L₃ 边能差，eV"
+ },
+ {
+  "concept": "exafs",
+  "expr": "10348.6-9244.1",
+  "value": 1105,
+  "tol": 0.6,
+  "note": "Lu 的 L₂ 与 L₃ 边能差，eV"
+ },
+ {
+  "concept": "exafs",
+  "expr": "Math.sqrt((2*9.1093837e-31*1.602176634e-19/Math.pow(1.054571817e-34,2)*1e-20)*(5890.6-5482.7))",
+  "value": 10.3,
+  "tol": 0.06,
+  "note": "La L₃ 边的 k 上限"
+ },
+ {
+  "concept": "exafs",
+  "expr": "Math.sqrt((2*9.1093837e-31*1.602176634e-19/Math.pow(1.054571817e-34,2)*1e-20)*(10348.6-9244.1))",
+  "value": 17.0,
+  "tol": 0.05,
+  "note": "Lu L₃ 边的 k 上限"
+ },
+ {
+  "concept": "exafs",
+  "expr": "Math.sqrt((2*9.1093837e-31*1.602176634e-19/Math.pow(1.054571817e-34,2)*1e-20)*(5890.6-5482.7))-3",
+  "value": 7.3,
+  "tol": 0.06,
+  "note": "La 的 Δk"
+ },
+ {
+  "concept": "exafs",
+  "expr": "Math.sqrt((2*9.1093837e-31*1.602176634e-19/Math.pow(1.054571817e-34,2)*1e-20)*(10348.6-9244.1))-3",
+  "value": 14.0,
+  "tol": 0.05,
+  "note": "Lu 的 Δk"
+ },
+ {
+  "concept": "exafs",
+  "expr": "2*(Math.sqrt((2*9.1093837e-31*1.602176634e-19/Math.pow(1.054571817e-34,2)*1e-20)*(5890.6-5482.7))-3)*(2.6-1.4)/Math.PI",
+  "value": 5.6,
+  "tol": 0.05,
+  "note": "La 的 N_ind"
+ },
+ {
+  "concept": "exafs",
+  "expr": "2*(Math.sqrt((2*9.1093837e-31*1.602176634e-19/Math.pow(1.054571817e-34,2)*1e-20)*(10348.6-9244.1))-3)*(2.6-1.4)/Math.PI",
+  "value": 10.7,
+  "tol": 0.05,
+  "note": "Lu 的 N_ind"
+ },
+ {
+  "concept": "exafs",
+  "expr": "Math.PI/2/(Math.sqrt((2*9.1093837e-31*1.602176634e-19/Math.pow(1.054571817e-34,2)*1e-20)*(5890.6-5482.7))-3)",
+  "value": 0.21,
+  "tol": 0.005,
+  "note": "La 的距离分辨率，Å"
+ },
+ {
+  "concept": "exafs",
+  "expr": "Math.PI/2/(Math.sqrt((2*9.1093837e-31*1.602176634e-19/Math.pow(1.054571817e-34,2)*1e-20)*(10348.6-9244.1))-3)",
+  "value": 0.11,
+  "tol": 0.005,
+  "note": "Lu 的距离分辨率，Å"
+ },
+ {
+  "concept": "exafs",
+  "expr": "2*3+1",
+  "value": 7,
+  "tol": 0.1,
+  "note": "两层模型的参数个数"
+ },
+ {
+  "concept": "exafs",
+  "expr": "Math.PI/2/(7.8-2.3)",
+  "value": 0.29,
+  "tol": 0.005,
+  "note": "Pm L₃ 边数据的距离分辨率，Å"
+ },
+ {
+  "concept": "exafs",
+  "expr": "2*(7.8-2.3)*(3.2-1.4)/Math.PI+2*(8.0-2.4)*(2.45-1.3)/Math.PI",
+  "value": 10,
+  "tol": 0.5,
+  "note": "Pm L₃ 与 L₁ 数据的独立点数之和"
+ },
+ {
+  "concept": "exafs",
+  "expr": "Math.sqrt((2*9.1093837e-31*1.602176634e-19/Math.pow(1.054571817e-34,2)*1e-20)*(6722-6459))",
+  "value": 8.3,
+  "tol": 0.05,
+  "note": "quiz：Nd L₂ 边截断 Pm EXAFS"
+ },
+ {
+  "concept": "exafs",
+  "expr": "Math.sqrt((2*9.1093837e-31*1.602176634e-19/Math.pow(1.054571817e-34,2)*1e-20)*(6716.2-6459.3))",
+  "value": 8.2,
+  "tol": 0.05,
+  "note": "Sm L₃ 边截断 Pm EXAFS"
+ },
+ {
+  "concept": "exafs",
+  "expr": "0.262468*(6722-6459)",
+  "value": 69,
+  "tol": 0.1,
+  "note": "quiz 干扰项：忘记开方"
+ },
+ {
+  "concept": "exafs",
+  "expr": "Math.sqrt(6722-6459)",
+  "value": 16,
+  "tol": 0.3,
+  "note": "quiz 干扰项：漏掉系数"
+ },
+ {
+  "concept": "exafs",
+  "expr": "Math.sqrt((2*9.1093837e-31*1.602176634e-19/Math.pow(1.054571817e-34,2)*1e-20)*(6722-6459))/2",
+  "value": 4.2,
+  "tol": 0.06,
+  "note": "quiz 干扰项：多除 2"
+ },
+ {
+  "concept": "xanes",
+  "expr": "(5.0+5.5)/2-(11.5+12.0)/2",
+  "value": -6.5,
+  "tol": 0.01,
+  "note": "Sm 得到 4f 电子后的计算位移，eV"
+ },
+ {
+  "concept": "xanes",
+  "expr": "6715.6-6723.2",
+  "value": -7.6,
+  "tol": 0.01,
+  "note": "Sm 实测位移，eV"
+ },
+ {
+  "concept": "xanes",
+  "expr": "3.9-4.6",
+  "value": -0.7,
+  "tol": 0.01,
+  "note": "Ho 得到 5d 电子后的计算位移，eV"
+ },
+ {
+  "concept": "xanes",
+  "expr": "8075.6-8076.1",
+  "value": -0.5,
+  "tol": 0.01,
+  "note": "Ho 实测位移，eV"
+ },
+ {
+  "concept": "xanes",
+  "expr": "(11.5+12.0)/2",
+  "value": 12,
+  "tol": 0.3,
+  "note": "2p 上升量，eV"
+ },
+ {
+  "concept": "xanes",
+  "expr": "(5.0+5.5)/2",
+  "value": 5,
+  "tol": 0.3,
+  "note": "5d 上升量，eV"
+ },
+ {
+  "concept": "xanes",
+  "expr": "(5735.82-(5724.37+5727.76)/2)",
+  "value": 10,
+  "tol": 0.4,
+  "note": "Ce⁴⁺ 两主峰间距，eV"
+ },
+ {
+  "concept": "xanes",
+  "expr": "890.4-884.2",
+  "value": 6.2,
+  "tol": 0.01,
+  "note": "CeF₆²⁻ 的卫星峰与主峰间距，eV"
+ },
+ {
+  "concept": "absorption",
+  "expr": "0.1/5.97",
+  "value": 0.017,
+  "tol": 0.0005,
+  "note": "吸光度 0.1 对应的 Nd³⁺ 浓度，M"
+ },
+ {
+  "concept": "absorption",
+  "expr": "0.239/(5.97*2.00)",
+  "value": 0.02,
+  "tol": 5e-05,
+  "note": "算例：Nd³⁺ 浓度，M"
+ },
+ {
+  "concept": "absorption",
+  "expr": "5.97*0.0200",
+  "value": 0.119,
+  "tol": 0.0005,
+  "note": "算例：1 cm 时的吸光度"
+ },
+ {
+  "concept": "absorption",
+  "expr": "100*Math.pow(10,-5.97*0.0200)",
+  "value": 76,
+  "tol": 0.5,
+  "note": "算例：1 cm 时的透射百分比"
+ },
+ {
+  "concept": "absorption",
+  "expr": "6.9*0.0200",
+  "value": 0.138,
+  "tol": 0.0005,
+  "note": "算例：797 nm 吸光度"
+ },
+ {
+  "concept": "absorption",
+  "expr": "0.95/0.05",
+  "value": 19,
+  "tol": 0.05,
+  "note": "算例：Er–EDTA 水合平衡常数"
+ },
+ {
+  "concept": "absorption",
+  "expr": "3.46*0.050",
+  "value": 0.173,
+  "tol": 0.0005,
+  "note": "quiz：吸光度"
+ },
+ {
+  "concept": "absorption",
+  "expr": "100*Math.pow(10,-3.46*0.050)",
+  "value": 67,
+  "tol": 0.5,
+  "note": "quiz：透射百分比"
+ },
+ {
+  "concept": "absorption",
+  "expr": "100*Math.exp(-3.46*0.050)",
+  "value": 84,
+  "tol": 0.5,
+  "note": "quiz 干扰项：误用自然指数"
+ },
+ {
+  "concept": "absorption",
+  "expr": "100*(1-Math.pow(10,-3.46*0.050))",
+  "value": 33,
+  "tol": 0.5,
+  "note": "quiz 干扰项：被吸收的比例"
+ },
+ {
+  "concept": "time-resolved",
+  "expr": "Math.exp(-300/696)",
+  "value": 0.65,
+  "tol": 0.0006,
+  "note": "1:2 配合物在 300 µs 的剩余比例"
+ },
+ {
+  "concept": "time-resolved",
+  "expr": "Math.exp(-300/110)",
+  "value": 0.0654,
+  "tol": 0.0001,
+  "note": "水合离子在 300 µs 的剩余比例"
+ },
+ {
+  "concept": "time-resolved",
+  "expr": "Math.exp(-300/696)/Math.exp(-300/110)",
+  "value": 9.9,
+  "tol": 0.05,
+  "note": "300 µs 时两者强度比"
+ },
+ {
+  "concept": "time-resolved",
+  "expr": "100*Math.exp(-300/110)/(Math.exp(-300/110)+Math.exp(-300/696))",
+  "value": 9,
+  "tol": 0.2,
+  "note": "误估的水合离子占比，%"
+ },
+ {
+  "concept": "time-resolved",
+  "expr": "108*Math.log(100)",
+  "value": 497,
+  "tol": 0.5,
+  "note": "quiz：降到 1% 的延迟，µs"
+ },
+ {
+  "concept": "time-resolved",
+  "expr": "100*Math.exp(-108*Math.log(100)/586)",
+  "value": 43,
+  "tol": 0.5,
+  "note": "quiz：EGTA 配合物剩余百分比"
+ },
+ {
+  "concept": "time-resolved",
+  "expr": "100*Math.exp(-1)",
+  "value": 37,
+  "tol": 0.3,
+  "note": "quiz 干扰项：一个寿命后的剩余"
+ },
+ {
+  "concept": "time-resolved",
+  "expr": "108*Math.log(10)",
+  "value": 249,
+  "tol": 0.5,
+  "note": "quiz 干扰项：降到 10% 的时间，µs"
+ },
+ {
+  "concept": "time-resolved",
+  "expr": "586*Math.log(100)/1000",
+  "value": 2.7,
+  "tol": 0.01,
+  "note": "quiz 干扰项：误用配合物寿命，ms"
+ },
+ {
+  "concept": "time-resolved",
+  "expr": "0.1e-9/244",
+  "value": 4e-13,
+  "tol": 2e-14,
+  "note": "0.1 ng/L 的 ²⁴⁴Cm 折合浓度，M"
+ },
+ {
+  "concept": "squid",
+  "expr": "5.75e-4+1.0e-5",
+  "value": 0.000585,
+  "tol": 1e-07,
+  "note": "扣除背景后的磁矩，emu"
+ },
+ {
+  "concept": "squid",
+  "expr": "10.0e-3/800*1e6",
+  "value": 12.5,
+  "tol": 0.01,
+  "note": "物质的量，µmol"
+ },
+ {
+  "concept": "squid",
+  "expr": "5.85e-4/(1000*10.0e-3/800)",
+  "value": 0.0468,
+  "tol": 5e-05,
+  "note": "未校正 χ，cm³ mol⁻¹"
+ },
+ {
+  "concept": "squid",
+  "expr": "5.85e-4/(1000*10.0e-3/800)+800/2*1e-6",
+  "value": 0.0472,
+  "tol": 5e-05,
+  "note": "校正后 χ，cm³ mol⁻¹"
+ },
+ {
+  "concept": "squid",
+  "expr": "300*(5.85e-4/(1000*10.0e-3/800)+800/2*1e-6)",
+  "value": 14.2,
+  "tol": 0.05,
+  "note": "校正后 χT"
+ },
+ {
+  "concept": "squid",
+  "expr": "4*Math.PI*1e-6*0.0472",
+  "value": 5.9e-07,
+  "tol": 5e-09,
+  "note": "SI 摩尔磁化率，m³ mol⁻¹"
+ },
+ {
+  "concept": "squid",
+  "expr": "100*400e-6/(14.17/300)",
+  "value": 0.85,
+  "tol": 0.02,
+  "note": "Dy³⁺ 室温抗磁校正占比，%，正文写作不到 1%"
+ },
+ {
+  "concept": "squid",
+  "expr": "100*400e-6*300/0.37",
+  "value": 32,
+  "tol": 1,
+  "note": "Sm³⁺ 室温抗磁校正占比，%，取 M = 800、χT = 0.37，正文写作约三成"
+ },
+ {
+  "concept": "squid",
+  "expr": "14.17/300*1000*1.25e-5",
+  "value": 0.0006,
+  "tol": 1.5e-05,
+  "note": "10 mg Dy³⁺ 样品的磁矩，emu"
+ },
+ {
+  "concept": "squid",
+  "expr": "1000/2*1e-6*300",
+  "value": 0.15,
+  "tol": 0.001,
+  "note": "M = 1000 时 χT 的抗磁校正"
+ },
+ {
+  "concept": "squid",
+  "expr": "(6.02214076e23*Math.pow(9.2740100657e-21,2)/(3*1.380649e-16))*100",
+  "value": 12.5,
+  "tol": 0.05,
+  "note": "纯 ±15/2 基态的粉末 χT"
+ },
+ {
+  "concept": "squid",
+  "expr": "3*(6.02214076e23*Math.pow(9.2740100657e-21,2)/(3*1.380649e-16))*100",
+  "value": 37.5,
+  "tol": 0.1,
+  "note": "全部转到易轴的 χT"
+ },
+ {
+  "concept": "squid",
+  "expr": "100*(1-1/(1+4*Math.PI*(12.5/2)/(800/1.5)/3))",
+  "value": 5,
+  "tol": 0.4,
+  "note": "球形分子晶体 2 K 退磁校正，%，设密度 1.5 g cm⁻³"
+ },
+ {
+  "concept": "squid",
+  "expr": "1000/(2*Math.PI*1000)",
+  "value": 0.16,
+  "tol": 0.001,
+  "note": "1000 Hz 对应弛豫时间，ms"
+ },
+ {
+  "concept": "squid",
+  "expr": "1/(2*Math.PI*0.1)",
+  "value": 2,
+  "tol": 0.5,
+  "note": "0.1 Hz 对应弛豫时间，s"
+ },
+ {
+  "concept": "squid",
+  "expr": "0.25+500e-6*300",
+  "value": 0.4,
+  "tol": 0.001,
+  "note": "quiz：校正后 χT"
+ },
+ {
+  "concept": "squid",
+  "expr": "0.25+1000e-6*300",
+  "value": 0.55,
+  "tol": 0.001,
+  "note": "quiz 干扰项：漏掉 1/2"
+ },
+ {
+  "concept": "squid",
+  "expr": "0.25-500e-6*300",
+  "value": 0.1,
+  "tol": 0.001,
+  "note": "quiz 干扰项：符号弄反"
+ },
+ {
+  "concept": "epr",
+  "expr": "(9.2740100657e-24/6.62607015e-34/1e9)",
+  "value": 13.996,
+  "tol": 0.0006,
+  "note": "μB/h，GHz/T"
+ },
+ {
+  "concept": "epr",
+  "expr": "9.5e9/2.99792458e10",
+  "value": 0.32,
+  "tol": 0.004,
+  "note": "9.5 GHz 折合波数，cm⁻¹"
+ },
+ {
+  "concept": "epr",
+  "expr": "9.70/((9.2740100657e-24/6.62607015e-34/1e9)*6.828)",
+  "value": 0.1015,
+  "tol": 6e-05,
+  "note": "Er³⁺ 共振场，T"
+ },
+ {
+  "concept": "epr",
+  "expr": "9.70/((9.2740100657e-24/6.62607015e-34/1e9)*2)",
+  "value": 0.347,
+  "tol": 0.0006,
+  "note": "g = 2 的共振场，T"
+ },
+ {
+  "concept": "epr",
+  "expr": "(9.2740100657e-24/6.62607015e-34/1e9)*6.828",
+  "value": 95.6,
+  "tol": 0.05,
+  "note": "Er³⁺ 的旋磁比，MHz/mT"
+ },
+ {
+  "concept": "epr",
+  "expr": "695/((9.2740100657e-24/6.62607015e-34/1e9)*6.828)",
+  "value": 7.3,
+  "tol": 0.05,
+  "note": "¹⁶⁷Er 相邻超精细线间隔，mT"
+ },
+ {
+  "concept": "epr",
+  "expr": "7*695/((9.2740100657e-24/6.62607015e-34/1e9)*6.828)",
+  "value": 51,
+  "tol": 0.3,
+  "note": "八条线总跨度，mT"
+ },
+ {
+  "concept": "epr",
+  "expr": "2*7/2+1",
+  "value": 8,
+  "tol": 0.1,
+  "note": "I = 7/2 的谱线数"
+ },
+ {
+  "concept": "epr",
+  "expr": "22.9/8",
+  "value": 2.9,
+  "tol": 0.05,
+  "note": "每条超精细线的相对强度，%"
+ },
+ {
+  "concept": "epr",
+  "expr": "100-22.9",
+  "value": 77,
+  "tol": 0.2,
+  "note": "主峰相对强度，%"
+ },
+ {
+  "concept": "epr",
+  "expr": "2*1.2*7.5",
+  "value": 18,
+  "tol": 0.01,
+  "note": "Er³⁺ 纯 ±15/2 态的 gz"
+ },
+ {
+  "concept": "epr",
+  "expr": "12*0.0484",
+  "value": 0.6,
+  "tol": 0.05,
+  "note": "S = 7/2 的轴向零场总分裂，取中央区拟合值，cm⁻¹"
+ },
+ {
+  "concept": "epr",
+  "expr": "12*0.0537",
+  "value": 0.6,
+  "tol": 0.05,
+  "note": "S = 7/2 的轴向零场总分裂，取两翼拟合值，cm⁻¹"
+ },
+ {
+  "concept": "epr",
+  "expr": "34/9.5",
+  "value": 3.6,
+  "tol": 0.05,
+  "note": "quiz：频率之比"
+ },
+ {
+  "concept": "inelastic-neutron",
+  "expr": "(1.602176634e-22/(6.62607015e-34*2.99792458e10))",
+  "value": 8.066,
+  "tol": 0.001,
+  "note": "1 meV 折合 cm⁻¹"
+ },
+ {
+  "concept": "inelastic-neutron",
+  "expr": "1/(1.380649e-23/1.602176634e-22)",
+  "value": 11.6,
+  "tol": 0.01,
+  "note": "1 meV 折合 K"
+ },
+ {
+  "concept": "inelastic-neutron",
+  "expr": "4.36*(1.602176634e-22/(6.62607015e-34*2.99792458e10))",
+  "value": 35,
+  "tol": 0.3,
+  "note": "Er³⁺ 配合物第一晶体场跃迁，cm⁻¹"
+ },
+ {
+  "concept": "inelastic-neutron",
+  "expr": "994/207.6",
+  "value": 4.8,
+  "tol": 0.05,
+  "note": "富集前后吸收截面之比"
+ },
+ {
+  "concept": "inelastic-neutron",
+  "expr": "-10*(3*2.5*2.5-35/4)",
+  "value": -100,
+  "tol": 0.01,
+  "note": "±5/2 能量，cm⁻¹"
+ },
+ {
+  "concept": "inelastic-neutron",
+  "expr": "-10*(3*1.5*1.5-35/4)",
+  "value": 20,
+  "tol": 0.01,
+  "note": "±3/2 能量，cm⁻¹"
+ },
+ {
+  "concept": "inelastic-neutron",
+  "expr": "-10*(3*0.5*0.5-35/4)",
+  "value": 80,
+  "tol": 0.01,
+  "note": "±1/2 能量，cm⁻¹"
+ },
+ {
+  "concept": "inelastic-neutron",
+  "expr": "(20-(-100))/(1.602176634e-22/(6.62607015e-34*2.99792458e10))",
+  "value": 14.9,
+  "tol": 0.05,
+  "note": "±5/2 → ±3/2，meV"
+ },
+ {
+  "concept": "inelastic-neutron",
+  "expr": "(80-(-100))/(1.602176634e-22/(6.62607015e-34*2.99792458e10))",
+  "value": 22.3,
+  "tol": 0.05,
+  "note": "±5/2 → ±1/2，meV"
+ },
+ {
+  "concept": "inelastic-neutron",
+  "expr": "(80-20)/(1.602176634e-22/(6.62607015e-34*2.99792458e10))",
+  "value": 7.4,
+  "tol": 0.05,
+  "note": "±3/2 → ±1/2，meV"
+ },
+ {
+  "concept": "inelastic-neutron",
+  "expr": "Math.exp(-(120/(1.602176634e-22/(6.62607015e-34*2.99792458e10)))/((1.380649e-23/1.602176634e-22)*300))",
+  "value": 0.56,
+  "tol": 0.005,
+  "note": "300 K 时 ±3/2 与 ±5/2 每态布居之比"
+ },
+ {
+  "concept": "inelastic-neutron",
+  "expr": "0.5*(2.5+1.5)*(2.5-1.5+1)",
+  "value": 4,
+  "tol": 0.001,
+  "note": "±3/2 → ±1/2 的矩阵元平方"
+ },
+ {
+  "concept": "inelastic-neutron",
+  "expr": "0.5*(2.5+2.5)*(2.5-2.5+1)",
+  "value": 2.5,
+  "tol": 0.001,
+  "note": "±5/2 → ±3/2 的矩阵元平方"
+ },
+ {
+  "concept": "inelastic-neutron",
+  "expr": "Math.exp(-(120/(1.602176634e-22/(6.62607015e-34*2.99792458e10)))/((1.380649e-23/1.602176634e-22)*300))*4/2.5",
+  "value": 0.9,
+  "tol": 0.005,
+  "note": "热峰与冷峰强度比"
+ },
+ {
+  "concept": "inelastic-neutron",
+  "expr": "Math.exp(-10/((1.380649e-23/1.602176634e-22)*100))",
+  "value": 0.31,
+  "tol": 0.005,
+  "note": "quiz：能量获得侧与损失侧之比"
+ },
+ {
+  "concept": "inelastic-neutron",
+  "expr": "Math.exp(10/((1.380649e-23/1.602176634e-22)*100))",
+  "value": 3.2,
+  "tol": 0.05,
+  "note": "quiz 干扰项：比值弄反"
+ },
+ {
+  "concept": "inelastic-neutron",
+  "expr": "Math.exp(-10/100)",
+  "value": 0.9,
+  "tol": 0.006,
+  "note": "quiz 干扰项：把 meV 当成 K"
+ },
+ {
+  "concept": "calorimetry",
+  "expr": "-(8.314462618e-3*298.15)*Math.log(10)*13.29",
+  "value": -75.9,
+  "tol": 0.06,
+  "note": "Nd–HEDTA 的 ΔG，kJ/mol"
+ },
+ {
+  "concept": "calorimetry",
+  "expr": "1000*(-28+(8.314462618e-3*298.15)*Math.log(10)*13.29)/298.15",
+  "value": 161,
+  "tol": 0.6,
+  "note": "Nd–HEDTA 的 ΔS，J/(K mol)"
+ },
+ {
+  "concept": "calorimetry",
+  "expr": "13.29-Math.log10(1+Math.pow(10,9.14-4)+Math.pow(10,14.66-8)+Math.pow(10,17.20-12))",
+  "value": 6.6,
+  "tol": 0.006,
+  "note": "−log[H⁺] = 4.0 的条件稳定常数"
+ },
+ {
+  "concept": "calorimetry",
+  "expr": "1e-4*Math.pow(10,13.29-Math.log10(1+Math.pow(10,9.14-4)+Math.pow(10,14.66-8)+Math.pow(10,17.20-12)))",
+  "value": 400,
+  "tol": 5,
+  "note": "pH 4.0 时的 c 值"
+ },
+ {
+  "concept": "calorimetry",
+  "expr": "1e-4*Math.pow(10,13.29)",
+  "value": 2000000000.0,
+  "tol": 60000000.0,
+  "note": "完全去质子时的 c 值"
+ },
+ {
+  "concept": "calorimetry",
+  "expr": "Math.pow(10,14.66-8)/(1+Math.pow(10,9.14-4)+Math.pow(10,14.66-8)+Math.pow(10,17.20-12))",
+  "value": 0.94,
+  "tol": 0.005,
+  "note": "pH 4.0 时 H₂L⁻ 占未配位配体的比例，正文写作主要是 H₂L⁻"
+ },
+ {
+  "concept": "calorimetry",
+  "expr": "-28+49.3",
+  "value": 21,
+  "tol": 0.4,
+  "note": "H₂L⁻ 参与反应的热效应，kJ/mol"
+ },
+ {
+  "concept": "calorimetry",
+  "expr": "Math.exp(-(18.113-298.15*0.0625)/(8.314462618e-3*298.15))",
+  "value": 1.2,
+  "tol": 0.05,
+  "note": "Eu–EDTA 脱水平衡常数"
+ },
+ {
+  "concept": "calorimetry",
+  "expr": "(5e10*2.0e-4/100-1)/1e6",
+  "value": 0.1,
+  "tol": 0.001,
+  "note": "quiz：竞争配体浓度，M"
+ },
+ {
+  "concept": "calorimetry",
+  "expr": "100/2.0e-4",
+  "value": 500000.0,
+  "tol": 1,
+  "note": "quiz：目标表观常数"
+ }
+]

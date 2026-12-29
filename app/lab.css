@@ -645,8 +645,7 @@ h4 {
   .navlinks {
     gap: 14px;
   }
-  .navlinks a:nth-child(5),
-  .navlinks a:nth-child(6) {
+  .navlinks a:nth-child(n + 5) {
     display: none;
   }
   .topic-links b {

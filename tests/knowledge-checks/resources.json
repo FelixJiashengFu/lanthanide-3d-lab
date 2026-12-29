@@ -1,0 +1,730 @@
+[
+  {
+    "concept": "abundance",
+    "expr": "2*0.3862/(0.05907+0.08986)",
+    "value": 5.19,
+    "tol": 0.01,
+    "note": "太阳系 Dy 奇偶比"
+  },
+  {
+    "concept": "abundance",
+    "expr": "2*(3.6/162.50)/(0.6/158.93+0.77/164.93)",
+    "value": 5.25,
+    "tol": 0.01,
+    "note": "地壳 Dy 奇偶比"
+  },
+  {
+    "concept": "abundance",
+    "expr": "3.6/162.50",
+    "value": 0.02215,
+    "tol": 0.00005,
+    "note": "地壳 Dy 摩尔含量 µmol/g"
+  },
+  {
+    "concept": "abundance",
+    "expr": "0.6/158.93",
+    "value": 0.00378,
+    "tol": 0.00001,
+    "note": "地壳 Tb 摩尔含量 µmol/g"
+  },
+  {
+    "concept": "abundance",
+    "expr": "0.77/164.93",
+    "value": 0.00467,
+    "tol": 0.00001,
+    "note": "地壳 Ho 摩尔含量 µmol/g"
+  },
+  {
+    "concept": "abundance",
+    "expr": "0.8355/0.1737",
+    "value": 4.8,
+    "tol": 0.05,
+    "note": "太阳系 Nd 与 Pr 原子数之比"
+  },
+  {
+    "concept": "abundance",
+    "expr": "20+43+4.9+20+3.9+1.1+3.7+0.6+3.6+0.77+2.1+0.28+1.9+0.30",
+    "value": 106,
+    "tol": 0.5,
+    "note": "整体大陆地壳 14 种镧系合计 ppm"
+  },
+  {
+    "concept": "abundance",
+    "expr": "0.28/0.056",
+    "value": 5,
+    "tol": 0.05,
+    "note": "地壳 Tm 与 Ag 质量分数之比"
+  },
+  {
+    "concept": "abundance",
+    "expr": "43/140.12",
+    "value": 0.307,
+    "tol": 0.001,
+    "note": "地壳 Ce 摩尔含量 µmol/g"
+  },
+  {
+    "concept": "abundance",
+    "expr": "27/63.55",
+    "value": 0.425,
+    "tol": 0.001,
+    "note": "地壳 Cu 摩尔含量 µmol/g"
+  },
+  {
+    "concept": "abundance",
+    "expr": "((27/63.55)/(43/140.12)-1)*100",
+    "value": 38,
+    "tol": 1,
+    "note": "Cu 原子数比 Ce 多的百分数"
+  },
+  {
+    "concept": "abundance",
+    "expr": "(2.1+1.9)/2/0.28",
+    "value": 7,
+    "tol": 0.2,
+    "note": "地壳 Er、Yb 平均值与 Tm 之比"
+  },
+  {
+    "concept": "abundance",
+    "expr": "153+16",
+    "value": 169,
+    "tol": 0.1,
+    "note": "EuO 离子与 Tm 的质量数"
+  },
+  {
+    "concept": "abundance",
+    "expr": "1.9-0.28",
+    "value": 1.6,
+    "tol": 0.05,
+    "note": "测验：Tm 偏高的量 ppm"
+  },
+  {
+    "concept": "abundance",
+    "expr": "1.1*0.5219",
+    "value": 0.57,
+    "tol": 0.01,
+    "note": "测验：1.1 ppm Eu 全部成氧化物离子时的表观 Tm 上限 ppm"
+  },
+  {
+    "concept": "minerals",
+    "expr": "1/(0.0010*0.067*1)/1000",
+    "value": 14.9,
+    "tol": 0.05,
+    "note": "100% 回收时 1 kg Dy₂O₃ 所需黏土吨数"
+  },
+  {
+    "concept": "minerals",
+    "expr": "1/(0.0010*0.067*0.60)/1000",
+    "value": 24.9,
+    "tol": 0.05,
+    "note": "60% 回收时所需黏土吨数"
+  },
+  {
+    "concept": "minerals",
+    "expr": "0.0010*0.067*1e6",
+    "value": 67,
+    "tol": 0.5,
+    "note": "每吨矿含 Dy₂O₃ 克数"
+  },
+  {
+    "concept": "minerals",
+    "expr": "0.055*3566",
+    "value": 200,
+    "tol": 10,
+    "note": "5.5% ThO₂ 对应的 Th-232 比活度 Bq/g"
+  },
+  {
+    "concept": "ree-pattern",
+    "expr": "(1.0/0.0563)/Math.sqrt((4.7/0.148)*(4.0/0.199))",
+    "value": 0.7,
+    "tol": 0.005,
+    "note": "上地壳 Eu/Eu*"
+  },
+  {
+    "concept": "ree-pattern",
+    "expr": "Math.sqrt((4.7/0.148)*(4.0/0.199))",
+    "value": 25.3,
+    "tol": 0.05,
+    "note": "上地壳 Eu* 标准化值"
+  },
+  {
+    "concept": "ree-pattern",
+    "expr": "4.7/0.148",
+    "value": 31.8,
+    "tol": 0.05,
+    "note": "上地壳 Sm 标准化值"
+  },
+  {
+    "concept": "ree-pattern",
+    "expr": "1.0/0.0563",
+    "value": 17.8,
+    "tol": 0.05,
+    "note": "上地壳 Eu 标准化值"
+  },
+  {
+    "concept": "ree-pattern",
+    "expr": "4.0/0.199",
+    "value": 20.1,
+    "tol": 0.05,
+    "note": "上地壳 Gd 标准化值"
+  },
+  {
+    "concept": "ree-pattern",
+    "expr": "(1.1/0.0563)/Math.sqrt((2.8/0.148)*(3.1/0.199))",
+    "value": 1.14,
+    "tol": 0.005,
+    "note": "下地壳 Eu/Eu*"
+  },
+  {
+    "concept": "ree-pattern",
+    "expr": "(31/0.237)/(1.96/0.161)",
+    "value": 10.7,
+    "tol": 0.05,
+    "note": "上地壳 (La/Yb)N"
+  },
+  {
+    "concept": "ree-pattern",
+    "expr": "(5.12*140.116/0.613)/Math.sqrt((23.61*138.905/0.237)*(4.03*140.908/0.0928))",
+    "value": 0.13,
+    "tol": 0.005,
+    "note": "BATS 2000 m 海水 Ce/Ce*"
+  },
+  {
+    "concept": "ree-pattern",
+    "expr": "(0.613/140.116)/(0.0928/140.908)",
+    "value": 6.6,
+    "tol": 0.05,
+    "note": "CI 球粒陨石 Ce/Pr 原子数比"
+  },
+  {
+    "concept": "ree-pattern",
+    "expr": "5.12/4.03",
+    "value": 1.27,
+    "tol": 0.005,
+    "note": "海水 Ce/Pr 摩尔比"
+  },
+  {
+    "concept": "ree-pattern",
+    "expr": "Math.pow(1e-4,-1/4)",
+    "value": 10,
+    "tol": 0.001,
+    "note": "氧逸度降 4 个数量级时 Eu 价态比的倍数"
+  },
+  {
+    "concept": "ree-pattern",
+    "expr": "(1.02/0.0563)/Math.sqrt((4.7/0.148)*(4.0/0.199))",
+    "value": 0.72,
+    "tol": 0.005,
+    "note": "Eu 取 1.02 ppm 时的上地壳 Eu/Eu*"
+  },
+  {
+    "concept": "isotope-dating",
+    "expr": "Math.log(2)/6.524e-12/1e11",
+    "value": 1.0625,
+    "tol": 0.0005,
+    "note": "由衰变常数反算 Sm-147 半衰期（10^11 年）"
+  },
+  {
+    "concept": "isotope-dating",
+    "expr": "Math.exp(6.524e-12*2.7e9)-1",
+    "value": 0.0178,
+    "tol": 0.0001,
+    "note": "27 亿年等时线斜率"
+  },
+  {
+    "concept": "isotope-dating",
+    "expr": "(1-Math.exp(-6.524e-12*4.5e9))*100",
+    "value": 2.9,
+    "tol": 0.05,
+    "note": "45 亿年 Sm-147 衰变百分数"
+  },
+  {
+    "concept": "isotope-dating",
+    "expr": "(0.511500/0.512630-1)*1e4",
+    "value": -22,
+    "tol": 0.05,
+    "note": "样品 ε 值"
+  },
+  {
+    "concept": "isotope-dating",
+    "expr": "Math.log(1+(0.511500-0.512630)/(0.12-0.1960))/6.524e-12/1e9",
+    "value": 2.26,
+    "tol": 0.005,
+    "note": "CHUR 模式年龄（10^9 年）"
+  },
+  {
+    "concept": "isotope-dating",
+    "expr": "(0.511500-0.512630)/(0.12-0.1960)",
+    "value": 0.01487,
+    "tol": 0.00001,
+    "note": "模式年龄中间量"
+  },
+  {
+    "concept": "isotope-dating",
+    "expr": "Math.log(1.0132)/6.524e-12/1e9",
+    "value": 2.01,
+    "tol": 0.005,
+    "note": "测验年龄（10^9 年）"
+  },
+  {
+    "concept": "isotope-dating",
+    "expr": "0.0132*1.0625e11/1e9",
+    "value": 1.4,
+    "tol": 0.005,
+    "note": "测验干扰项：漏掉 ln2"
+  },
+  {
+    "concept": "isotope-dating",
+    "expr": "Math.log10(1.0132)/6.524e-12/1e8",
+    "value": 8.7,
+    "tol": 0.05,
+    "note": "测验干扰项：ln 误作 lg（10^8 年）"
+  },
+  {
+    "concept": "isotope-dating",
+    "expr": "Math.log(2)/3.719e10/1e-11",
+    "value": 1.864,
+    "tol": 0.002,
+    "note": "由 2023 年半衰期反算 Lu-176 衰变常数（10^-11）"
+  },
+  {
+    "concept": "isotope-dating",
+    "expr": "Math.log(2)/1.867e-11/1e8",
+    "value": 372,
+    "tol": 1,
+    "note": "常用 Lu-176 衰变常数对应的半衰期（亿年）"
+  },
+  {
+    "concept": "leaching",
+    "expr": "3*40.00/(140.12+30.97+4*16.00)*1.5",
+    "value": 0.77,
+    "tol": 0.005,
+    "note": "过量 50% 时每千克独居石的 NaOH 用量 kg"
+  },
+  {
+    "concept": "leaching",
+    "expr": "3*40.00/(140.12+30.97+4*16.00)",
+    "value": 0.51,
+    "tol": 0.005,
+    "note": "化学计量 NaOH 用量 kg/kg"
+  },
+  {
+    "concept": "leaching",
+    "expr": "140.12+30.97+4*16.00",
+    "value": 235.09,
+    "tol": 0.01,
+    "note": "CePO₄ 摩尔质量"
+  },
+  {
+    "concept": "leaching",
+    "expr": "3*132.1/336.5",
+    "value": 1.18,
+    "tol": 0.005,
+    "note": "每吨 REO 的理论硫酸铵吨数"
+  },
+  {
+    "concept": "leaching",
+    "expr": "132.1/336.5",
+    "value": 0.39,
+    "tol": 0.005,
+    "note": "测验干扰项：按 1:1 计"
+  },
+  {
+    "concept": "leaching",
+    "expr": "(8/1.47)/(3*132.1/336.5)",
+    "value": 4.6,
+    "tol": 0.05,
+    "note": "通电开采硫酸铵用量与理论值之比"
+  },
+  {
+    "concept": "leaching",
+    "expr": "1.47/1.54*100",
+    "value": 95,
+    "tol": 1,
+    "note": "通电开采回收率"
+  },
+  {
+    "concept": "leaching",
+    "expr": "8/1.47",
+    "value": 5.4,
+    "tol": 0.05,
+    "note": "通电开采每吨 REO 的硫酸铵吨数"
+  },
+  {
+    "concept": "solvent-extraction",
+    "expr": "-Math.log10(0.0566)/3-Math.log10(0.50)",
+    "value": 0.72,
+    "tol": 0.005,
+    "note": "Nd 半萃取 pH"
+  },
+  {
+    "concept": "solvent-extraction",
+    "expr": "-Math.log10(34.4)/3-Math.log10(0.50)",
+    "value": -0.21,
+    "tol": 0.005,
+    "note": "Dy 半萃取 pH"
+  },
+  {
+    "concept": "solvent-extraction",
+    "expr": "Math.log10(34.4/0.0566)/3",
+    "value": 0.93,
+    "tol": 0.005,
+    "note": "Nd 与 Dy 半萃取 pH 之差"
+  },
+  {
+    "concept": "solvent-extraction",
+    "expr": "34.4/0.0566",
+    "value": 610,
+    "tol": 10,
+    "note": "Nd 半萃取时 Dy 的分配比"
+  },
+  {
+    "concept": "solvent-extraction",
+    "expr": "Math.pow(10,3*0.3)",
+    "value": 8,
+    "tol": 0.1,
+    "note": "pH 升高 0.3 时 D 的倍数"
+  },
+  {
+    "concept": "solvent-extraction",
+    "expr": "Math.pow(10,3*0.1)",
+    "value": 2,
+    "tol": 0.01,
+    "note": "pH 升高 0.1 时 D 的倍数"
+  },
+  {
+    "concept": "solvent-extraction",
+    "expr": "Math.pow(10,3*0.4)",
+    "value": 16,
+    "tol": 0.5,
+    "note": "测验：pH 升高 0.4 时 D 的倍数"
+  },
+  {
+    "concept": "solvent-extraction",
+    "expr": "Math.pow(10,0.4)",
+    "value": 2.5,
+    "tol": 0.05,
+    "note": "测验干扰项：斜率误作 1"
+  },
+  {
+    "concept": "solvent-extraction",
+    "expr": "(34.4/0.0566)/(1+34.4/0.0566)*100",
+    "value": 99.8,
+    "tol": 0.05,
+    "note": "等体积一次接触的 Dy 萃取率 %"
+  },
+  {
+    "concept": "solvent-extraction",
+    "expr": "1/(1+1)*100",
+    "value": 50,
+    "tol": 0.1,
+    "note": "D = 1 时等体积一次接触的 Nd 萃取率 %"
+  },
+  {
+    "concept": "separation-factor",
+    "expr": "Math.log(999*999)/Math.log(1.72)",
+    "value": 25.5,
+    "tol": 0.05,
+    "note": "β=1.72、99.9% 的最少理论级"
+  },
+  {
+    "concept": "separation-factor",
+    "expr": "Math.log(999*999)/Math.log(1.17)",
+    "value": 88,
+    "tol": 0.1,
+    "note": "β=1.17 的最少理论级"
+  },
+  {
+    "concept": "separation-factor",
+    "expr": "Math.log(999*999)/Math.log(3.2)",
+    "value": 11.9,
+    "tol": 0.05,
+    "note": "β=3.2 的最少理论级（进位为 12）"
+  },
+  {
+    "concept": "separation-factor",
+    "expr": "Math.log(999*999)/Math.log(7.36)",
+    "value": 6.9,
+    "tol": 0.05,
+    "note": "Sm/Nd 平均 β 的最少理论级（进位为 7）"
+  },
+  {
+    "concept": "separation-factor",
+    "expr": "8.314*298.15*Math.log(1.72)/1000",
+    "value": 1.34,
+    "tol": 0.005,
+    "note": "β=1.72 对应的自由能差 kJ/mol"
+  },
+  {
+    "concept": "separation-factor",
+    "expr": "8.314*298.15/1000",
+    "value": 2.48,
+    "tol": 0.005,
+    "note": "25 °C 的 RT"
+  },
+  {
+    "concept": "separation-factor",
+    "expr": "Math.sqrt(1.72)",
+    "value": 1.31,
+    "tol": 0.005,
+    "note": "Nd 的萃取因子"
+  },
+  {
+    "concept": "separation-factor",
+    "expr": "1/Math.sqrt(1.72)",
+    "value": 0.76,
+    "tol": 0.005,
+    "note": "Pr 的萃取因子"
+  },
+  {
+    "concept": "separation-factor",
+    "expr": "(Math.sqrt(1.72)-1)/(Math.pow(1.72,11/2)-1)*100",
+    "value": 1.7,
+    "tol": 0.05,
+    "note": "10 级后水相残留 Nd 百分数"
+  },
+  {
+    "concept": "separation-factor",
+    "expr": "(1/Math.sqrt(1.72)-1)/(Math.pow(1.72,-11/2)-1)*100",
+    "value": 25,
+    "tol": 0.1,
+    "note": "10 级后水相残留 Pr 百分数"
+  },
+  {
+    "concept": "separation-factor",
+    "expr": "Math.log(999*999)/Math.log(1.5)",
+    "value": 34.1,
+    "tol": 0.05,
+    "note": "测验：β=1.5 的级数"
+  },
+  {
+    "concept": "separation-factor",
+    "expr": "Math.log(999*999)/Math.log(2.25)",
+    "value": 17,
+    "tol": 0.05,
+    "note": "测验：β=2.25 的级数"
+  },
+  {
+    "concept": "separation-factor",
+    "expr": "88/12",
+    "value": 7,
+    "tol": 0.5,
+    "note": "设计级数的最大最小之比"
+  },
+  {
+    "concept": "ion-exchange",
+    "expr": "34.10/0.055",
+    "value": 620,
+    "tol": 1,
+    "note": "La 与 Lu 淋洗体积之比"
+  },
+  {
+    "concept": "ion-exchange",
+    "expr": "Math.pow(34.10/0.055,1/14)",
+    "value": 1.6,
+    "tol": 0.03,
+    "note": "相邻元素平均分离系数"
+  },
+  {
+    "concept": "ion-exchange",
+    "expr": "5.545/(0.10*0.10)",
+    "value": 555,
+    "tol": 1,
+    "note": "理论塔板数"
+  },
+  {
+    "concept": "ion-exchange",
+    "expr": "50/(5.545/0.01)",
+    "value": 0.09,
+    "tol": 0.001,
+    "note": "塔板高 mm"
+  },
+  {
+    "concept": "ion-exchange",
+    "expr": "1.18*(6.60-4.10)/(0.10*(6.60+4.10))",
+    "value": 2.8,
+    "tol": 0.05,
+    "note": "Nd/Pm 分离度"
+  },
+  {
+    "concept": "ion-exchange",
+    "expr": "1.18*(0.13-0.10)/(0.10*(0.13+0.10))",
+    "value": 1.5,
+    "tol": 0.05,
+    "note": "Er/Tm 分离度"
+  },
+  {
+    "concept": "ion-exchange",
+    "expr": "1.18*(0.26-0.25)/(0.10*(0.26+0.25))",
+    "value": 0.23,
+    "tol": 0.005,
+    "note": "Dy/Y 分离度"
+  },
+  {
+    "concept": "ion-exchange",
+    "expr": "6.60/4.10",
+    "value": 1.6,
+    "tol": 0.02,
+    "note": "Nd/Pm 分离系数"
+  },
+  {
+    "concept": "ion-exchange",
+    "expr": "4.10/2.25",
+    "value": 1.8,
+    "tol": 0.03,
+    "note": "Pm/Sm 分离系数"
+  },
+  {
+    "concept": "ion-exchange",
+    "expr": "Math.pow(1.5/(1.18*0.01/0.051),2)",
+    "value": 42,
+    "tol": 0.5,
+    "note": "测验：柱长倍数"
+  },
+  {
+    "concept": "ion-exchange",
+    "expr": "1.5/(1.18*0.01/0.051)",
+    "value": 6.5,
+    "tol": 0.05,
+    "note": "测验干扰项：忘记平方"
+  },
+  {
+    "concept": "metallurgy",
+    "expr": "(-347.263+352.738)*4.184",
+    "value": 22.9,
+    "tol": 0.05,
+    "note": "1200 K 反应自由能 kJ/mol"
+  },
+  {
+    "concept": "metallurgy",
+    "expr": "-347.263+352.738",
+    "value": 5.48,
+    "tol": 0.006,
+    "note": "1200 K 反应自由能 kcal/mol"
+  },
+  {
+    "concept": "metallurgy",
+    "expr": "Math.exp(-22900/(2*8.314*1200))",
+    "value": 0.32,
+    "tol": 0.005,
+    "note": "平衡时 Sm 活度"
+  },
+  {
+    "concept": "metallurgy",
+    "expr": "Math.pow(10,8.58-10656/1200)",
+    "value": 0.5,
+    "tol": 0.005,
+    "note": "1200 K 纯 Sm 蒸气压 torr"
+  },
+  {
+    "concept": "metallurgy",
+    "expr": "Math.exp(-22900/(2*8.314*1200))*Math.pow(10,8.58-10656/1200)",
+    "value": 0.16,
+    "tol": 0.005,
+    "note": "平衡 Sm 分压 torr"
+  },
+  {
+    "concept": "metallurgy",
+    "expr": "Math.exp(-22900/(2*8.314*1200))*Math.pow(10,8.58-10656/1200)*133.32",
+    "value": 21,
+    "tol": 0.5,
+    "note": "平衡 Sm 分压 Pa"
+  },
+  {
+    "concept": "metallurgy",
+    "expr": "3000*3600*0.8*144.24/(3*96485)/1000",
+    "value": 4.3,
+    "tol": 0.05,
+    "note": "测验：每小时 Nd 产量 kg"
+  },
+  {
+    "concept": "metallurgy",
+    "expr": "3000*3600*144.24/(3*96485)/1000",
+    "value": 5.4,
+    "tol": 0.05,
+    "note": "测验干扰项：漏电流效率"
+  },
+  {
+    "concept": "metallurgy",
+    "expr": "3000*3600*0.8*144.24/96485/1000",
+    "value": 12.9,
+    "tol": 0.05,
+    "note": "测验干扰项：误作一电子"
+  },
+  {
+    "concept": "metallurgy",
+    "expr": "3*8.5/(3000*3600*0.8*144.24/(3*96485)/1000)",
+    "value": 5.9,
+    "tol": 0.05,
+    "note": "每千克 Nd 直流电耗 kWh"
+  },
+  {
+    "concept": "metallurgy",
+    "expr": "Math.sqrt(2.6*2.6+2.4*2.4)*4.184",
+    "value": 15,
+    "tol": 0.5,
+    "note": "反应自由能合成误差 kJ/mol"
+  },
+  {
+    "concept": "metallurgy",
+    "expr": "Math.exp(14800/(2*8.314*1200))",
+    "value": 2,
+    "tol": 0.2,
+    "note": "自由能误差引起的分压倍数"
+  },
+  {
+    "concept": "metallurgy",
+    "expr": "2567-1950",
+    "value": 617,
+    "tol": 0.5,
+    "note": "Dy 与 Tm 的沸点差 °C"
+  },
+  {
+    "concept": "recycling",
+    "expr": "2*144.24/(2*144.24+14*55.845+10.81)*100",
+    "value": 26.7,
+    "tol": 0.05,
+    "note": "Nd₂Fe₁₄B 中 Nd 质量百分数"
+  },
+  {
+    "concept": "recycling",
+    "expr": "2*144.24/(2*144.24+14*55.845+10.81)*0.90",
+    "value": 0.24,
+    "tol": 0.0005,
+    "note": "回收 Nd 吨数"
+  },
+  {
+    "concept": "recycling",
+    "expr": "2*144.24/(2*144.24+14*55.845+10.81)*0.90*336.48/288.48",
+    "value": 0.28,
+    "tol": 0.0005,
+    "note": "折合 Nd₂O₃ 吨数"
+  },
+  {
+    "concept": "recycling",
+    "expr": "2*144.24/(2*144.24+14*55.845+10.81)*0.90*336.48/288.48*450/118",
+    "value": 1.07,
+    "tol": 0.005,
+    "note": "避免的 CeO₂ 吨数"
+  },
+  {
+    "concept": "recycling",
+    "expr": "2*144.24/(2*144.24+14*55.845+10.81)*0.90*336.48/288.48*300/118",
+    "value": 0.71,
+    "tol": 0.005,
+    "note": "避免的 La₂O₃ 吨数"
+  },
+  {
+    "concept": "recycling",
+    "expr": "0.05*0.95*100",
+    "value": 4.8,
+    "tol": 0.06,
+    "note": "测验：总回收率"
+  },
+  {
+    "concept": "recycling",
+    "expr": "25+10",
+    "value": 35,
+    "tol": 0.1,
+    "note": "2050 年矿山需求降低的百分点合计"
+  }
+]

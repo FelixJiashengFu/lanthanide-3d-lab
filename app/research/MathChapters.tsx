@@ -1,5 +1,7 @@
 import { useState } from "react";
 import { Formula } from "./Formula";
+import { related } from "./knowledge/names";
+import { Related } from "./Related";
 import { stretch } from "./vibration";
 
 export default function MathChapters() {
@@ -12,7 +14,7 @@ export default function MathChapters() {
     <section className="math-principles section" id="math">
       <div className="section-head">
         <div>
-          <span>09 · MATHEMATICS OF COORDINATION</span>
+          <span>10 · MATHEMATICS OF COORDINATION</span>
           <h2>怎样用数学检验一个结构？</h2>
         </div>
         <p>先确定谁与金属相邻，再检查这些距离是否能在三维空间里实现，最后验证结构在微小位移下是否稳定。</p>
@@ -191,6 +193,7 @@ export default function MathChapters() {
           </a>
         </div>
       </div>
+      <Related ids={related.math} />
     </section>
   );
 }

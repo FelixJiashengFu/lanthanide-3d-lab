@@ -1,0 +1,499 @@
+[
+  {
+    "concept": "relaxivity",
+    "expr": "1/1.20+5.2*0.50",
+    "value": 3.43,
+    "tol": 0.005,
+    "note": "gadobutrol 0.50 mM 的弛豫速率"
+  },
+  {
+    "concept": "relaxivity",
+    "expr": "1/(1/1.20+5.2*0.50)",
+    "value": 0.291,
+    "tol": 0.001,
+    "note": "gadobutrol 0.50 mM 的 T₁"
+  },
+  {
+    "concept": "relaxivity",
+    "expr": "1/1.20+12.8*0.25",
+    "value": 4.03,
+    "tol": 0.005,
+    "note": "gadopiclenol 0.25 mM 的弛豫速率"
+  },
+  {
+    "concept": "relaxivity",
+    "expr": "1/(1/1.20+12.8*0.25)",
+    "value": 0.248,
+    "tol": 0.001,
+    "note": "gadopiclenol 0.25 mM 的 T₁"
+  },
+  {
+    "concept": "relaxivity",
+    "expr": "(1/((2/15)*1e-14*Math.pow(2.6752e8,2)*4*Math.pow(9.274e-24,2)*3.5*4.5/Math.pow(3.1e-10,6)*3*(1/(1/1e-10+1/1e-7))/(1+Math.pow(2.6752e8*1.5*(1/(1/1e-10+1/1e-7)),2))))*1e6",
+    "value": 5.7,
+    "tol": 0.15,
+    "note": "τR = 0.1 ns、1.5 T 时配位水的 T1m，µs"
+  },
+  {
+    "concept": "relaxivity",
+    "expr": "1/55600/((1/((2/15)*1e-14*Math.pow(2.6752e8,2)*4*Math.pow(9.274e-24,2)*3.5*4.5/Math.pow(3.1e-10,6)*3*(1/(1/1e-10+1/1e-7))/(1+Math.pow(2.6752e8*1.5*(1/(1/1e-10+1/1e-7)),2))))+1e-7)",
+    "value": 3.1,
+    "tol": 0.1,
+    "note": "τR = 0.1 ns 的内层 r₁"
+  },
+  {
+    "concept": "relaxivity",
+    "expr": "1/55600/((1/((2/15)*1e-14*Math.pow(2.6752e8,2)*4*Math.pow(9.274e-24,2)*3.5*4.5/Math.pow(3.1e-10,6)*3*(1/(1/1e-9+1/1e-7))/(1+Math.pow(2.6752e8*1.5*(1/(1/1e-9+1/1e-7)),2))))+1e-7)",
+    "value": 23,
+    "tol": 0.8,
+    "note": "τR = 1 ns 的内层 r₁"
+  },
+  {
+    "concept": "relaxivity",
+    "expr": "(1/((2/15)*1e-14*Math.pow(2.6752e8,2)*4*Math.pow(9.274e-24,2)*3.5*4.5/Math.pow(3.1e-10,6)*3*(1/(1/1e-9+1/1e-7))/(1+Math.pow(2.6752e8*1.5*(1/(1/1e-9+1/1e-7)),2))))*1e6",
+    "value": 0.7,
+    "tol": 0.05,
+    "note": "τR = 1 ns 时的 T1m，µs"
+  },
+  {
+    "concept": "relaxivity",
+    "expr": "24.3/7.16",
+    "value": 3.4,
+    "tol": 0.05,
+    "note": "MS-325 加白蛋白在 1.4 T 与 9.4 T 的 r₁ 之比"
+  },
+  {
+    "concept": "relaxivity",
+    "expr": "(1/0.25-1/1.0)/12",
+    "value": 0.25,
+    "tol": 0.001,
+    "note": "测验：所需 Gd 浓度"
+  },
+  {
+    "concept": "relaxivity",
+    "expr": "(1/0.25)/12",
+    "value": 0.33,
+    "tol": 0.005,
+    "note": "测验干扰项：忘减本底速率"
+  },
+  {
+    "concept": "relaxivity",
+    "expr": "(1.0-0.25)/12",
+    "value": 0.063,
+    "tol": 0.001,
+    "note": "测验干扰项：直接相减 T₁"
+  },
+  {
+    "concept": "relaxivity",
+    "expr": "0.1/(5.7+0.1)*100",
+    "value": 1.7,
+    "tol": 0.1,
+    "note": "τm 占分母的百分数"
+  },
+  {
+    "concept": "contrast-safety",
+    "expr": "(1-Math.pow(2,-24/14.1))*100",
+    "value": 69,
+    "tol": 0.5,
+    "note": "gadobutrol 在 pH 1.2 放置 24 h 的释放百分数"
+  },
+  {
+    "concept": "contrast-safety",
+    "expr": "(1-Math.pow(2,-1/2.7))*100",
+    "value": 23,
+    "tol": 0.5,
+    "note": "gadoterate 在 pH 1.2 放置 24 h 的释放百分数"
+  },
+  {
+    "concept": "contrast-safety",
+    "expr": "(1-Math.pow(2,-1/28.6))*100",
+    "value": 2.4,
+    "tol": 0.05,
+    "note": "gadoquatrane 在 pH 1.2 放置 24 h 的释放百分数"
+  },
+  {
+    "concept": "contrast-safety",
+    "expr": "Math.pow(10,18.4-14.7)",
+    "value": 5000,
+    "tol": 50,
+    "note": "测验：Gd-DTPA 与 gadobutrol 条件稳定常数之比"
+  },
+  {
+    "concept": "radiolanthanides",
+    "expr": "6.647*86400",
+    "value": 574300,
+    "tol": 100,
+    "note": "¹⁷⁷Lu 半衰期，s"
+  },
+  {
+    "concept": "radiolanthanides",
+    "expr": "Math.LN2*6.02214e23/(6.647*86400*176.944)",
+    "value": 4110000000000000,
+    "tol": 10000000000000,
+    "note": "¹⁷⁷Lu 无载体比活度，Bq/g"
+  },
+  {
+    "concept": "radiolanthanides",
+    "expr": "7.4e9/(Math.LN2*6.02214e23/(6.647*86400*176.944))*1e6",
+    "value": 1.8,
+    "tol": 0.01,
+    "note": "7.4 GBq 的质量，µg"
+  },
+  {
+    "concept": "radiolanthanides",
+    "expr": "7.4e9/(Math.LN2/(6.647*86400))/6.02214e23*1e9",
+    "value": 10,
+    "tol": 0.3,
+    "note": "7.4 GBq 的物质的量，nmol"
+  },
+  {
+    "concept": "radiolanthanides",
+    "expr": "7.4*Math.pow(2,-7/6.647)",
+    "value": 3.57,
+    "tol": 0.01,
+    "note": "7 天后的活度，GBq"
+  },
+  {
+    "concept": "radiolanthanides",
+    "expr": "Math.pow(2,-7/6.647)*100",
+    "value": 48,
+    "tol": 0.5,
+    "note": "7 天后剩余百分数"
+  },
+  {
+    "concept": "radiolanthanides",
+    "expr": "(47.23*11.66+78.12*0.016+111.2*8.89+148.84*79.44)/100",
+    "value": 134,
+    "tol": 0.5,
+    "note": "¹⁷⁷Lu 各 β⁻ 分支平均能量按强度加权，keV（IAEA 数据，已剔除 ¹⁷⁷ᵐLu 的分支）"
+  },
+  {
+    "concept": "radiolanthanides",
+    "expr": "932/134",
+    "value": 7,
+    "tol": 0.1,
+    "note": "⁹⁰Y 与 ¹⁷⁷Lu 的平均 β 能量之比"
+  },
+  {
+    "concept": "radiolanthanides",
+    "expr": "64.05/(6.647*24)",
+    "value": 0.4,
+    "tol": 0.005,
+    "note": "测验：等活度时原子数之比"
+  },
+  {
+    "concept": "radiolanthanides",
+    "expr": "6.647*24/64.05",
+    "value": 2.5,
+    "tol": 0.02,
+    "note": "半衰期之比"
+  },
+  {
+    "concept": "radiolanthanides",
+    "expr": "64.05/(6.647*24)*90/177",
+    "value": 0.2,
+    "tol": 0.01,
+    "note": "测验干扰项：误乘质量数之比"
+  },
+  {
+    "concept": "neutron-capture",
+    "expr": "7.90*6.02214e23/157.25",
+    "value": 3.03e+22,
+    "tol": 100000000000000000000,
+    "note": "金属钆的原子数密度"
+  },
+  {
+    "concept": "neutron-capture",
+    "expr": "7.90*6.02214e23/157.25*49700e-24",
+    "value": 1504,
+    "tol": 3,
+    "note": "天然钆宏观截面，cm⁻¹"
+  },
+  {
+    "concept": "neutron-capture",
+    "expr": "1e4/(7.90*6.02214e23/157.25*49700e-24)",
+    "value": 6.65,
+    "tol": 0.01,
+    "note": "天然钆平均自由程，µm"
+  },
+  {
+    "concept": "neutron-capture",
+    "expr": "Math.log(100)*1e4/(7.90*6.02214e23/157.25*49700e-24)",
+    "value": 30.6,
+    "tol": 0.1,
+    "note": "吸收 99% 的厚度，µm"
+  },
+  {
+    "concept": "neutron-capture",
+    "expr": "2.37*6.02214e23/10.81*767e-24",
+    "value": 101,
+    "tol": 0.5,
+    "note": "天然硼宏观截面，cm⁻¹"
+  },
+  {
+    "concept": "neutron-capture",
+    "expr": "Math.log(100)*1e4/(2.37*6.02214e23/10.81*767e-24)",
+    "value": 455,
+    "tol": 2,
+    "note": "天然硼吸收 99% 的厚度，µm"
+  },
+  {
+    "concept": "neutron-capture",
+    "expr": "(7.90/157.25*49700)/(2.37/10.81*767)",
+    "value": 15,
+    "tol": 0.2,
+    "note": "天然硼与天然钆所需厚度之比"
+  },
+  {
+    "concept": "neutron-capture",
+    "expr": "0.1565*259+0.1480*61.1",
+    "value": 49.6,
+    "tol": 0.2,
+    "note": "按丰度加权的天然钆吸收截面，kb"
+  },
+  {
+    "concept": "neutron-capture",
+    "expr": "(254-239.8)/254*100",
+    "value": 6,
+    "tol": 0.5,
+    "note": "n_TOF 比汇编值低的百分数"
+  },
+  {
+    "concept": "neutron-capture",
+    "expr": "Math.PI*Math.pow(1.2*Math.cbrt(157),2)/100",
+    "value": 1.3,
+    "tol": 0.05,
+    "note": "¹⁵⁷Gd 几何截面，b"
+  },
+  {
+    "concept": "neutron-capture",
+    "expr": "2.54e5/1.32",
+    "value": 200000,
+    "tol": 10000,
+    "note": "俘获截面与几何截面之比"
+  },
+  {
+    "concept": "neutron-capture",
+    "expr": "6.65*49.7/254",
+    "value": 1.3,
+    "tol": 0.01,
+    "note": "测验：纯 ¹⁵⁷Gd 的平均自由程"
+  },
+  {
+    "concept": "neutron-capture",
+    "expr": "6.65*0.1565",
+    "value": 1,
+    "tol": 0.05,
+    "note": "测验干扰项：误乘丰度"
+  },
+  {
+    "concept": "neutron-capture",
+    "expr": "6.65*254/49.7",
+    "value": 34,
+    "tol": 0.1,
+    "note": "测验干扰项：比例取反"
+  },
+  {
+    "concept": "neutron-capture",
+    "expr": "254000/3835",
+    "value": 66,
+    "tol": 1,
+    "note": "¹⁵⁷Gd 与 ¹⁰B 截面之比"
+  },
+  {
+    "concept": "lanthanide-enzymes",
+    "expr": "4.4*63.6/60",
+    "value": 4.7,
+    "tol": 0.05,
+    "note": "SolV 酶的 kcat，s⁻¹"
+  },
+  {
+    "concept": "lanthanide-enzymes",
+    "expr": "4.4*63.6/60/0.80e-6",
+    "value": 5800000,
+    "tol": 50000,
+    "note": "SolV 酶的催化效率"
+  },
+  {
+    "concept": "lanthanide-enzymes",
+    "expr": "0.189*63.6/60/3.62e-6",
+    "value": 55000,
+    "tol": 500,
+    "note": "Eu 型酶的催化效率"
+  },
+  {
+    "concept": "lanthanide-enzymes",
+    "expr": "(4.4/0.80)/(0.189/3.62)",
+    "value": 105,
+    "tol": 1,
+    "note": "两种酶的效率比，约 100 倍"
+  },
+  {
+    "concept": "lanmodulin",
+    "expr": "Math.pow(0.30/0.091,2)/(1+Math.pow(0.30/0.091,2))",
+    "value": 0.92,
+    "tol": 0.005,
+    "note": "Nd³⁺ 的折叠比例"
+  },
+  {
+    "concept": "lanmodulin",
+    "expr": "Math.pow(0.30/2.6,1.3)/(1+Math.pow(0.30/2.6,1.3))",
+    "value": 0.06,
+    "tol": 0.005,
+    "note": "Dy³⁺ 的折叠比例"
+  },
+  {
+    "concept": "lanmodulin",
+    "expr": "2600/91",
+    "value": 29,
+    "tol": 0.5,
+    "note": "Nd 与 Dy 表观解离常数之比"
+  },
+  {
+    "concept": "lanmodulin",
+    "expr": "8.314e-3*298.15*Math.log(2600/91)",
+    "value": 8.3,
+    "tol": 0.05,
+    "note": "对应的自由能差，kJ/mol"
+  },
+  {
+    "concept": "lanmodulin",
+    "expr": "8.314e-3*298.15*Math.log(1e8)",
+    "value": 45.7,
+    "tol": 0.1,
+    "note": "测验：10⁸ 倍选择性的自由能差"
+  },
+  {
+    "concept": "lanmodulin",
+    "expr": "8.314e-3*298.15*Math.log10(1e8)",
+    "value": 19.8,
+    "tol": 0.1,
+    "note": "测验干扰项：误用常用对数"
+  },
+  {
+    "concept": "lanmodulin",
+    "expr": "8.314e-3*298.15*Math.log(10)",
+    "value": 5.7,
+    "tol": 0.05,
+    "note": "测验干扰项：一个数量级"
+  },
+  {
+    "concept": "time-gated-assay",
+    "expr": "Math.exp(-400/700)*100",
+    "value": 56,
+    "tol": 0.5,
+    "note": "400 µs 后 Eu³⁺ 剩余强度，%"
+  },
+  {
+    "concept": "time-gated-assay",
+    "expr": "1e6*0.010/700",
+    "value": 14,
+    "tol": 0.5,
+    "note": "无延时的背景与信号光子数之比"
+  },
+  {
+    "concept": "time-gated-assay",
+    "expr": "Math.exp(-0.2/0.010)",
+    "value": 2e-9,
+    "tol": 1e-10,
+    "note": "0.2 µs 后背景剩余比例"
+  },
+  {
+    "concept": "time-gated-assay",
+    "expr": "1e6*0.010/700*Math.exp(-20)*1e8",
+    "value": 3,
+    "tol": 0.3,
+    "note": "0.2 µs 延时后的背景与信号之比，×10⁻⁸"
+  },
+  {
+    "concept": "time-gated-assay",
+    "expr": "(Math.exp(-400/700)-Math.exp(-800/700))*100",
+    "value": 25,
+    "tol": 0.5,
+    "note": "400/400 µs 窗口的收集比例，%"
+  },
+  {
+    "concept": "time-gated-assay",
+    "expr": "(Math.exp(-50/700)-Math.exp(-450/700))*100",
+    "value": 41,
+    "tol": 0.5,
+    "note": "50/400 µs 窗口的收集比例，%"
+  },
+  {
+    "concept": "time-gated-assay",
+    "expr": "Math.exp(-(1100-400)/700)*100",
+    "value": 37,
+    "tol": 0.5,
+    "note": "测验：延时加一个寿命后的信号，%"
+  },
+  {
+    "concept": "time-gated-assay",
+    "expr": "400/1100*100",
+    "value": 36,
+    "tol": 0.5,
+    "note": "测验干扰项：延时之比"
+  },
+  {
+    "concept": "toxicity",
+    "expr": "2*61.2",
+    "value": 122,
+    "tol": 0.5,
+    "note": "每日饮水摄入钆，ng"
+  },
+  {
+    "concept": "toxicity",
+    "expr": "0.1*70",
+    "value": 7,
+    "tol": 0.01,
+    "note": "一次注射的钆，mmol"
+  },
+  {
+    "concept": "toxicity",
+    "expr": "0.1*70*1e-3*157.25",
+    "value": 1.1,
+    "tol": 0.005,
+    "note": "一次注射的钆，g"
+  },
+  {
+    "concept": "toxicity",
+    "expr": "0.1*70*1e-3*157.25*1e9/(2*61.2)",
+    "value": 9000000,
+    "tol": 50000,
+    "note": "两者之比，天"
+  },
+  {
+    "concept": "toxicity",
+    "expr": "0.1*70*1e-3*157.25*1e9/(2*61.2)/365.25/1e4",
+    "value": 2.5,
+    "tol": 0.05,
+    "note": "折合万年"
+  },
+  {
+    "concept": "toxicity",
+    "expr": "0.86/1000*1e4",
+    "value": 8.6,
+    "tol": 0.01,
+    "note": "氧化铈 RfC，10⁻⁴ mg/m³"
+  },
+  {
+    "concept": "toxicity",
+    "expr": "(30.0-2.7)/30.0*100",
+    "value": 91,
+    "tol": 0.1,
+    "note": "测验：人为钆比例，%"
+  },
+  {
+    "concept": "toxicity",
+    "expr": "2.7/30.0*100",
+    "value": 9,
+    "tol": 0.1,
+    "note": "测验干扰项：天然比例，%"
+  },
+  {
+    "concept": "toxicity",
+    "expr": "6545/851",
+    "value": 7.7,
+    "tol": 0.05,
+    "note": "利根川 2020 与 1996 年钆异常之比"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ore-to-magnet",
+    "title": "从矿石到永磁体",
+    "goal": "读完能说清一块钕铁硼磁体的原料从哪里来，又为什么要加镝。",
+    "steps": ["abundance", "minerals", "leaching", "solvent-extraction", "separation-factor", "metallurgy", "anisotropy", "permanent-magnet", "recycling"]
+  },
+  {
+    "id": "beyond-three",
+    "title": "打破 +3 规则",
+    "goal": "读完能用热循环和电极电势判断某个镧系的 +2 或 +4 是否可及。",
+    "steps": ["born-haber", "ionization", "potentials", "divalent", "tetravalent", "nontraditional-divalent", "samarium-iodide", "xanes"]
+  },
+  {
+    "id": "bright-complex",
+    "title": "设计一个发光配合物",
+    "goal": "读完能估算量子产率被哪一步限制，并选出要测的寿命数据。",
+    "steps": ["selection-rules", "judd-ofelt", "antenna", "energy-gap", "oh-quenching", "time-resolved", "time-gated-assay", "cpl"]
+  },
+  {
+    "id": "upconverting-particle",
+    "title": "从能级图到上转换纳米晶",
+    "goal": "读完能解释 Yb–Er 体系的绿光从何而来，以及为什么要包一层惰性壳。",
+    "steps": ["dieke", "energy-gap", "energy-transfer", "concentration-quenching", "upconversion", "nanocrystals", "thermometry"]
+  },
+  {
+    "id": "molecular-magnet",
+    "title": "读懂一篇单分子磁体论文",
+    "goal": "读完能看懂论文里的 χT 曲线、磁滞回线和从头算能级表。",
+    "steps": ["terms", "spin-orbit", "crystal-field", "kramers", "effective-moment", "anisotropy", "single-molecule-magnet", "squid", "epr", "ab-initio-crystal-field"]
+  },
+  {
+    "id": "contrast-agent",
+    "title": "MRI 对比剂为什么选钆",
+    "goal": "读完能从磁矩、水交换和解离动力学三方面评价一个钆配合物。",
+    "steps": ["effective-moment", "hydration-number", "water-exchange", "stability", "macrocycle", "relaxivity", "contrast-safety"]
+  },
+  {
+    "id": "living-lanthanides",
+    "title": "生物怎样使用镧系",
+    "goal": "读完能说明细菌为什么偏爱轻镧系，以及这种偏好怎样变成分离技术。",
+    "steps": ["hard-acid", "hydrolysis", "stability", "lanthanide-enzymes", "solvent-extraction", "separation-factor", "lanmodulin", "toxicity"]
+  },
+  {
+    "id": "compute-4f",
+    "title": "把 4f 体系算对",
+    "goal": "读完能为自己的体系选方法，并列出必须检查的几项输出。",
+    "steps": ["configuration", "radial", "relativity", "self-interaction", "dft-u", "core-potential", "intermediate-coupling", "multireference", "solvation-dynamics", "machine-learning-potential"]
+  }
+]

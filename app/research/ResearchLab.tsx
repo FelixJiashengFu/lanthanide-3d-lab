@@ -9,6 +9,8 @@ import Magnetism from "./Magnetism";
 import Luminescence from "./Luminescence";
 import Equilibrium from "./Equilibrium";
 import { LocalProvider } from "./ai/Local";
+import { related } from "./knowledge/names";
+import { Related } from "./Related";
 import type { Pose } from "./ai/energy";
 
 // https://react.dev/reference/react/lazy — defer the energy weights, then keep inputs mounted.
@@ -38,6 +40,8 @@ export function Introduction({ model, onSelect }: Selection) {
           <a href="#lab">3D 实验</a>
           <a href="#ai">AI 引擎</a>
           <a href="#structure">研究方法</a>
+          <a href="#atlas">知识地图</a>
+          <a href="#elements">元素档案</a>
           <a href="#trend">镧系收缩</a>
           <a href="#spectra">光谱</a>
           <a href="#inorganic">无机化学</a>
@@ -64,12 +68,14 @@ export function Introduction({ model, onSelect }: Selection) {
           ))}
           <option value="blocks">元素分区</option>
           <option value="trend">镧系收缩</option>
+          <option value="elements">元素档案</option>
           <option value="compare">高配位</option>
           <option value="spectra">光谱指纹</option>
           <option value="applications">材料应用</option>
           <option value="deeper">能级层次</option>
           <option value="inorganic">无机化学</option>
           <option value="math">数学原理</option>
+          <option value="atlas">知识地图</option>
           <option value="quiz">随堂测验</option>
           <option value="sources">参考资料</option>
         </select>
@@ -222,16 +228,19 @@ export function ResearchLab({ model, onSelect, ion, selectIon, emitter, selectEm
           </div>
         </div>
       </LocalProvider>
+      <Related ids={related[active]} />
       <div className="jump-list">
         <span>继续探索</span>
         <a href="#blocks">元素分区</a>
         <a href="#trend">半径拟合</a>
+        <a href="#elements">元素档案</a>
         <a href="#compare">高配位</a>
         <a href="#spectra">光学指纹</a>
         <a href="#applications">材料应用</a>
         <a href="#deeper">能级层次</a>
         <a href="#inorganic">无机理论</a>
         <a href="#math">数学专题</a>
+        <a href="#atlas">知识地图</a>
         <a href="#sources">参考资料</a>
       </div>
     </section>
