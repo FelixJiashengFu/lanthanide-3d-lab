@@ -12,6 +12,7 @@ const bundled = await build({
       import "./app/override.css";
       import "./app/theory.css";
       import "./app/lab.css";
+      import "./app/engines.css";
       createRoot(document.getElementById("root")).render(<Home/>);
     `,
     loader: "tsx",
@@ -57,6 +58,7 @@ await writeFile(
   file,
   `<!doctype html><html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
 <title>ORBITAL｜镧系配位的物理与数学</title>
 <style>${styles}</style></head><body><div id="root"></div>
 <noscript>请在允许 JavaScript 的浏览器中打开此文件。</noscript>

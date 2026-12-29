@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useState } from "react";
+import { lazy, Suspense, useEffect, useState } from "react";
 import { type Geometry, coordinates, models, measure } from "./geometry";
 import { Molecule } from "./Molecule";
 import Coordinates from "./Coordinates";
@@ -8,6 +8,11 @@ import Structure from "./Structure";
 import Magnetism from "./Magnetism";
 import Luminescence from "./Luminescence";
 import Equilibrium from "./Equilibrium";
+import { LocalProvider } from "./ai/Local";
+import type { Pose } from "./ai/energy";
+
+// https://react.dev/reference/react/lazy — defer the energy weights, then keep inputs mounted.
+const EngineLab = lazy(() => import("./ai/EngineLab"));
 
 type Selection = { model: Geometry; onSelect: (value: Geometry) => void };
 const topics = [
@@ -16,6 +21,7 @@ const topics = [
   { id: "magnetism", title: "离子磁性", method: "能级 · SQUID · CASSCF" },
   { id: "lifetimes", title: "发光寿命", method: "TRPL · 寿命拟合" },
   { id: "equilibria", title: "溶液平衡", method: "滴定 · 物种分布" },
+  { id: "ai", title: "AI 引擎", method: "分子 · 晶体 · 能量" },
 ];
 
 export function Introduction({ model, onSelect }: Selection) {
@@ -30,6 +36,7 @@ export function Introduction({ model, onSelect }: Selection) {
         </a>
         <div className="navlinks">
           <a href="#lab">3D 实验</a>
+          <a href="#ai">AI 引擎</a>
           <a href="#structure">研究方法</a>
           <a href="#trend">镧系收缩</a>
           <a href="#spectra">光谱</a>
@@ -88,6 +95,9 @@ export function Introduction({ model, onSelect }: Selection) {
             <a href="#structure">
               模拟吸收谱 <span>↗</span>
             </a>
+            <a href="#ai" className="hero-ai">
+              AI 能量扫描 <span>↗</span>
+            </a>
           </div>
         </div>
         <div className="exhibit">
@@ -123,7 +133,11 @@ type WorkbenchProps = Selection & {
   selectEmitter: (i: number) => void;
 };
 export function ResearchLab({ model, onSelect, ion, selectIon, emitter, selectEmitter }: WorkbenchProps) {
-  const [active, setActive] = useState("lab");
+  const [{ active, aiVisited }, setTopic] = useState({ active: "lab", aiVisited: false });
+  function setActive(id: string) {
+    setTopic((old) => ({ active: id, aiVisited: old.aiVisited || id === "ai" }));
+  }
+  const [transfer, setTransfer] = useState<{ pose?: Pose; revision: number }>({ revision: 0 });
   useEffect(() => {
     const sync = () => {
       const hash = window.location.hash.slice(1);
@@ -152,39 +166,62 @@ export function ResearchLab({ model, onSelect, ion, selectIon, emitter, selectEm
         </div>
         <p>选择研究问题，调参数看结果，再展开推导和实验步骤。切换主题会保留输入，长公式可横向滑动。</p>
       </div>
-      <div className="research-deck">
-        <div className="topic-links" aria-label="选择实验">
-          {topics.map((t, i) => (
-            <a
-              id={t.id}
-              key={t.id}
-              href={"#" + t.id}
-              aria-current={t.id === active ? "location" : undefined}
-              onClick={() => setActive(t.id)}
-            >
-              <span>0{i + 1}</span>
-              <b>{t.title}</b>
-              <small>{t.method}</small>
-            </a>
-          ))}
+      <LocalProvider>
+        <div className="research-deck">
+          <div className="topic-links" aria-label="选择实验">
+            {topics.map((t, i) => (
+              <a
+                id={t.id}
+                key={t.id}
+                href={"#" + t.id}
+                aria-current={t.id === active ? "location" : undefined}
+                onClick={() => setActive(t.id)}
+              >
+                <span>0{i + 1}</span>
+                <b>{t.title}</b>
+                <small>{t.method}</small>
+              </a>
+            ))}
+          </div>
+          <div className="study geo" hidden={active !== "lab"}>
+            <GeometryLab
+              key={model}
+              model={model}
+              onSelect={onSelect}
+              onTransfer={(pose) => {
+                setTransfer((old) => ({ pose, revision: old.revision + 1 }));
+                setActive("ai");
+              }}
+            />
+            <Coordinates />
+          </div>
+          <div hidden={active !== "structure"}>
+            <Structure />
+          </div>
+          <div hidden={active !== "magnetism"}>
+            <Magnetism index={ion} onSelect={selectIon} />
+          </div>
+          <div hidden={active !== "lifetimes"}>
+            <Luminescence index={emitter} onSelect={selectEmitter} />
+          </div>
+          <div hidden={active !== "equilibria"}>
+            <Equilibrium />
+          </div>
+          <div hidden={active !== "ai"}>
+            {aiVisited && (
+              <Suspense
+                fallback={
+                  <div className="study" role="status">
+                    正在载入离线能量模型…
+                  </div>
+                }
+              >
+                <EngineLab key={transfer.revision} pose={transfer.pose} ion={ion} selectIon={selectIon} />
+              </Suspense>
+            )}
+          </div>
         </div>
-        <div className="study geo" hidden={active !== "lab"}>
-          <GeometryLab key={model} model={model} onSelect={onSelect} />
-          <Coordinates />
-        </div>
-        <div hidden={active !== "structure"}>
-          <Structure />
-        </div>
-        <div hidden={active !== "magnetism"}>
-          <Magnetism index={ion} onSelect={selectIon} />
-        </div>
-        <div hidden={active !== "lifetimes"}>
-          <Luminescence index={emitter} onSelect={selectEmitter} />
-        </div>
-        <div hidden={active !== "equilibria"}>
-          <Equilibrium />
-        </div>
-      </div>
+      </LocalProvider>
       <div className="jump-list">
         <span>继续探索</span>
         <a href="#blocks">元素分区</a>

@@ -2,6 +2,8 @@
 import { useState } from "react";
 import { Formula } from "./Formula";
 import { reference, spectrum } from "./scattering";
+import { SpectrumAI } from "./ai/SignalPanels";
+import { Tutor } from "./ai/Local";
 
 const parameters = [
   { key: "count", title: "平均配位数 N", min: 6, max: 10, step: 0.1, digits: 1 },
@@ -154,6 +156,24 @@ export default function Structure() {
         本图使用假设参数和相同散射原子。取散射振幅 f = 1 Å、平均自由程 Λ = 8 Å、相移 δ =
         0，突出各参数的作用。真实拟合需使用随 k 变化的散射路径、相移和振幅。
       </p>
+      <SpectrumAI shell={shell} points={points} />
+      <Tutor
+        lesson="结构测定"
+        prompt="为什么两条曲线重合也无法确定配位数？"
+        facts={
+          "单壳层 EXAFS 教学模拟。N=" +
+          shell.count +
+          "，S₀²=" +
+          shell.amplitude +
+          "，R=" +
+          shell.radius +
+          " Å，σ²=" +
+          shell.sigma2 +
+          " Å²。参考 N×S₀²=7.2，本次为 " +
+          (shell.count * shell.amplitude).toFixed(3) +
+          "。N 和 S₀² 只以乘积进入模型，点“让两条曲线重合”可检验。"
+        }
+      />
       <details open>
         <summary>从光电子干涉到 EXAFS 方程</summary>
         <p>

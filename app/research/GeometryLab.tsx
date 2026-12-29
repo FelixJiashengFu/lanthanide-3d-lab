@@ -11,8 +11,10 @@ import {
 } from "./geometry";
 import { Molecule } from "./Molecule";
 import { Formula } from "./Formula";
+import { Tutor } from "./ai/Local";
+import type { Pose } from "./ai/energy";
 
-type Props = { model: Geometry; onSelect: (key: Geometry) => void };
+type Props = { model: Geometry; onSelect: (key: Geometry) => void; onTransfer: (pose: Pose) => void };
 function Scan({ rows, h }: { rows: ReturnType<typeof heightScan>; h: number }) {
   const x = (height: number) => 65 + (height - 0.3) * 385;
   return (
@@ -69,7 +71,7 @@ function Scan({ rows, h }: { rows: ReturnType<typeof heightScan>; h: number }) {
   );
 }
 
-export default function GeometryLab({ model, onSelect }: Props) {
+export default function GeometryLab({ model, onSelect, onTransfer }: Props) {
   const [h, setH] = useState(referenceHeight(model));
   const [twist, setTwist] = useState(45);
   const [power, setPower] = useState(1);
@@ -187,6 +189,15 @@ export default function GeometryLab({ model, onSelect }: Props) {
           >
             导出坐标与全部点对 CSV
           </a>
+          {(model === "ln8" || model === "ln9") && (
+            <a
+              className="ai-transfer"
+              href="#ai"
+              onClick={() => onTransfer({ system: model === "ln8" ? "aqua8" : "aqua9", height: h, twist })}
+            >
+              用 OrbMol 分析水合层 ↗
+            </a>
+          )}
         </div>
         <figure>
           <div className="geo-label">
@@ -236,6 +247,26 @@ export default function GeometryLab({ model, onSelect }: Props) {
           </figure>
         </div>
       )}
+      <Tutor
+        lesson="配位几何"
+        prompt="如何检查排斥能最低和最小夹角最大是否对应同一构型？"
+        facts={
+          name +
+          "，CN " +
+          ps.length +
+          "。最小夹角 " +
+          closest.angle.toFixed(2) +
+          "°，指数 " +
+          power +
+          "，无量纲球面排斥能 " +
+          energy.toFixed(4) +
+          "。" +
+          (adjustable
+            ? "扫描路径上，最低能 h=" + minE.h + "，最大间隔 h=" + maxA.h + "。"
+            : "当前为固定参考构型。") +
+          "这是几何模型，不能据此比较不同配位数物种的稳定性。"
+        }
+      />
       <details open>
         <summary>由坐标算夹角、弦长与排斥能</summary>
         <p>

@@ -1,12 +1,17 @@
 "use client";
 
-import { useState } from "react";
+import { lazy, Suspense, useState } from "react";
 import { Molecule } from "./Molecule";
 import { Formula } from "./Formula";
 import { analyzeCoordinates, example, maxDonors } from "./coordinateAnalysis";
+import { useLocal } from "./ai/Local";
+import { ions } from "./spinModel";
+
+const WaterShell = lazy(() => import("./ai/WaterShell"));
 
 export default function Coordinates() {
   const [text, setText] = useState(example);
+  const { engines } = useLocal();
   const data = analyzeCoordinates(text);
   const pair = data.closest;
   return (
@@ -87,6 +92,24 @@ export default function Coordinates() {
           )}
         </figure>
       </div>
+      {pair &&
+        engines.includes("orbmol") &&
+        (ions.some((s) => s === data.center.symbol) &&
+        data.donors.length >= 6 &&
+        data.donors.length <= 10 &&
+        data.donors.every((d) => d.symbol === "O" && d.length >= 2.1 && d.length <= 2.9) ? (
+          <Suspense fallback={<p role="status">正在载入水合层工具…</p>}>
+            <WaterShell
+              key={text}
+              ion={data.center.symbol}
+              oxygen={data.donors.map((d) => [d.x, d.y, d.z])}
+            />
+          </Suspense>
+        ) : (
+          <p>
+            OrbMol 水合层计算只接受一个镧系中心与 6–10 个水氧，Ln–O 距离限 2.10–2.90 Å。几何核查不受此限制。
+          </p>
+        ))}
       <p>
         把中心平移到原点，向量长度给出键长。用叉积模与点积求角，遍历所有 i &lt; j 的供体对。这里对指定的全部 N
         根键计算总体标准差，它描述键长差异，不能代替晶体精修给出的测量不确定度。
@@ -98,8 +121,7 @@ export default function Coordinates() {
         tex={String.raw`\theta_{ij}=\operatorname{atan2}\big(\|\mathbf v_i\times\mathbf v_j\|,\,\mathbf v_i\cdot\mathbf v_j\big)`}
       />
       <p className="limit">
-        供体归属和中心元素由你指定。此处只核对几何量，无自动成键判断、晶胞扩展、XRD
-        精修或连续形状度量（CShM）拟合。
+        供体归属和中心元素由你指定。坐标核查不做自动成键判断、晶胞扩展、XRD 精修或连续形状度量（CShM）拟合。
       </p>
     </details>
   );

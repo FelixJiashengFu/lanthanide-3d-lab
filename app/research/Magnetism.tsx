@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { Tutor } from "./ai/Local";
 import { Formula } from "./Formula";
 import { axialField, groundTerm, ions, spinOrbit } from "./spinModel";
 
@@ -312,6 +313,29 @@ export default function Magnetism({ index, onSelect }: Props) {
               ? "此时忽略晶场和磁场，只计算同一 LS 项。高温下其他项也可能有贡献。"
               : "单 J 描述要求热能、晶场和 Zeeman 能量均远小于相邻 J 多重态间隔。"}
       </p>
+      <Tutor
+        lesson="离子磁性"
+        prompt="如何由当前排布求出自旋多重度？"
+        facts={
+          symbol +
+          "³⁺，4f 电子数 " +
+          index +
+          "。未成对电子数 " +
+          term.unpaired +
+          "，S=" +
+          S +
+          "，L=" +
+          L +
+          "，J=" +
+          J +
+          "。基态项内自旋多重度固定为 2S+1=" +
+          (2 * S + 1) +
+          "。调磁场或温度只改变能级分裂或布居，不能改变该项的多重度。当前 " +
+          temperature +
+          " K。" +
+          (soc ? "只演示自旋–轨道分裂。" : "当前磁场 " + field + " T。")
+        }
+      />
       <details open>
         <summary>从 4f 排布推出 {symbol}³⁺ 的基态项与磁矩</summary>
         <h4>1　按 Hund 规则寻找最大投影</h4>

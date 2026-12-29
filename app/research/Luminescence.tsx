@@ -1,6 +1,8 @@
 "use client";
 
 import { useState } from "react";
+import { DecayAI } from "./ai/SignalPanels";
+import { Tutor } from "./ai/Local";
 import { Formula } from "./Formula";
 import { channels, decayCSV, fitDecay, photon, syntheticDecay, type DecayFit } from "./decayModel";
 
@@ -329,6 +331,25 @@ function DecayWorkbench() {
           )}
         </figure>
       </div>
+      {"points" in fit && (
+        <>
+          <DecayAI fit={fit} />
+          <Tutor
+            lesson="发光寿命"
+            prompt="如何从残差判断单指数模型是否够用？"
+            facts={
+              (custom ? "手动数据，只提供拟合摘要。" : mixed ? "双组分模拟。" : "单组分模拟。") +
+              "点数 " +
+              fit.points.length +
+              "，单指数拟合寿命 " +
+              fmt(fit.tauMs, 4) +
+              " ms，对数域 R²=" +
+              fit.rSquared.toFixed(5) +
+              "。高 R² 不能排除系统偏差，需看残差有无连续同号或弧形，切换模拟示例可比较。"
+            }
+          />
+        </>
+      )}
     </>
   );
 }

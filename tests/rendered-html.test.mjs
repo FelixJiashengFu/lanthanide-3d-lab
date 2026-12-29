@@ -28,9 +28,12 @@ test("renders development preview metadata", async () => {
   assert.match(response.headers.get("content-type") ?? "", /^text\/html\b/i);
   const html = await response.text();
   assert.match(html, developmentPreviewMeta);
-  for (const id of ["lab", "structure", "magnetism", "lifetimes", "equilibria", "math", "quiz"]) {
+  for (const id of ["lab", "structure", "magnetism", "lifetimes", "equilibria", "ai", "math", "quiz"]) {
     assert.ok(html.includes('id="' + id + '"'), "Missing chapter " + id);
   }
   assert.match(html, /katex-mathml/);
+  assert.match(html, /AI 反推壳层参数/);
+  assert.match(html, /AI 检查衰减形状/);
+  assert.doesNotMatch(html, /name="orbital-local"/);
   assert.doesNotMatch(html, /katex-error/);
 });

@@ -246,7 +246,7 @@ h4 {
 }
 .topic-links {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   border-bottom: 1px solid #2a445d;
 }
 .topic-links a {

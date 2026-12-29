@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { Tutor } from "./ai/Local";
 import { Formula } from "./Formula";
 import {
   defaults,
@@ -235,6 +236,26 @@ export default function Equilibrium() {
         教学模拟 · 25 °C，pH 由外界固定。仅 pKₕ 引自零离子强度外推值，配体为假想的一元酸
         HL。未计入高阶水解、多核物种、沉淀及缓冲液配位。尤其在碱性区，真实溶液可能已浑浊，曲线不能用于选定制备条件。
       </p>
+      <Tutor
+        lesson="溶液平衡"
+        prompt="为什么提高 pH 不一定能提高络合比例？"
+        facts={
+          ion +
+          "³⁺，pH=" +
+          pH.toFixed(3) +
+          "，配体 pKₐ=" +
+          pKa +
+          "，pKₕ=" +
+          pKh +
+          "，log β=" +
+          logBeta +
+          "，配体与金属总量比 " +
+          ratio +
+          "，ML 占金属的 " +
+          ((current.complex / total) * 100).toFixed(2) +
+          "%。低 pH 有配体质子化，高 pH 有金属水解。改变 pH 对照物种分布。假想体系忽略沉淀。"
+        }
+      />
       <details open>
         <summary>从两个副反应推到络合峰位</summary>
         <p>

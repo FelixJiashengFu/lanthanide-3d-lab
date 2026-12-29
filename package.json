@@ -14,7 +14,9 @@
     "validate:artifact": "bash scripts/validate-artifact.sh",
     "lint": "bash scripts/sites-env.sh -- eslint . --ignore-pattern dist --ignore-pattern .next",
     "db:generate": "bash scripts/sites-env.sh -- drizzle-kit generate",
-    "test:models": "node --experimental-strip-types --test tests/contraction.test.mjs tests/coordinates.test.mjs tests/equilibrium.test.mjs tests/geometry.test.mjs tests/luminescence.test.mjs tests/magnetism.test.mjs",
+    "test:models": "node --experimental-strip-types --test tests/ai.test.mjs tests/contraction.test.mjs tests/coordinates.test.mjs tests/equilibrium.test.mjs tests/geometry.test.mjs tests/luminescence.test.mjs tests/magnetism.test.mjs",
+    "ai": "node scripts/ai.mjs",
+    "ai:setup": "node scripts/ai.mjs --setup",
     "typecheck": "tsc --noEmit --incremental false",
     "offline": "node scripts/offline.mjs"
   },

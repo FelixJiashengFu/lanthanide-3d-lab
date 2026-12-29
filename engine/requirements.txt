@@ -1,0 +1,8 @@
+# CPU tested on Python 3.12. Install the CPU torch wheel first (docs/engines.md).
+torch==2.8.0
+ase==3.30.0
+numpy==1.26.4
+chgnet==0.4.2
+mace-torch==0.3.17
+orb-models==0.5.5
+safetensors==0.8.0
