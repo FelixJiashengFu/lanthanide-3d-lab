@@ -28,7 +28,7 @@ test("renders development preview metadata", async () => {
   assert.match(response.headers.get("content-type") ?? "", /^text\/html\b/i);
   const html = await response.text();
   assert.match(html, developmentPreviewMeta);
-  for (const id of ["lab", "structure", "magnetism", "lifetimes", "equilibria", "ai", "math", "quiz"]) {
+  for (const id of ["lab", "structure", "magnetism", "lifetimes", "equilibria", "ai", "math", "elements", "atlas", "quiz"]) {
     assert.ok(html.includes('id="' + id + '"'), "Missing chapter " + id);
   }
   assert.match(html, /katex-mathml/);

@@ -1,0 +1,821 @@
+[
+  {
+    "concept": "hard-acid",
+    "expr": "3/1.032",
+    "value": 2.91,
+    "tol": 0.005,
+    "note": "La³⁺ 六配位离子势"
+  },
+  {
+    "concept": "hard-acid",
+    "expr": "3/0.861",
+    "value": 3.48,
+    "tol": 0.005,
+    "note": "Lu³⁺ 六配位离子势"
+  },
+  {
+    "concept": "hard-acid",
+    "expr": "(1.032/0.861-1)*100",
+    "value": 20,
+    "tol": 0.5,
+    "note": "离子势全系列增幅（%）"
+  },
+  {
+    "concept": "hard-acid",
+    "expr": "2/1.00",
+    "value": 2.0,
+    "tol": 0.005,
+    "note": "Ca²⁺ 离子势"
+  },
+  {
+    "concept": "hard-acid",
+    "expr": "3/0.535",
+    "value": 5.61,
+    "tol": 0.005,
+    "note": "Al³⁺ 离子势"
+  },
+  {
+    "concept": "hard-acid",
+    "expr": "(0.983/0.975-1)*100",
+    "value": 0.8,
+    "tol": 0.05,
+    "note": "Am³⁺ 与 Nd³⁺ 离子势之差（%）"
+  },
+  {
+    "concept": "hard-acid",
+    "expr": "8.314462618*298.15/1000",
+    "value": 2.479,
+    "tol": 0.0005,
+    "note": "298.15 K 的 RT（kJ/mol）"
+  },
+  {
+    "concept": "hard-acid",
+    "expr": "8.314462618*298.15*Math.LN10/1000",
+    "value": 5.708,
+    "tol": 0.0005,
+    "note": "每个 log 单位对应的能量（kJ/mol）"
+  },
+  {
+    "concept": "hard-acid",
+    "expr": "-8.314462618*298.15*Math.LN10*(3.8-1.1)/1000",
+    "value": -15.4,
+    "tol": 0.05,
+    "note": "F⁻ 对 Cl⁻ 的 ΔΔG°"
+  },
+  {
+    "concept": "hard-acid",
+    "expr": "-8.314462618*298.15*Math.log(5900)/1000",
+    "value": -21.5,
+    "tol": 0.05,
+    "note": "分离系数 5900 对应的 ΔΔG"
+  },
+  {
+    "concept": "hard-acid",
+    "expr": "8.314462618*298.15*Math.log(5900)/1000/6",
+    "value": 3.6,
+    "tol": 0.05,
+    "note": "平均到每根 M–S 键"
+  },
+  {
+    "concept": "hard-acid",
+    "expr": "8.314462618*298.15*Math.log(1000)/1000",
+    "value": 17,
+    "tol": 0.5,
+    "note": "测验：分离系数 1000 对应的能量"
+  },
+  {
+    "concept": "coordination-number",
+    "expr": "Math.acos(1/3)*180/Math.PI",
+    "value": 70.53,
+    "tol": 0.005,
+    "note": "三帽三棱柱最近供体张角（°）"
+  },
+  {
+    "concept": "coordination-number",
+    "expr": "1.40/Math.sin(Math.acos(1/3)/2)",
+    "value": 2.42,
+    "tol": 0.006,
+    "note": "九配位最短 Ln–O（Å）"
+  },
+  {
+    "concept": "coordination-number",
+    "expr": "1.40/Math.sin(74.86/2*Math.PI/180)",
+    "value": 2.3,
+    "tol": 0.005,
+    "note": "八配位最短 Ln–O（Å）"
+  },
+  {
+    "concept": "coordination-number",
+    "expr": "9*(1-Math.sqrt(1-(1.40/2.33)**2))/2",
+    "value": 0.9,
+    "tol": 0.005,
+    "note": "Lu³⁺ 硬放九个水时的 G"
+  },
+  {
+    "concept": "coordination-number",
+    "expr": "9*(1-Math.cos(Math.acos(1/3)/2))/2",
+    "value": 0.83,
+    "tol": 0.005,
+    "note": "九个等球互不重叠时的 G 上限"
+  },
+  {
+    "concept": "coordination-number",
+    "expr": "1.70/Math.sin(35.26*Math.PI/180)",
+    "value": 2.94,
+    "tol": 0.006,
+    "note": "测验：九配位所需距离（Å）"
+  },
+  {
+    "concept": "coordination-number",
+    "expr": "1.70/Math.sin(37.43*Math.PI/180)",
+    "value": 2.8,
+    "tol": 0.005,
+    "note": "测验：八配位所需距离（Å）"
+  },
+  {
+    "concept": "coordination-number",
+    "expr": "[8,9].filter(n=>2.85>=1.70/Math.sin((n===9?35.26:37.43)*Math.PI/180)).length+7",
+    "value": 8,
+    "tol": 0.1,
+    "note": "测验：能放下的最大供体数"
+  },
+  {
+    "concept": "polyhedra",
+    "expr": "1/3+2/3*Math.cos(5.5*Math.PI/180)",
+    "value": 0.9969,
+    "tol": 5e-05,
+    "note": "少转 11° 时的点积"
+  },
+  {
+    "concept": "polyhedra",
+    "expr": "100*(1-(1/3+2/3*Math.cos(5.5*Math.PI/180))**2)",
+    "value": 0.61,
+    "tol": 0.005,
+    "note": "少转 11° 的 S"
+  },
+  {
+    "concept": "polyhedra",
+    "expr": "1/3+2/3*Math.cos(22.5*Math.PI/180)",
+    "value": 0.949,
+    "tol": 0.0005,
+    "note": "立方体与 SAP 的点积"
+  },
+  {
+    "concept": "polyhedra",
+    "expr": "100*(1-(1/3+2/3*Math.cos(22.5*Math.PI/180))**2)",
+    "value": 9.9,
+    "tol": 0.05,
+    "note": "立方体对 SAP 的 S（θ = 54.74°）"
+  },
+  {
+    "concept": "polyhedra",
+    "expr": "Math.cos(54.74*Math.PI/180)**2",
+    "value": 0.3333,
+    "tol": 0.0002,
+    "note": "cos²θ = 1/3"
+  },
+  {
+    "concept": "polyhedra",
+    "expr": "45-34",
+    "value": 11,
+    "tol": 0.1,
+    "note": "少转的角度（°）"
+  },
+  {
+    "concept": "polyhedra",
+    "expr": "Math.atan(Math.sqrt(2*Math.SQRT2))*180/Math.PI",
+    "value": 59.26,
+    "tol": 0.005,
+    "note": "各棱等长的 SAP 的 θ（°）"
+  },
+  {
+    "concept": "polyhedra",
+    "expr": "2*Math.asin(Math.sin(Math.atan(Math.sqrt(2*Math.SQRT2)))*Math.SQRT2/2)*180/Math.PI",
+    "value": 74.86,
+    "tol": 0.005,
+    "note": "各棱等长的 SAP 相邻供体张角（°）"
+  },
+  {
+    "concept": "polyhedra",
+    "expr": "100*(1-(1/3+2/3*Math.cos(10*Math.PI/180))**2)",
+    "value": 2.0,
+    "tol": 0.05,
+    "note": "测验：少转 20° 的 S"
+  },
+  {
+    "concept": "polyhedra",
+    "expr": "100*(1-(1/3+2/3*Math.cos(20*Math.PI/180))**2)",
+    "value": 7.9,
+    "tol": 0.05,
+    "note": "测验干扰项：未平分扭转角"
+  },
+  {
+    "concept": "hydration-number",
+    "expr": "(8.5-8)/(9-8.5)",
+    "value": 1,
+    "tol": 0.01,
+    "note": "Sm³⁺ 九水与八水之比"
+  },
+  {
+    "concept": "hydration-number",
+    "expr": "3/97",
+    "value": 0.031,
+    "tol": 0.0005,
+    "note": "Lu³⁺ 九配位与八配位之比"
+  },
+  {
+    "concept": "hydration-number",
+    "expr": "8.314462618*298/1000",
+    "value": 2.48,
+    "tol": 0.005,
+    "note": "298 K 的 RT（kJ/mol）"
+  },
+  {
+    "concept": "hydration-number",
+    "expr": "-8.314462618*298/1000*Math.log(3/97)",
+    "value": 8.6,
+    "tol": 0.05,
+    "note": "Lu³⁺ 结合第九个水的 ΔG°"
+  },
+  {
+    "concept": "hydration-number",
+    "expr": "(8.3-8)/(9-8.3)",
+    "value": 0.43,
+    "tol": 0.005,
+    "note": "水合数 8.3 对应的 K"
+  },
+  {
+    "concept": "hydration-number",
+    "expr": "(8.7-8)/(9-8.7)",
+    "value": 2.3,
+    "tol": 0.05,
+    "note": "水合数 8.7 对应的 K"
+  },
+  {
+    "concept": "hydration-number",
+    "expr": "8.314462618*298/1000*Math.log((8.7-8)/(9-8.7))",
+    "value": 2.1,
+    "tol": 0.05,
+    "note": "±0.2 误差对应的 ΔG° 范围"
+  },
+  {
+    "concept": "hydration-number",
+    "expr": "(8.2-8)/(9-8.2)",
+    "value": 0.25,
+    "tol": 0.005,
+    "note": "测验：九水与八水之比"
+  },
+  {
+    "concept": "water-exchange",
+    "expr": "1.380649e-23*298.15/6.62607015e-34/1e12",
+    "value": 6.21,
+    "tol": 0.005,
+    "note": "298.15 K 的 kT/h（10¹² s⁻¹）"
+  },
+  {
+    "concept": "water-exchange",
+    "expr": "1e9/8.04e8",
+    "value": 1.2,
+    "tol": 0.05,
+    "note": "Gd³⁺ 水停留时间（ns）"
+  },
+  {
+    "concept": "water-exchange",
+    "expr": "1e9/(4.1e7*9/8)",
+    "value": 22,
+    "tol": 0.5,
+    "note": "Yb³⁺ 水停留时间（ns）"
+  },
+  {
+    "concept": "water-exchange",
+    "expr": "1e9/4.4e9",
+    "value": 0.2,
+    "tol": 0.05,
+    "note": "Eu²⁺ 水停留时间（ns）"
+  },
+  {
+    "concept": "water-exchange",
+    "expr": "8.314462618*298.15/1000*Math.log(1.380649e-23*298.15/6.62607015e-34/8.04e8)",
+    "value": 22.2,
+    "tol": 0.05,
+    "note": "Gd³⁺ 的 ΔG‡"
+  },
+  {
+    "concept": "water-exchange",
+    "expr": "8.314462618*298.15/1000*Math.log(1.380649e-23*298.15/6.62607015e-34/(4.1e7*9/8))",
+    "value": 29.3,
+    "tol": 0.05,
+    "note": "Yb³⁺ 的 ΔG‡"
+  },
+  {
+    "concept": "water-exchange",
+    "expr": "8.314462618*298.15/1000*Math.log(8.04e8/(4.1e7*9/8))",
+    "value": 7.1,
+    "tol": 0.05,
+    "note": "两者能垒之差"
+  },
+  {
+    "concept": "water-exchange",
+    "expr": "6e-6*1e8/(8.314462618*298.15)",
+    "value": 0.24,
+    "tol": 0.005,
+    "note": "加压 100 MPa 时 ln k 的增量"
+  },
+  {
+    "concept": "water-exchange",
+    "expr": "Math.exp(6e-6*1e8/(8.314462618*298.15))",
+    "value": 1.27,
+    "tol": 0.005,
+    "note": "ΔV‡ = −6 时的加速倍数"
+  },
+  {
+    "concept": "water-exchange",
+    "expr": "Math.exp(-10.5e-6*1e8/(8.314462618*298.15))",
+    "value": 0.65,
+    "tol": 0.006,
+    "note": "ΔV‡ = +10.5 时的减速倍数"
+  },
+  {
+    "concept": "water-exchange",
+    "expr": "8.314462618*298*Math.LN2/2e8*1e6",
+    "value": 8.6,
+    "tol": 0.05,
+    "note": "测验：活化体积（cm³/mol）"
+  },
+  {
+    "concept": "water-exchange",
+    "expr": "4.1*9/8",
+    "value": 4.6,
+    "tol": 0.05,
+    "note": "Yb³⁺ 速率常数由九水换算到八水（10⁷ s⁻¹）"
+  },
+  {
+    "concept": "hydrolysis",
+    "expr": "14.17+(-20.1-Math.log10(0.01))/3",
+    "value": 8.14,
+    "tol": 0.005,
+    "note": "0.01 M La³⁺ 起始沉淀 pH"
+  },
+  {
+    "concept": "hydrolysis",
+    "expr": "14.17+(-25.3-Math.log10(0.01))/3",
+    "value": 6.4,
+    "tol": 0.005,
+    "note": "0.01 M Lu³⁺ 起始沉淀 pH"
+  },
+  {
+    "concept": "hydrolysis",
+    "expr": "(-20.1+25.3)/3",
+    "value": 1.7,
+    "tol": 0.05,
+    "note": "两者之差"
+  },
+  {
+    "concept": "hydrolysis",
+    "expr": "(Math.log10(1e-2)-Math.log10(1e-5))/3",
+    "value": 1,
+    "tol": 0.01,
+    "note": "浓度降到 10⁻⁵ M 时的升高值"
+  },
+  {
+    "concept": "hydrolysis",
+    "expr": "14+(-22.2-Math.log10(0.01))/3",
+    "value": 7.27,
+    "tol": 0.005,
+    "note": "结晶 La(OH)₃ 的起点"
+  },
+  {
+    "concept": "hydrolysis",
+    "expr": "(14.17+(-20.1-Math.log10(0.01))/3)-(14+(-22.2-Math.log10(0.01))/3)",
+    "value": 0.9,
+    "tol": 0.05,
+    "note": "两种固体（含温度差别）的起点之差"
+  },
+  {
+    "concept": "hydrolysis",
+    "expr": "7.27-(14.17+(-25.3-Math.log10(0.01))/3)",
+    "value": 0.9,
+    "tol": 0.05,
+    "note": "沉淀起点比 pK 低多少"
+  },
+  {
+    "concept": "hydrolysis",
+    "expr": "14.17+(-24.2-Math.log10(1e-3))/3",
+    "value": 7.1,
+    "tol": 0.05,
+    "note": "测验：10⁻³ M Gd³⁺ 起始沉淀 pH"
+  },
+  {
+    "concept": "hydrolysis",
+    "expr": "14.17-24.2/3",
+    "value": 6.1,
+    "tol": 0.05,
+    "note": "测验干扰项：漏掉浓度"
+  },
+  {
+    "concept": "hydrolysis",
+    "expr": "14.17+(-24.2+Math.log10(1e-3))/3",
+    "value": 5.1,
+    "tol": 0.05,
+    "note": "测验干扰项：浓度符号弄反"
+  },
+  {
+    "concept": "hydrolysis",
+    "expr": "4*3-4",
+    "value": 8,
+    "tol": 0.1,
+    "note": "[Ln₄(OH)₄] 的电荷"
+  },
+  {
+    "concept": "hydrolysis",
+    "expr": "6*3-2-8",
+    "value": 8,
+    "tol": 0.1,
+    "note": "[Ln₆O(OH)₈] 的电荷"
+  },
+  {
+    "concept": "stability",
+    "expr": "-12.1-298.15*0.255",
+    "value": -88.1,
+    "tol": 0.05,
+    "note": "La-EDTA 的 ΔG°"
+  },
+  {
+    "concept": "stability",
+    "expr": "(12.1+298.15*0.255)/(8.314462618*298.15*Math.LN10/1000)",
+    "value": 15.4,
+    "tol": 0.05,
+    "note": "La-EDTA 的 log K"
+  },
+  {
+    "concept": "stability",
+    "expr": "-10.5-298.15*0.343",
+    "value": -112.8,
+    "tol": 0.05,
+    "note": "Lu-EDTA 的 ΔG°"
+  },
+  {
+    "concept": "stability",
+    "expr": "(10.5+298.15*0.343)/(8.314462618*298.15*Math.LN10/1000)",
+    "value": 19.8,
+    "tol": 0.05,
+    "note": "Lu-EDTA 的 log K"
+  },
+  {
+    "concept": "stability",
+    "expr": "298.15*0.255/(12.1+298.15*0.255)*100",
+    "value": 86,
+    "tol": 0.5,
+    "note": "La-EDTA 中 TΔS° 的份额（%）"
+  },
+  {
+    "concept": "stability",
+    "expr": "8.314462618*Math.log(55.5)",
+    "value": 33.4,
+    "tol": 0.05,
+    "note": "每个螯合环的熵（J/K/mol）"
+  },
+  {
+    "concept": "stability",
+    "expr": "8.314462618*298*Math.log(55.5)/1000",
+    "value": 10,
+    "tol": 0.2,
+    "note": "每个螯合环的自由能（kJ/mol）"
+  },
+  {
+    "concept": "stability",
+    "expr": "Math.log10(55.5)",
+    "value": 1.7,
+    "tol": 0.05,
+    "note": "每个螯合环的 log 单位"
+  },
+  {
+    "concept": "stability",
+    "expr": "5*8.314462618*Math.log(55.5)",
+    "value": 167,
+    "tol": 0.5,
+    "note": "五个环的熵"
+  },
+  {
+    "concept": "stability",
+    "expr": "10**(9.37-7.4)",
+    "value": 93,
+    "tol": 0.5,
+    "note": "α 的一级项"
+  },
+  {
+    "concept": "stability",
+    "expr": "10**(9.37+9.14-2*7.4)",
+    "value": 5129,
+    "tol": 1,
+    "note": "α 的二级项"
+  },
+  {
+    "concept": "stability",
+    "expr": "10**(9.37+9.14+4.63-3*7.4)",
+    "value": 9,
+    "tol": 0.5,
+    "note": "α 的三级项"
+  },
+  {
+    "concept": "stability",
+    "expr": "(1+10**(9.37-7.4)+10**(9.37+9.14-2*7.4)+10**(9.37+9.14+4.63-3*7.4)+10**(9.37+9.14+4.63+3.91-4*7.4))/1000",
+    "value": 5.2,
+    "tol": 0.05,
+    "note": "α 总值（10³）"
+  },
+  {
+    "concept": "stability",
+    "expr": "24.7-Math.log10(1+10**(9.37-7.4)+10**(9.37+9.14-2*7.4)+10**(9.37+9.14+4.63-3*7.4)+10**(9.37+9.14+4.63+3.91-4*7.4))",
+    "value": 21.0,
+    "tol": 0.05,
+    "note": "Gd-DOTA 在 pH 7.4 的 log K′"
+  },
+  {
+    "concept": "stability",
+    "expr": "-(8-298*0.220)/(8.314462618*298*Math.LN10/1000)",
+    "value": 10.1,
+    "tol": 0.05,
+    "note": "测验：log K"
+  },
+  {
+    "concept": "stability",
+    "expr": "8.314462618*298*Math.LN10/1000",
+    "value": 5.706,
+    "tol": 0.001,
+    "note": "298 K 每个 log 单位的能量"
+  },
+  {
+    "concept": "stability",
+    "expr": "(298*0.220)/(8.314462618*298*Math.LN10/1000)",
+    "value": 11.5,
+    "tol": 0.05,
+    "note": "测验干扰项：漏掉 ΔH°"
+  },
+  {
+    "concept": "stability",
+    "expr": "(8+298*0.220)/(8.314462618*298*Math.LN10/1000)",
+    "value": 12.9,
+    "tol": 0.05,
+    "note": "测验干扰项：ΔH° 符号弄反"
+  },
+  {
+    "concept": "macrocycle",
+    "expr": "0.58/1.8e-6/1e5",
+    "value": 3.2,
+    "tol": 0.05,
+    "note": "k₁ 之比（10⁵）"
+  },
+  {
+    "concept": "macrocycle",
+    "expr": "8.314462618*298.15/1000*Math.log(0.58/1.8e-6)",
+    "value": 31,
+    "tol": 0.5,
+    "note": "速率比对应的能垒差"
+  },
+  {
+    "concept": "macrocycle",
+    "expr": "24.7-22.46",
+    "value": 2.2,
+    "tol": 0.05,
+    "note": "log K 之差"
+  },
+  {
+    "concept": "macrocycle",
+    "expr": "8.314462618*298.15*Math.LN10/1000*(24.7-22.46)",
+    "value": 13,
+    "tol": 0.3,
+    "note": "log K 之差对应的能量"
+  },
+  {
+    "concept": "macrocycle",
+    "expr": "25.67-24.6",
+    "value": 1,
+    "tol": 0.1,
+    "note": "H₄pyta 与 DOTA 对 Ce³⁺ 的 log K 之差"
+  },
+  {
+    "concept": "macrocycle",
+    "expr": "Math.LN2/(2e-3*0.1)/60",
+    "value": 58,
+    "tol": 0.5,
+    "note": "测验：pH 1 的半衰期（分钟）"
+  },
+  {
+    "concept": "macrocycle",
+    "expr": "Math.LN2/(2e-3*1e-3)/3600",
+    "value": 96,
+    "tol": 0.5,
+    "note": "测验：pH 3 的半衰期（小时）"
+  },
+  {
+    "concept": "macrocycle",
+    "expr": "10**(-7.4)*1e8",
+    "value": 3.98,
+    "tol": 0.005,
+    "note": "pH 7.4 的 [H⁺]（10⁻⁸ M）"
+  },
+  {
+    "concept": "macrocycle",
+    "expr": "0.58*10**(-7.4)*1e8",
+    "value": 2.3,
+    "tol": 0.05,
+    "note": "Gd-DTPA 的质子项（10⁻⁸ s⁻¹）"
+  },
+  {
+    "concept": "macrocycle",
+    "expr": "(0.58*10**(-7.4)+0.93*1e-6)*1e7",
+    "value": 9.5,
+    "tol": 0.05,
+    "note": "Gd-DTPA 的 k_obs（10⁻⁷ s⁻¹）"
+  },
+  {
+    "concept": "macrocycle",
+    "expr": "Math.LN2/(0.58*10**(-7.4)+0.93*1e-6)/1e5",
+    "value": 7.3,
+    "tol": 0.05,
+    "note": "Gd-DTPA 半衰期（10⁵ s）"
+  },
+  {
+    "concept": "macrocycle",
+    "expr": "Math.LN2/(0.58*10**(-7.4)+0.93*1e-6)/86400",
+    "value": 8.4,
+    "tol": 0.05,
+    "note": "Gd-DTPA 半衰期（天）"
+  },
+  {
+    "concept": "macrocycle",
+    "expr": "1.8e-6*10**(-7.4)*1e14",
+    "value": 7.2,
+    "tol": 0.05,
+    "note": "Gd-DOTA 的 k_obs（10⁻¹⁴ s⁻¹）"
+  },
+  {
+    "concept": "macrocycle",
+    "expr": "Math.LN2/(1.8e-6*10**(-7.4))/(86400*365.25)/1e5",
+    "value": 3,
+    "tol": 0.1,
+    "note": "Gd-DOTA 只计质子项的半衰期（10⁵ 年）"
+  },
+  {
+    "concept": "macrocycle",
+    "expr": "Math.LN2/(5e-10+2.0e-5*10**(-7.4))/(86400*365.25)",
+    "value": 44,
+    "tol": 0.5,
+    "note": "Gd-DOTA 含自发项的半衰期（年）"
+  },
+  {
+    "concept": "macrocycle",
+    "expr": "Math.floor(Math.log10((0.58*10**(-7.4)+0.93*1e-6)/(5e-10+2.0e-5*10**(-7.4))))",
+    "value": 3,
+    "tol": 0.1,
+    "note": "仍长多少个数量级（取整）"
+  },
+  {
+    "concept": "macrocycle",
+    "expr": "Math.LN2/((0.58*0.1+9.7e4*0.1**2)/(1+100*0.1))*1000",
+    "value": 8,
+    "tol": 0.2,
+    "note": "0.1 M 酸中 Gd-DTPA 半衰期（毫秒），质子化常数 100 M⁻¹"
+  },
+  {
+    "concept": "macrocycle",
+    "expr": "1.1e7*10**(5-14)",
+    "value": 0.011,
+    "tol": 0.0005,
+    "note": "pH 5 时 Eu³⁺ 与 DOTA 的生成速率常数（s⁻¹）"
+  },
+  {
+    "concept": "macrocycle",
+    "expr": "Math.LN2/(1.1e7*10**(5-14))/60",
+    "value": 1,
+    "tol": 0.1,
+    "note": "对应的半程时间（分钟）"
+  },
+  {
+    "concept": "mof",
+    "expr": "(40.048e-8)**3*1e20",
+    "value": 6.423,
+    "tol": 0.001,
+    "note": "晶胞体积（10⁻²⁰ cm³）"
+  },
+  {
+    "concept": "mof",
+    "expr": "8*2829.5/(6.02214076e23*(40.048e-8)**3)",
+    "value": 0.585,
+    "tol": 0.0005,
+    "note": "晶体密度（g/cm³）"
+  },
+  {
+    "concept": "mof",
+    "expr": "(1-8*2829.5/(6.02214076e23*(40.048e-8)**3))*10",
+    "value": 4,
+    "tol": 0.2,
+    "note": "比水轻几成"
+  },
+  {
+    "concept": "mof",
+    "expr": "8*2829.5/(6.02214076e23*(40.048e-8)**3)*1.26",
+    "value": 0.74,
+    "tol": 0.005,
+    "note": "孔隙率"
+  },
+  {
+    "concept": "mof",
+    "expr": "3690*8*2829.5/(6.02214076e23*(40.048e-8)**3)/1000",
+    "value": 2.16,
+    "tol": 0.005,
+    "note": "体积 BET 面积（10³ m²/cm³）"
+  },
+  {
+    "concept": "mof",
+    "expr": "5.6+2.4",
+    "value": 8,
+    "tol": 0.01,
+    "note": "每个簇的面桥总数"
+  },
+  {
+    "concept": "mof",
+    "expr": "4+4+1",
+    "value": 9,
+    "tol": 0.1,
+    "note": "簇中 RE³⁺ 的配位数"
+  },
+  {
+    "concept": "mof",
+    "expr": "0.80*0.50",
+    "value": 0.4,
+    "tol": 0.005,
+    "note": "测验：孔隙率"
+  },
+  {
+    "concept": "mof",
+    "expr": "0.50/0.80*100",
+    "value": 63,
+    "tol": 0.6,
+    "note": "测验干扰项：错用除法（%）"
+  },
+  {
+    "concept": "chirality",
+    "expr": "4.5/5.5",
+    "value": 0.82,
+    "tol": 0.005,
+    "note": "SAP 的摩尔分数"
+  },
+  {
+    "concept": "chirality",
+    "expr": "1/5.5",
+    "value": 0.18,
+    "tol": 0.005,
+    "note": "TSAP 的摩尔分数"
+  },
+  {
+    "concept": "chirality",
+    "expr": "(4.5*8.3+327)/5.5/10",
+    "value": 6.6,
+    "tol": 0.05,
+    "note": "平均交换速率（10⁴ s⁻¹）"
+  },
+  {
+    "concept": "chirality",
+    "expr": "327/(4.5*8.3+327)*100",
+    "value": 90,
+    "tol": 0.5,
+    "note": "TSAP 对交换的贡献（%）"
+  },
+  {
+    "concept": "chirality",
+    "expr": "(0.5*8.3+0.5*327)/100",
+    "value": 1.7,
+    "tol": 0.05,
+    "note": "TSAP 占 50% 时的平均速率（10⁵ s⁻¹）"
+  },
+  {
+    "concept": "chirality",
+    "expr": "(0.5*8.3+0.5*327)/((4.5*8.3+327)/5.5)",
+    "value": 2.5,
+    "tol": 0.05,
+    "note": "速率提高倍数"
+  },
+  {
+    "concept": "chirality",
+    "expr": "2*2",
+    "value": 4,
+    "tol": 0.1,
+    "note": "环与臂两种方向组合出的异构体数"
+  },
+  {
+    "concept": "chirality",
+    "expr": "1000/(1.380649e-23*298.15/6.62607015e-34*Math.exp(-59000/(8.314462618*298.15)))",
+    "value": 3.5,
+    "tol": 0.1,
+    "note": "ΔG‡ = 59 kJ/mol 对应的互变时间（ms）"
+  },
+  {
+    "concept": "chirality",
+    "expr": "1000/(1.380649e-23*298.15/6.62607015e-34*Math.exp(-66000/(8.314462618*298.15)))",
+    "value": 59,
+    "tol": 1,
+    "note": "ΔG‡ = 66 kJ/mol 对应的互变时间（ms）"
+  }
+]

@@ -1,0 +1,842 @@
+[
+  {
+    "concept": "configuration",
+    "expr": "10947.210/8065.54",
+    "value": 1.357,
+    "tol": 0.001,
+    "note": "Gd 4f⁸6s² 激发能换算为 eV"
+  },
+  {
+    "concept": "configuration",
+    "expr": "285.5/8065.54",
+    "value": 0.0354,
+    "tol": 0.0001,
+    "note": "Tb 4f⁸5d¹6s² 激发能换算为 eV"
+  },
+  {
+    "concept": "configuration",
+    "expr": "15196.83/8065.54",
+    "value": 1.88,
+    "tol": 0.01,
+    "note": "La 4f¹6s² 激发能换算为 eV"
+  },
+  {
+    "concept": "configuration",
+    "expr": "1.380649e-23*298.15/(6.62607015e-34*2.99792458e10)",
+    "value": 207.2,
+    "tol": 0.1,
+    "note": "298 K 的热能，cm⁻¹"
+  },
+  {
+    "concept": "configuration",
+    "expr": "Math.exp(-285.5/207.2)",
+    "value": 0.25,
+    "tol": 0.005,
+    "note": "Tb 的 Boltzmann 因子"
+  },
+  {
+    "concept": "configuration",
+    "expr": "Math.log10(Math.exp(-10947.21/207.2))",
+    "value": -23,
+    "tol": 0.5,
+    "note": "Gd 的 Boltzmann 因子数量级"
+  },
+  {
+    "concept": "configuration",
+    "expr": "59-57",
+    "value": 2,
+    "tol": 0.01,
+    "note": "Pr³⁺ 的 4f 电子数"
+  },
+  {
+    "concept": "radial",
+    "expr": "(2*3.7+1)/(2*(63-(46+5*0.35))/3.7)",
+    "value": 1.02,
+    "tol": 0.005,
+    "note": "Slater 4f 平均半径，a₀"
+  },
+  {
+    "concept": "radial",
+    "expr": "(2*4+1)/(2*(63-(28+24*0.85+7*0.35))/4)",
+    "value": 1.48,
+    "tol": 0.005,
+    "note": "Slater 5p 平均半径，a₀"
+  },
+  {
+    "concept": "radial",
+    "expr": "0.806439*0.529177",
+    "value": 0.43,
+    "tol": 0.005,
+    "note": "4f 平均半径换算为 Å"
+  },
+  {
+    "concept": "radial",
+    "expr": "1.606753*0.529177",
+    "value": 0.85,
+    "tol": 0.005,
+    "note": "5p 平均半径换算为 Å"
+  },
+  {
+    "concept": "radial",
+    "expr": "0.806439/1.606753",
+    "value": 0.5,
+    "tol": 0.01,
+    "note": "4f 与 5p 平均半径之比"
+  },
+  {
+    "concept": "radial",
+    "expr": "100*((2*3.7+1)/(2*(63-47.75)/3.7)/0.806439-1)",
+    "value": 26,
+    "tol": 0.5,
+    "note": "Slater 对 4f 的高估百分比"
+  },
+  {
+    "concept": "radial",
+    "expr": "100*(1-(9/(2*12.15/4))/1.606753)",
+    "value": 8,
+    "tol": 0.3,
+    "note": "Slater 对 5p 的低估百分比"
+  },
+  {
+    "concept": "radial",
+    "expr": "100*(9/(2*12.15/4)-8.4/(2*15.25/3.7))/(1.606753-0.806439)",
+    "value": 58,
+    "tol": 0.6,
+    "note": "两层间隔与 Hartree–Fock 之比"
+  },
+  {
+    "concept": "radial",
+    "expr": "1-0.35",
+    "value": 0.65,
+    "tol": 0.001,
+    "note": "每步 4f 有效核电荷净增量"
+  },
+  {
+    "concept": "radial",
+    "expr": "100*(21389.81-20927)/21389.81",
+    "value": 2.2,
+    "tol": 0.05,
+    "note": "³P₀ 相对移动百分比"
+  },
+  {
+    "concept": "radial",
+    "expr": "21389.81-20927",
+    "value": 463,
+    "tol": 1,
+    "note": "³P₀ 移动量，cm⁻¹"
+  },
+  {
+    "concept": "radial",
+    "expr": "64-(46+6*0.35)",
+    "value": 15.9,
+    "tol": 0.001,
+    "note": "Gd³⁺ 4f 有效核电荷"
+  },
+  {
+    "concept": "radial",
+    "expr": "64-(46+7*0.35)",
+    "value": 15.55,
+    "tol": 0.001,
+    "note": "干扰项：把电子自己计入"
+  },
+  {
+    "concept": "contraction",
+    "expr": "(1/1.032+1/0.861)/2",
+    "value": 1.0652,
+    "tol": 0.0001,
+    "note": "x = 7 处的 1/r"
+  },
+  {
+    "concept": "contraction",
+    "expr": "2/(1/1.032+1/0.861)",
+    "value": 0.939,
+    "tol": 0.0005,
+    "note": "1/r 模型给出的 Gd³⁺ 半径"
+  },
+  {
+    "concept": "contraction",
+    "expr": "1/1.032",
+    "value": 0.969,
+    "tol": 0.0001,
+    "note": "La³⁺ 的 1/r"
+  },
+  {
+    "concept": "contraction",
+    "expr": "1/0.861",
+    "value": 1.1614,
+    "tol": 0.0001,
+    "note": "Lu³⁺ 的 1/r"
+  },
+  {
+    "concept": "contraction",
+    "expr": "(1/0.861-1/1.032)/14",
+    "value": 0.01375,
+    "tol": 1e-05,
+    "note": "每步 b"
+  },
+  {
+    "concept": "contraction",
+    "expr": "(1.032+0.861)/2",
+    "value": 0.9465,
+    "tol": 0.0001,
+    "note": "线性模型的中点"
+  },
+  {
+    "concept": "contraction",
+    "expr": "100*((1.032+0.861)/2-0.938)",
+    "value": 0.85,
+    "tol": 0.005,
+    "note": "线性模型在 Gd³⁺ 的偏差，pm"
+  },
+  {
+    "concept": "contraction",
+    "expr": "100*(1/0.861-1/1.032)/14*1.032**2",
+    "value": 1.46,
+    "tol": 0.005,
+    "note": "La³⁺ 处每步降幅，pm"
+  },
+  {
+    "concept": "contraction",
+    "expr": "100*(1/0.861-1/1.032)/14*0.861**2",
+    "value": 1.02,
+    "tol": 0.005,
+    "note": "Lu³⁺ 处每步降幅，pm"
+  },
+  {
+    "concept": "contraction",
+    "expr": "1.032-0.861",
+    "value": 0.17,
+    "tol": 0.002,
+    "note": "累计收缩，Å"
+  },
+  {
+    "concept": "contraction",
+    "expr": "1-0.85",
+    "value": 0.15,
+    "tol": 0.001,
+    "note": "5s5p 每步净增有效核电荷"
+  },
+  {
+    "concept": "contraction",
+    "expr": "1/(1/1.032+9*(1/0.861-1/1.032)/14)",
+    "value": 0.915,
+    "tol": 0.0005,
+    "note": "测验：Dy³⁺ 半径"
+  },
+  {
+    "concept": "contraction",
+    "expr": "1.032-9*(1.032-0.861)/14",
+    "value": 0.922,
+    "tol": 0.0005,
+    "note": "干扰项：两端直线"
+  },
+  {
+    "concept": "contraction",
+    "expr": "1.032-9*(1/0.861-1/1.032)/14*1.032**2",
+    "value": 0.9,
+    "tol": 0.0005,
+    "note": "干扰项：初始斜率外推"
+  },
+  {
+    "concept": "contraction",
+    "expr": "1/(1/1.032+6*(1/0.861-1/1.032)/14)",
+    "value": 0.951,
+    "tol": 0.0005,
+    "note": "干扰项：x 取 6"
+  },
+  {
+    "concept": "relativity",
+    "expr": "100*(4.6934-4.0684)/4.6934",
+    "value": 13.3,
+    "tol": 0.05,
+    "note": "4f 壳层使 Hf 6s 缩短的百分比"
+  },
+  {
+    "concept": "relativity",
+    "expr": "100*(4.0684-3.6939)/4.0684",
+    "value": 9.2,
+    "tol": 0.05,
+    "note": "相对论使 Hf 6s 缩短的百分比"
+  },
+  {
+    "concept": "relativity",
+    "expr": "4.6934-3.6939",
+    "value": 1.0,
+    "tol": 0.005,
+    "note": "两步合计缩短，a₀"
+  },
+  {
+    "concept": "relativity",
+    "expr": "100*(4.0684-3.6939)/(4.6934-3.6939)",
+    "value": 37,
+    "tol": 0.6,
+    "note": "相对论在 6s 总缩短中的占比"
+  },
+  {
+    "concept": "relativity",
+    "expr": "71/137",
+    "value": 0.52,
+    "tol": 0.005,
+    "note": "Lu 1s 的 v/c"
+  },
+  {
+    "concept": "relativity",
+    "expr": "100*(1/Math.sqrt(1-(71/137)**2)-1)",
+    "value": 17,
+    "tol": 0.3,
+    "note": "Lu 1s 的质量增加百分比"
+  },
+  {
+    "concept": "relativity",
+    "expr": "100*(1-Math.sqrt(1-(71/137)**2))",
+    "value": 14,
+    "tol": 0.6,
+    "note": "Lu 1s 半径缩短百分比"
+  },
+  {
+    "concept": "relativity",
+    "expr": "27.2114*(0.175779-0.155112)",
+    "value": 0.56,
+    "tol": 0.005,
+    "note": "Lu 6s 能级下降，eV"
+  },
+  {
+    "concept": "relativity",
+    "expr": "27.2114*(0.103686-0.071136)",
+    "value": 0.89,
+    "tol": 0.005,
+    "note": "Lu 5d 能级上升，eV"
+  },
+  {
+    "concept": "relativity",
+    "expr": "27.2114*(0.568096-0.366994)",
+    "value": 5.47,
+    "tol": 0.005,
+    "note": "Lu 4f 能级上升，eV"
+  },
+  {
+    "concept": "relativity",
+    "expr": "27.2114*(0.397273-0.341167)",
+    "value": 1.53,
+    "tol": 0.005,
+    "note": "Lu 4f 自旋–轨道分裂，eV"
+  },
+  {
+    "concept": "relativity",
+    "expr": "27.2114*(0.078660-0.066682)",
+    "value": 0.33,
+    "tol": 0.005,
+    "note": "Lu 5d 自旋–轨道分裂，eV"
+  },
+  {
+    "concept": "relativity",
+    "expr": "64/137",
+    "value": 0.467,
+    "tol": 0.0005,
+    "note": "测验：Gd 1s 的 v/c"
+  },
+  {
+    "concept": "relativity",
+    "expr": "Math.sqrt(1-(64/137)**2)",
+    "value": 0.884,
+    "tol": 0.0005,
+    "note": "测验：1/γ"
+  },
+  {
+    "concept": "relativity",
+    "expr": "100*(1-Math.sqrt(1-(64/137)**2))",
+    "value": 12,
+    "tol": 0.5,
+    "note": "测验：缩短百分比"
+  },
+  {
+    "concept": "terms",
+    "expr": "(()=>{let w=1;for(let i=0;i<2;i++)w=w*(14-i)/(i+1);return w})()",
+    "value": 91,
+    "tol": 0.01,
+    "note": "4f² 微观态数"
+  },
+  {
+    "concept": "terms",
+    "expr": "(()=>{let w=1;for(let i=0;i<3;i++)w=w*(14-i)/(i+1);return w})()",
+    "value": 364,
+    "tol": 0.01,
+    "note": "4f³ 微观态数"
+  },
+  {
+    "concept": "terms",
+    "expr": "(()=>{let w=1;for(let i=0;i<6;i++)w=w*(14-i)/(i+1);return w})()",
+    "value": 3003,
+    "tol": 0.01,
+    "note": "4f⁶ 微观态数"
+  },
+  {
+    "concept": "terms",
+    "expr": "(()=>{let w=1;for(let i=0;i<7;i++)w=w*(14-i)/(i+1);return w})()",
+    "value": 3432,
+    "tol": 0.01,
+    "note": "4f⁷ 微观态数"
+  },
+  {
+    "concept": "terms",
+    "expr": "3*(3+7+11)+(1+5+9+13)",
+    "value": 91,
+    "tol": 0.01,
+    "note": "4f² 各谱项简并度之和"
+  },
+  {
+    "concept": "terms",
+    "expr": "3+3+3+4",
+    "value": 13,
+    "tol": 0.01,
+    "note": "4f² 的 J 能级数"
+  },
+  {
+    "concept": "terms",
+    "expr": "(2*4+1)+(2*5+1)+(2*6+1)",
+    "value": 33,
+    "tol": 0.01,
+    "note": "³H 各 J 能级简并度之和"
+  },
+  {
+    "concept": "terms",
+    "expr": "2*(14-12)+3*3",
+    "value": 13,
+    "tol": 0.01,
+    "note": "测验：4f¹² 按两个空穴计，4 个单重态与 3 × 3 个三重态能级"
+  },
+  {
+    "concept": "spin-orbit",
+    "expr": "2253/3.5",
+    "value": 644,
+    "tol": 0.5,
+    "note": "Ce³⁺ 的 ζ"
+  },
+  {
+    "concept": "spin-orbit",
+    "expr": "10214/3.5",
+    "value": 2918,
+    "tol": 0.5,
+    "note": "Yb³⁺ 的 ζ"
+  },
+  {
+    "concept": "spin-orbit",
+    "expr": "(8/6)*Math.exp(-2253/207.2)*1e5",
+    "value": 2.5,
+    "tol": 0.05,
+    "note": "Ce³⁺ ²F₇/₂ 相对布居，×10⁻⁵"
+  },
+  {
+    "concept": "spin-orbit",
+    "expr": "2928/647.3",
+    "value": 4.5,
+    "tol": 0.05,
+    "note": "ζ 从 Ce³⁺ 到 Yb³⁺ 的倍数"
+  },
+  {
+    "concept": "spin-orbit",
+    "expr": "Math.pow(70/58,4)",
+    "value": 2.1,
+    "tol": 0.05,
+    "note": "只按 Z⁴ 的倍数"
+  },
+  {
+    "concept": "spin-orbit",
+    "expr": "2152.09/5",
+    "value": 430,
+    "tol": 0.6,
+    "note": "³H₅–³H₄ 给出的 λ"
+  },
+  {
+    "concept": "spin-orbit",
+    "expr": "(4389.09-2152.09)/6",
+    "value": 373,
+    "tol": 0.5,
+    "note": "³H₆–³H₅ 给出的 λ"
+  },
+  {
+    "concept": "spin-orbit",
+    "expr": "100*(1-((4389.09-2152.09)/6)/(2152.09/5))",
+    "value": 13,
+    "tol": 0.5,
+    "note": "两个 λ 的相对差"
+  },
+  {
+    "concept": "spin-orbit",
+    "expr": "1338/6",
+    "value": 223,
+    "tol": 0.01,
+    "note": "Eu³⁺ 的 λ"
+  },
+  {
+    "concept": "spin-orbit",
+    "expr": "1e7/10214",
+    "value": 980,
+    "tol": 2,
+    "note": "Yb³⁺ 吸收波长，nm"
+  },
+  {
+    "concept": "spin-orbit",
+    "expr": "885/3*5.5",
+    "value": 1620,
+    "tol": 5,
+    "note": "测验：Nd³⁺ 间隔"
+  },
+  {
+    "concept": "spin-orbit",
+    "expr": "885*5.5",
+    "value": 4870,
+    "tol": 5,
+    "note": "干扰项：ζ 当 λ"
+  },
+  {
+    "concept": "spin-orbit",
+    "expr": "885/3*4.5",
+    "value": 1330,
+    "tol": 5,
+    "note": "干扰项：较小的 J"
+  },
+  {
+    "concept": "spin-orbit",
+    "expr": "885/2*5.5",
+    "value": 2430,
+    "tol": 5,
+    "note": "干扰项：2S 取 2"
+  },
+  {
+    "concept": "spin-orbit",
+    "expr": "1338/370",
+    "value": 3.6,
+    "tol": 0.05,
+    "note": "误把 ζ 当间隔时与 NIST 推算值之比"
+  },
+  {
+    "concept": "intermediate-coupling",
+    "expr": "((-2/15)*68878+(97/1089)*50347+(50/4719)*32901+20*16.23-566.6*7/6+1371*1.4)-((-2/45)*68878+(-1/33)*50347+(-50/1287)*32901+12*16.23-566.6/2+1371+1.5*751.7)",
+    "value": 688,
+    "tol": 1,
+    "note": "未混合 ¹G₄ 与 ³F₄ 的间距，cm⁻¹"
+  },
+  {
+    "concept": "intermediate-coupling",
+    "expr": "Math.sqrt(11/3)*751.7",
+    "value": 1439,
+    "tol": 1,
+    "note": "矩阵元 V，cm⁻¹"
+  },
+  {
+    "concept": "intermediate-coupling",
+    "expr": "(1+688/Math.sqrt(688**2+4*1439**2))/2",
+    "value": 0.616,
+    "tol": 0.0005,
+    "note": "两能级模型的 ³F 权重"
+  },
+  {
+    "concept": "intermediate-coupling",
+    "expr": "Math.sqrt(688**2+4*1439**2)",
+    "value": 2960,
+    "tol": 2,
+    "note": "混合后的间隔，cm⁻¹"
+  },
+  {
+    "concept": "intermediate-coupling",
+    "expr": "9921.24-6854.75",
+    "value": 3066,
+    "tol": 1,
+    "note": "气相实测间隔，cm⁻¹"
+  },
+  {
+    "concept": "intermediate-coupling",
+    "expr": "(()=>{const F=((-2/45)*68878+(-1/33)*50347+(-50/1287)*32901+12*16.23-566.6/2+1371+1.5*751.7),G=((-2/15)*68878+(97/1089)*50347+(50/4719)*32901+20*16.23-566.6*7/6+1371*1.4),H=((-1/9)*68878+(-51/1089)*50347+(-25/14157)*32901+30*16.23-566.6+1371-3*751.7),a=Math.sqrt(11/3)*751.7,b=Math.sqrt(10/3)*751.7;const f=(e)=>(F-e)*(G-e)*(H-e)-a*a*(H-e)-b*b*(F-e);const root=(x,y)=>{for(let i=0;i<200;i++){const m=(x+y)/2;f(x)*f(m)<=0?y=m:x=m}return (x+y)/2};const e=root(-9000,-3500);const g=1,u=a/(e-F),h=b/(e-H),s=g+u*u+h*h;return 100*u*u/s})()",
+    "value": 65,
+    "tol": 0.6,
+    "note": "3 × 3 对角化：较低能级的 ³F 成分"
+  },
+  {
+    "concept": "intermediate-coupling",
+    "expr": "(()=>{const F=((-2/45)*68878+(-1/33)*50347+(-50/1287)*32901+12*16.23-566.6/2+1371+1.5*751.7),G=((-2/15)*68878+(97/1089)*50347+(50/4719)*32901+20*16.23-566.6*7/6+1371*1.4),H=((-1/9)*68878+(-51/1089)*50347+(-25/14157)*32901+30*16.23-566.6+1371-3*751.7),a=Math.sqrt(11/3)*751.7,b=Math.sqrt(10/3)*751.7;const f=(e)=>(F-e)*(G-e)*(H-e)-a*a*(H-e)-b*b*(F-e);const root=(x,y)=>{for(let i=0;i<200;i++){const m=(x+y)/2;f(x)*f(m)<=0?y=m:x=m}return (x+y)/2};const e=root(-9000,-3500);const g=1,u=a/(e-F),h=b/(e-H),s=g+u*u+h*h;return 100*g/s})()",
+    "value": 33,
+    "tol": 0.6,
+    "note": "3 × 3 对角化：较低能级的 ¹G 成分"
+  },
+  {
+    "concept": "intermediate-coupling",
+    "expr": "(()=>{const F=((-2/45)*68878+(-1/33)*50347+(-50/1287)*32901+12*16.23-566.6/2+1371+1.5*751.7),G=((-2/15)*68878+(97/1089)*50347+(50/4719)*32901+20*16.23-566.6*7/6+1371*1.4),H=((-1/9)*68878+(-51/1089)*50347+(-25/14157)*32901+30*16.23-566.6+1371-3*751.7),a=Math.sqrt(11/3)*751.7,b=Math.sqrt(10/3)*751.7;const f=(e)=>(F-e)*(G-e)*(H-e)-a*a*(H-e)-b*b*(F-e);const root=(x,y)=>{for(let i=0;i<200;i++){const m=(x+y)/2;f(x)*f(m)<=0?y=m:x=m}return (x+y)/2};const e=root(-3400,2000);const g=1,u=a/(e-F),h=b/(e-H),s=g+u*u+h*h;return 100*g/s})()",
+    "value": 64,
+    "tol": 0.6,
+    "note": "3 × 3 对角化：¹G₄ 的 ¹G 成分"
+  },
+  {
+    "concept": "intermediate-coupling",
+    "expr": "(()=>{const F=((-2/45)*68878+(-1/33)*50347+(-50/1287)*32901+12*16.23-566.6/2+1371+1.5*751.7),G=((-2/15)*68878+(97/1089)*50347+(50/4719)*32901+20*16.23-566.6*7/6+1371*1.4),H=((-1/9)*68878+(-51/1089)*50347+(-25/14157)*32901+30*16.23-566.6+1371-3*751.7),a=Math.sqrt(11/3)*751.7,b=Math.sqrt(10/3)*751.7;const f=(e)=>(F-e)*(G-e)*(H-e)-a*a*(H-e)-b*b*(F-e);const root=(x,y)=>{for(let i=0;i<200;i++){const m=(x+y)/2;f(x)*f(m)<=0?y=m:x=m}return (x+y)/2};const e=root(-3400,2000);const g=1,u=a/(e-F),h=b/(e-H),s=g+u*u+h*h;return 100*u*u/s})()",
+    "value": 35,
+    "tol": 0.6,
+    "note": "3 × 3 对角化：¹G₄ 的 ³F 成分"
+  },
+  {
+    "concept": "intermediate-coupling",
+    "expr": "(()=>{const F=((-2/45)*68878+(-1/33)*50347+(-50/1287)*32901+12*16.23-566.6/2+1371+1.5*751.7),G=((-2/15)*68878+(97/1089)*50347+(50/4719)*32901+20*16.23-566.6*7/6+1371*1.4),H=((-1/9)*68878+(-51/1089)*50347+(-25/14157)*32901+30*16.23-566.6+1371-3*751.7),a=Math.sqrt(11/3)*751.7,b=Math.sqrt(10/3)*751.7;const f=(e)=>(F-e)*(G-e)*(H-e)-a*a*(H-e)-b*b*(F-e);const root=(x,y)=>{for(let i=0;i<200;i++){const m=(x+y)/2;f(x)*f(m)<=0?y=m:x=m}return (x+y)/2};const e=root(-20000,-11100);const g=1,u=a/(e-F),h=b/(e-H),s=g+u*u+h*h;return 100*h*h/s})()",
+    "value": 97,
+    "tol": 0.6,
+    "note": "3 × 3 对角化：³H₄ 的 ³H 成分"
+  },
+  {
+    "concept": "intermediate-coupling",
+    "expr": "0.6507*1.25+0.3346*1+0.0147*0.8",
+    "value": 1.16,
+    "tol": 0.005,
+    "note": "³F₄ 混合后的 g"
+  },
+  {
+    "concept": "intermediate-coupling",
+    "expr": "0.6384*1+0.3484*1.25+0.0132*0.8",
+    "value": 1.08,
+    "tol": 0.006,
+    "note": "¹G₄ 混合后的 g"
+  },
+  {
+    "concept": "intermediate-coupling",
+    "expr": "97483/68878",
+    "value": 1.4,
+    "tol": 0.02,
+    "note": "F² 从 Pr³⁺ 到 Er³⁺ 的倍数"
+  },
+  {
+    "concept": "intermediate-coupling",
+    "expr": "2376/751.7",
+    "value": 3.2,
+    "tol": 0.05,
+    "note": "ζ 从 Pr³⁺ 到 Er³⁺ 的倍数"
+  },
+  {
+    "concept": "intermediate-coupling",
+    "expr": "100*0.639**2",
+    "value": 41,
+    "tol": 0.3,
+    "note": "Pr²⁺ ²G₇/₂ 最大成分的权重"
+  },
+  {
+    "concept": "intermediate-coupling",
+    "expr": "100*(1+1/Math.sqrt(1+4*0.25))/2",
+    "value": 85,
+    "tol": 0.5,
+    "note": "测验：主成分权重"
+  },
+  {
+    "concept": "crystal-field",
+    "expr": "(()=>{const c=(a)=>Math.sin(4.5*a)/Math.sin(a/2),n=[1,8,6,6,3],x=[9,c(2*Math.PI/3),c(Math.PI),c(Math.PI/2),c(Math.PI)],r=[1,1,1,1,1];return n.reduce((t,m,i)=>t+m*x[i]*r[i],0)/24})()",
+    "value": 1,
+    "tol": 1e-06,
+    "note": "J = 4 中 A₁ 出现次数"
+  },
+  {
+    "concept": "crystal-field",
+    "expr": "(()=>{const c=(a)=>Math.sin(4.5*a)/Math.sin(a/2),n=[1,8,6,6,3],x=[9,c(2*Math.PI/3),c(Math.PI),c(Math.PI/2),c(Math.PI)],r=[1,1,-1,-1,1];return n.reduce((t,m,i)=>t+m*x[i]*r[i],0)/24})()+1",
+    "value": 1,
+    "tol": 1e-06,
+    "note": "J = 4 中 A₂ 出现次数为 0（加 1 后比较）"
+  },
+  {
+    "concept": "crystal-field",
+    "expr": "(()=>{const c=(a)=>Math.sin(4.5*a)/Math.sin(a/2),n=[1,8,6,6,3],x=[9,c(2*Math.PI/3),c(Math.PI),c(Math.PI/2),c(Math.PI)],r=[2,-1,0,0,2];return n.reduce((t,m,i)=>t+m*x[i]*r[i],0)/24})()",
+    "value": 1,
+    "tol": 1e-06,
+    "note": "J = 4 中 E 出现次数"
+  },
+  {
+    "concept": "crystal-field",
+    "expr": "(()=>{const c=(a)=>Math.sin(4.5*a)/Math.sin(a/2),n=[1,8,6,6,3],x=[9,c(2*Math.PI/3),c(Math.PI),c(Math.PI/2),c(Math.PI)],r=[3,0,-1,1,-1];return n.reduce((t,m,i)=>t+m*x[i]*r[i],0)/24})()",
+    "value": 1,
+    "tol": 1e-06,
+    "note": "J = 4 中 T₁ 出现次数"
+  },
+  {
+    "concept": "crystal-field",
+    "expr": "(()=>{const c=(a)=>Math.sin(4.5*a)/Math.sin(a/2),n=[1,8,6,6,3],x=[9,c(2*Math.PI/3),c(Math.PI),c(Math.PI/2),c(Math.PI)],r=[3,0,1,-1,-1];return n.reduce((t,m,i)=>t+m*x[i]*r[i],0)/24})()",
+    "value": 1,
+    "tol": 1e-06,
+    "note": "J = 4 中 T₂ 出现次数"
+  },
+  {
+    "concept": "crystal-field",
+    "expr": "1+2+3+3",
+    "value": 9,
+    "tol": 0.01,
+    "note": "各条简并度之和"
+  },
+  {
+    "concept": "crystal-field",
+    "expr": "2*2+3*4-(2*15/2+1)+5",
+    "value": 5,
+    "tol": 0.01,
+    "note": "J = 15/2：2 个二重态加 3 个四重态恰好占满 16 个状态，共 5 条"
+  },
+  {
+    "concept": "crystal-field",
+    "expr": "9/2+1/2",
+    "value": 5,
+    "tol": 0.01,
+    "note": "Nd³⁺ ⁴I₉/₂ 的上限"
+  },
+  {
+    "concept": "crystal-field",
+    "expr": "2*4+1",
+    "value": 9,
+    "tol": 0.01,
+    "note": "Pr³⁺ ³H₄ 的上限"
+  },
+  {
+    "concept": "crystal-field",
+    "expr": "(()=>{const n=(J)=>Math.round((2*J+1+2*Math.sin((J+.5)*2*Math.PI/3)/Math.sin(Math.PI/3)+3*Math.sin((J+.5)*Math.PI))/6)+Math.round((2*J+1+2*Math.sin((J+.5)*2*Math.PI/3)/Math.sin(Math.PI/3)-3*Math.sin((J+.5)*Math.PI))/6)+Math.round((2*(2*J+1)-2*Math.sin((J+.5)*2*Math.PI/3)/Math.sin(Math.PI/3))/6);return 10*n(1)+n(2)})()",
+    "value": 23,
+    "tol": 0.01,
+    "note": "测验：D₃ 中 J = 1 裂成 2 条、J = 2 裂成 3 条"
+  },
+  {
+    "concept": "kramers",
+    "expr": "2*(8/7)*(0.75*2.5-0.25*1.5)",
+    "value": 3.43,
+    "tol": 0.005,
+    "note": "Yb³⁺ Γ₇ 的 g"
+  },
+  {
+    "concept": "kramers",
+    "expr": "1+(3.5*4.5+0.5*1.5-3*4)/(2*3.5*4.5)-8/7+1.5",
+    "value": 1.5,
+    "tol": 1e-06,
+    "note": "Yb³⁺ 的 Landé 因子等于 8/7（差值为 0，加 1.5 比较）"
+  },
+  {
+    "concept": "kramers",
+    "expr": "0.75*2.5-0.25*1.5",
+    "value": 1.5,
+    "tol": 1e-06,
+    "note": "J_z 期望值"
+  },
+  {
+    "concept": "kramers",
+    "expr": "100*(3.441/(24/7)-1)",
+    "value": 0.4,
+    "tol": 0.05,
+    "note": "实测与计算的相对差，%"
+  },
+  {
+    "concept": "kramers",
+    "expr": "1e3*6.62607015e-34*9.5e9/(3.441*9.2740100783e-24)",
+    "value": 197,
+    "tol": 0.5,
+    "note": "9.5 GHz 下 Yb³⁺ 的共振磁场，mT"
+  },
+  {
+    "concept": "kramers",
+    "expr": "1e3*6.62607015e-34*9.5e9/(2.0023*9.2740100783e-24)",
+    "value": 339,
+    "tol": 0.5,
+    "note": "9.5 GHz 下自由电子的共振磁场，mT"
+  },
+  {
+    "concept": "kramers",
+    "expr": "(7.76+2*6.253)/3",
+    "value": 6.76,
+    "tol": 0.006,
+    "note": "轴向 Er³⁺ 的平均 g"
+  },
+  {
+    "concept": "kramers",
+    "expr": "(2*4.5+1)/2",
+    "value": 5,
+    "tol": 0.01,
+    "note": "Nd³⁺ ⁴I₉/₂ 的双重态数"
+  },
+  {
+    "concept": "kramers",
+    "expr": "2*(1+(7.5*8.5+2.5*3.5-5*6)/(2*7.5*8.5))*7.5",
+    "value": 20,
+    "tol": 1e-06,
+    "note": "测验：Dy³⁺ 的 g∥"
+  },
+  {
+    "concept": "kramers",
+    "expr": "9.5e9/2.99792458e10",
+    "value": 0.32,
+    "tol": 0.005,
+    "note": "9.5 GHz 微波换算为 cm⁻¹"
+  },
+  {
+    "concept": "covalency",
+    "expr": "8.555/8.929",
+    "value": 0.958,
+    "tol": 0.0005,
+    "note": "LaF₃ 的 β"
+  },
+  {
+    "concept": "covalency",
+    "expr": "8.486/8.929",
+    "value": 0.95,
+    "tol": 0.0005,
+    "note": "LaCl₃ 的 β"
+  },
+  {
+    "concept": "covalency",
+    "expr": "8.254/8.929",
+    "value": 0.924,
+    "tol": 0.0005,
+    "note": "La₂O₃ 的 β"
+  },
+  {
+    "concept": "covalency",
+    "expr": "68878/8065.54",
+    "value": 8.54,
+    "tol": 0.0005,
+    "note": "Carnall 的 F² 换算为 eV"
+  },
+  {
+    "concept": "covalency",
+    "expr": "68878/8065.54/8.929",
+    "value": 0.956,
+    "tol": 0.0005,
+    "note": "改用 Carnall 拟合值后的 β"
+  },
+  {
+    "concept": "covalency",
+    "expr": "(8.555-68878/8065.54)/8.929",
+    "value": 0.002,
+    "tol": 0.0005,
+    "note": "两套拟合的 β 之差"
+  },
+  {
+    "concept": "covalency",
+    "expr": "(8.555-8.486)/8.929",
+    "value": 0.008,
+    "tol": 0.0005,
+    "note": "氟化物与氯化物的 β 之差"
+  },
+  {
+    "concept": "covalency",
+    "expr": "100*(1-8.555/8.929)",
+    "value": 4,
+    "tol": 0.3,
+    "note": "LaF₃ 中 F² 的降幅，%"
+  },
+  {
+    "concept": "covalency",
+    "expr": "100*(1-8.254/8.929)",
+    "value": 8,
+    "tol": 0.5,
+    "note": "La₂O₃ 中 F² 的降幅，%"
+  },
+  {
+    "concept": "covalency",
+    "expr": "3.0+5.1",
+    "value": 8.1,
+    "tol": 0.01,
+    "note": "PuCl₆²⁻ 两个 5f 峰的 Cl 3p 成分之和，%"
+  },
+  {
+    "concept": "covalency",
+    "expr": "Math.pow(0.5/0.25,2)",
+    "value": 4,
+    "tol": 0.01,
+    "note": "测验：c² 的倍数"
+  }
+]

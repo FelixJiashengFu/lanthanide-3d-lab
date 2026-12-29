@@ -13,6 +13,7 @@ const bundled = await build({
       import "./app/theory.css";
       import "./app/lab.css";
       import "./app/engines.css";
+      import "./app/knowledge.css";
       createRoot(document.getElementById("root")).render(<Home/>);
     `,
     loader: "tsx",

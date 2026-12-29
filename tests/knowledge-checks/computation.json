@@ -1,0 +1,338 @@
+[
+  {
+    "concept": "self-interaction",
+    "expr": "1.380649e-23*300/1.602177e-19*1000",
+    "value": 25.9,
+    "tol": 0.05,
+    "note": "300 K 的热能，meV"
+  },
+  {
+    "concept": "self-interaction",
+    "expr": "25.9/4.4",
+    "value": 5.9,
+    "tol": 0.05,
+    "note": "热能与最低亚稳态能差之比"
+  },
+  {
+    "concept": "self-interaction",
+    "expr": "280.2/(1.380649e-23*300/1.602177e-19*1000)",
+    "value": 10.8,
+    "tol": 0.05,
+    "note": "最高亚稳态与热能之比"
+  },
+  {
+    "concept": "self-interaction",
+    "expr": "4.4e-3*96.485",
+    "value": 0.42,
+    "tol": 0.005,
+    "note": "4.4 meV 换算为 kJ/mol"
+  },
+  {
+    "concept": "dft-u",
+    "expr": "4.0/2*(0.5-0.25)",
+    "value": 0.5,
+    "tol": 0.005,
+    "note": "Ueff = 4 eV、半占据的惩罚能，eV"
+  },
+  {
+    "concept": "dft-u",
+    "expr": "4.0/2*(0.9-0.81)",
+    "value": 0.18,
+    "tol": 0.005,
+    "note": "占据 0.9 的惩罚能，eV"
+  },
+  {
+    "concept": "dft-u",
+    "expr": "7*4.0/2*(0.5-0.25)",
+    "value": 3.5,
+    "tol": 0.02,
+    "note": "七个轨道半占的总代价，eV"
+  },
+  {
+    "concept": "dft-u",
+    "expr": "6.0/2*(0.5-0.25)",
+    "value": 0.75,
+    "tol": 0.005,
+    "note": "Ueff = 6 eV、半占据的惩罚能，eV"
+  },
+  {
+    "concept": "dft-u",
+    "expr": "5.0/2*(0.8-0.64)",
+    "value": 0.4,
+    "tol": 0.005,
+    "note": "测验：占据 0.8 的惩罚能，eV"
+  },
+  {
+    "concept": "dft-u",
+    "expr": "5.0*(0.8-0.64)",
+    "value": 0.8,
+    "tol": 0.005,
+    "note": "测验干扰项：漏掉二分之一"
+  },
+  {
+    "concept": "core-potential",
+    "expr": "64-28",
+    "value": 36,
+    "tol": 0.01,
+    "note": "Stuttgart 小芯势下 Gd 的价电子数"
+  },
+  {
+    "concept": "core-potential",
+    "expr": "64-54",
+    "value": 10,
+    "tol": 0.01,
+    "note": "CRENBL 势下 Gd 的价电子数"
+  },
+  {
+    "concept": "core-potential",
+    "expr": "(64-3)-53",
+    "value": 8,
+    "tol": 0.01,
+    "note": "Gd³⁺ 用 4f 入芯势的价电子数"
+  },
+  {
+    "concept": "core-potential",
+    "expr": "57-46",
+    "value": 11,
+    "tol": 0.01,
+    "note": "def2 势下 La 的价电子数"
+  },
+  {
+    "concept": "core-potential",
+    "expr": "66-54",
+    "value": 12,
+    "tol": 0.01,
+    "note": "CRENBL 势下 Dy 的价电子数"
+  },
+  {
+    "concept": "core-potential",
+    "expr": "2+8+18+18+7",
+    "value": 53,
+    "tol": 0.01,
+    "note": "Gd³⁺ 的 4f 入芯势：1s 到 4d 共 46 个电子，加 4f⁷"
+  },
+  {
+    "concept": "multireference",
+    "expr": "(14*13*12*11*10)/(5*4*3*2*1)",
+    "value": 2002,
+    "tol": 0.5,
+    "note": "4f⁹ 的行列式数 C(14, 9)"
+  },
+  {
+    "concept": "multireference",
+    "expr": "(14*13*12*11*10*9*8)/(7*6*5*4*3*2*1)",
+    "value": 3432,
+    "tol": 0.5,
+    "note": "4f⁷ 的行列式数 C(14, 7)"
+  },
+  {
+    "concept": "multireference",
+    "expr": "6/8*(8*7/2)*1",
+    "value": 21,
+    "tol": 0.5,
+    "note": "4f⁹ 的六重态数"
+  },
+  {
+    "concept": "multireference",
+    "expr": "4/8*(8*7*6/6)*(8/1)",
+    "value": 224,
+    "tol": 0.5,
+    "note": "4f⁹ 的四重态数"
+  },
+  {
+    "concept": "multireference",
+    "expr": "2/8*(8*7*6*5/24)*(8*7/2)",
+    "value": 490,
+    "tol": 0.5,
+    "note": "4f⁹ 的二重态数"
+  },
+  {
+    "concept": "multireference",
+    "expr": "6/8*(8*7/2)*1+4/8*(8*7*6/6)*(8/1)+2/8*(8*7*6*5/24)*(8*7/2)",
+    "value": 735,
+    "tol": 0.5,
+    "note": "4f⁹ 的总态数"
+  },
+  {
+    "concept": "multireference",
+    "expr": "1+6/8*8*8+4/8*(8*7/2)*(8*7/2)+2/8*(8*7*6/6)*(8*7*6/6)",
+    "value": 1225,
+    "tol": 0.5,
+    "note": "4f⁷ 的组态函数总数"
+  },
+  {
+    "concept": "multireference",
+    "expr": "6/8*8*8",
+    "value": 48,
+    "tol": 0.5,
+    "note": "4f⁷ 的六重态数"
+  },
+  {
+    "concept": "multireference",
+    "expr": "Math.pow(2,7)",
+    "value": 128,
+    "tol": 0.5,
+    "note": "测验干扰项 2⁷"
+  },
+  {
+    "concept": "ab-initio-crystal-field",
+    "expr": "1843*1.4387769",
+    "value": 2652,
+    "tol": 2,
+    "note": "实测能垒换算为开尔文"
+  },
+  {
+    "concept": "ab-initio-crystal-field",
+    "expr": "(1843-1809)/1843*100",
+    "value": 1.8,
+    "tol": 0.05,
+    "note": "计算与实测的相对偏差，%"
+  },
+  {
+    "concept": "ab-initio-crystal-field",
+    "expr": "130/450*100",
+    "value": 29,
+    "tol": 0.5,
+    "note": "高温斜率占多重态总展宽的百分数"
+  },
+  {
+    "concept": "solvation-dynamics",
+    "expr": "9*100/1000",
+    "value": 0.9,
+    "tol": 0.01,
+    "note": "100 ps 轨迹中期望的交换次数"
+  },
+  {
+    "concept": "solvation-dynamics",
+    "expr": "100*1000/9/1000",
+    "value": 11,
+    "tol": 0.2,
+    "note": "积累 100 次事件所需时间，ns"
+  },
+  {
+    "concept": "solvation-dynamics",
+    "expr": "(8.4-8)/(9-8)*100",
+    "value": 40,
+    "tol": 0.5,
+    "note": "测验：九配位比例，%"
+  },
+  {
+    "concept": "solvation-dynamics",
+    "expr": "(9-8.4)/(9-8)*100",
+    "value": 60,
+    "tol": 0.5,
+    "note": "测验干扰项：八配位比例，%"
+  },
+  {
+    "concept": "bonding-analysis",
+    "expr": "106.3-105.2-38.9",
+    "value": -37.8,
+    "tol": 0.05,
+    "note": "Nd 配合物的总相互作用能，kcal/mol"
+  },
+  {
+    "concept": "bonding-analysis",
+    "expr": "124.3-121.4-43.3",
+    "value": -40.4,
+    "tol": 0.05,
+    "note": "Cm 配合物的总相互作用能，kcal/mol"
+  },
+  {
+    "concept": "bonding-analysis",
+    "expr": "106.3-105.2",
+    "value": 1.1,
+    "tol": 0.05,
+    "note": "Nd 的排斥与静电之和"
+  },
+  {
+    "concept": "bonding-analysis",
+    "expr": "124.3-121.4",
+    "value": 2.9,
+    "tol": 0.05,
+    "note": "Cm 的排斥与静电之和"
+  },
+  {
+    "concept": "bonding-analysis",
+    "expr": "43.3-38.9",
+    "value": 4.4,
+    "tol": 0.05,
+    "note": "两者轨道项之差"
+  },
+  {
+    "concept": "bonding-analysis",
+    "expr": "40.4-37.8",
+    "value": 2.6,
+    "tol": 0.05,
+    "note": "两者总相互作用能之差"
+  },
+  {
+    "concept": "bonding-analysis",
+    "expr": "110.0-108.0-40.0",
+    "value": -38,
+    "tol": 0.05,
+    "note": "测验：总相互作用能"
+  },
+  {
+    "concept": "bonding-analysis",
+    "expr": "-(110.0+108.0+40.0)",
+    "value": -258,
+    "tol": 0.05,
+    "note": "测验干扰项：全当负值相加"
+  },
+  {
+    "concept": "bonding-analysis",
+    "expr": "704.2/634.5",
+    "value": 1.11,
+    "tol": 0.005,
+    "note": "1:1 配合物中 Nd–N 的势能密度与动能密度之比"
+  },
+  {
+    "concept": "machine-learning-potential",
+    "expr": "8.314e-3*298.15/4.184",
+    "value": 0.592,
+    "tol": 0.001,
+    "note": "298 K 的 RT，kcal/mol"
+  },
+  {
+    "concept": "machine-learning-potential",
+    "expr": "Math.exp(0.83/(8.314e-3*298.15/4.184))",
+    "value": 4.1,
+    "tol": 0.05,
+    "note": "0.83 kcal/mol 对应的布居比偏差"
+  },
+  {
+    "concept": "machine-learning-potential",
+    "expr": "Math.exp(1.48/(8.314e-3*298.15/4.184))",
+    "value": 12,
+    "tol": 0.2,
+    "note": "1.48 kcal/mol 对应的布居比偏差"
+  },
+  {
+    "concept": "machine-learning-potential",
+    "expr": "Math.exp(0.1/(8.314e-3*298.15/4.184))",
+    "value": 1.2,
+    "tol": 0.02,
+    "note": "0.1 kcal/mol 对应的布居比偏差"
+  },
+  {
+    "concept": "machine-learning-potential",
+    "expr": "Math.exp(1.2/(8.314e-3*298.15/4.184))",
+    "value": 7.6,
+    "tol": 0.1,
+    "note": "测验：1.2 kcal/mol 的布居比偏差"
+  },
+  {
+    "concept": "machine-learning-potential",
+    "expr": "1580395/1e6",
+    "value": 1.580395,
+    "tol": 0.000001,
+    "note": "CHGNet 训练构型数，百万"
+  },
+  {
+    "concept": "machine-learning-potential",
+    "expr": "Math.exp(1.85/(8.314e-3*298.15/4.184))",
+    "value": 23,
+    "tol": 0.5,
+    "note": "1.85 kcal/mol 对应的布居比偏差"
+  }
+]
