@@ -104,6 +104,14 @@ export function Introduction({ model, onSelect }: Selection) {
             <a href="#ai" className="hero-ai">
               AI 能量扫描 <span>↗</span>
             </a>
+            <a
+              href="https://github.com/FelixJiashengFu/lanthanide-3d-lab"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="在 GitHub 上给 ORBITAL 点星"
+            >
+              <span aria-hidden="true">★</span> GitHub 点星
+            </a>
           </div>
         </div>
         <div className="exhibit">

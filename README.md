@@ -4,6 +4,8 @@
 
 **[下载离线网页版](https://github.com/FelixJiashengFu/lanthanide-3d-lab/releases/download/v0.3.0/lanthanide-3d-lab-v0.3.0-offline.html)**　·　[完整源码包](https://github.com/FelixJiashengFu/lanthanide-3d-lab/releases/download/v0.3.0/lanthanide-3d-lab-v0.3.0-source.zip)　·　[v0.3.0 发布说明与校验值](https://github.com/FelixJiashengFu/lanthanide-3d-lab/releases/tag/v0.3.0)
 
+<a href="https://github.com/FelixJiashengFu/lanthanide-3d-lab#start-of-content" title="打开仓库后，点击右上角的 Star"><img src=".github/star-zh.svg" width="182" height="36" alt="在 GitHub 点星 · lanthanide-3d-lab"></a>
+
 下载 HTML 后，用浏览器打开即可离线学习。需要完整引擎时，下载并解压源码包，按下方步骤安装。源码包也附有同一份离线网页。
 
 ![九配位三帽三棱柱与实验入口](docs/lab.jpg)
